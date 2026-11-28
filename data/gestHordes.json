@@ -15,12 +15,12 @@
         },
         "lvl_t_d_g": 0,
         "defense_data": {
-          "total": 66,
+          "total": 68,
           "buildings": 0,
           "upgrades": 0,
           "objet": 0,
           "bonus_od": 10,
-          "maison_citoyen": 31,
+          "maison_citoyen": 33,
           "gardiens": 25,
           "veilleurs": 0,
           "ames": 0,
@@ -29,7 +29,7 @@
           "day": 1,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 66,
+          "def_h_s_d": 68,
           "def_s_d": 0
         }
       },
@@ -562,6 +562,41 @@
           }
         ],
         "citoyens_ville": [
+          {
+            "id": 247123,
+            "citoyen": {
+              "id": 21420,
+              "id_my_hordes": 30435,
+              "pseudo": "AdriMartn",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": false,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 8,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": 0,
+            "en_ville": true,
+            "pos_x": 16,
+            "pos_y": 14,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
           {
             "id": 246930,
             "citoyen": {
@@ -1289,7 +1324,7 @@
                 "id": 65,
                 "id_mh": 65,
                 "category_objet_id": 1,
-                "nbr_item_bank": 4,
+                "nbr_item_bank": 5,
                 "nbr_item_bank_casse": 0
               },
               "111": {
@@ -1307,7 +1342,7 @@
                 "id": 139,
                 "id_mh": 139,
                 "category_objet_id": 1,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 5,
                 "nbr_item_bank_casse": 0
               },
               "142": {
@@ -1349,7 +1384,7 @@
                 "id": 60,
                 "id_mh": 60,
                 "category_objet_id": 3,
-                "nbr_item_bank": 3,
+                "nbr_item_bank": 4,
                 "nbr_item_bank_casse": 0
               }
             },
@@ -1501,7 +1536,7 @@
           "b6": 8,
           "b7": 1,
           "alcool": 0,
-          "drogue": 15,
+          "drogue": 17,
           "drogue_pa": 4
         },
         "max_alter": {
@@ -1558,14 +1593,16 @@
           "490": 2,
           "500": 3,
           "580": 1,
-          "600": 3,
-          "650": 4,
+          "600": 4,
+          "650": 5,
           "700": 1,
-          "760": 4,
+          "760": 5,
           "770": 1,
+          "840": 1,
           "850": 2,
           "920": 2,
           "980": 3,
+          "1020": 1,
           "1050": 1,
           "1100": 1,
           "1110": 1,
@@ -1579,9 +1616,10 @@
           "1270": 2,
           "1360": 1,
           "1380": 1,
-          "1390": 1,
+          "1390": 5,
           "1420": 1,
           "1450": 3,
+          "1480": 1,
           "1490": 1,
           "1510": 2,
           "1550": 1,
@@ -1590,7 +1628,8 @@
           "1780": 1,
           "2120": 1,
           "2320": 1,
-          "2370": 1,
+          "2370": 2,
+          "2390": 1,
           "2800": 2,
           "2960": 5
         }
@@ -1838,7 +1877,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 28/11/2026 à 23:34 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 28/11/2026 à 23:59 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1853,7 +1892,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 113,
+        "water": 112,
         "saison": 19,
         "origin": 2,
         "map_id": 8438,
@@ -35487,7 +35526,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "23:34:26",
+          "fouille_maj_heure": "23:59:19",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -35495,7 +35534,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "23:34:26",
+          "heure_maj": "23:59:19",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -64794,7 +64833,7 @@
       "niveau_habilitation": "user",
       "is_co": false,
       "my_ville": false,
-      "pts_saison": 33,
+      "pts_saison": 34,
       "user": {
         "id": 0,
         "id_my_hordes": 0,
@@ -64823,9 +64862,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 113,
+        "water": 112,
         "saison": 19,
-        "date_time": "2026-11-28T23:34:26+01:00",
+        "date_time": "2026-11-28T23:59:18+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
@@ -64836,9 +64875,9 @@
         "lang": "es",
         "map_id": 8438,
         "origin": 2,
-        "nb_heros": 33,
-        "nb_vivants": 33,
-        "nombre_point_saison": 33,
+        "nb_heros": 34,
+        "nb_vivants": 34,
+        "nombre_point_saison": 34,
         "plans_chantier_date_maj": "2026-11-28T16:58:07+01:00",
         "plans_chantier_update_by": {
           "id": 8572,
