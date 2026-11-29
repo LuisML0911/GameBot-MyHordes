@@ -1844,6 +1844,142 @@
           "action": "163"
         }
       }
+    },
+    "20261129_232036_939": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8156197"
+        }
+      }
+    },
+    "20261129_232040_975": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8156197"
+        }
+      }
+    },
+    "20261129_232043_974": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8156197/29937554",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": "8161130"
+        }
+      }
+    },
+    "20261129_232048_449": {
+      "request": {
+        "url": "/rest/v1/game/town/core/door",
+        "method": "PATCH",
+        "body": {
+          "action": "open"
+        }
+      }
+    },
+    "20261129_232052_254": {
+      "request": {
+        "url": "/api/town/planner/submit",
+        "method": "POST",
+        "body": {
+          "data": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              -1,
+              4
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              -2,
+              3
+            ],
+            [
+              -2,
+              2
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -1,
+              -1
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "name": "[Mí Ruta Día 2] :S"
+        }
+      }
+    },
+    "20261129_232055_460": {
+      "request": {
+        "url": "/rest/v1/game/town/core/door/exit",
+        "method": "POST",
+        "body": {}
+      }
     }
   },
   "day1": {
@@ -2725,6 +2861,1348 @@
     "20261129_210344_934": {
       "outfit": "29947765",
       "getActionIdFromHtmlObj": "163"
+    },
+    "20261129_232040_727": {
+      "actInv0": {
+        "success": true,
+        "errors": [],
+        "reload": false,
+        "incidentals": {
+          "towndef": 102,
+          "towndef_items": 3,
+          "towndef_item_count": 3
+        },
+        "messages": "Has recibido tu ración diaria: <span class='tool'><img alt='' src='/build/images/item/item_water.85230dbb.gif' /> Ración de agua</span><hr/>Acabas de tomar <span class='tool'><img alt='' src='/build/images/item/item_can_open.8db2e1ad.gif' /> Lata de conservas abierta</span> del Almacén. <strong>No intentes pasarte de listo</strong>, los demás habitantes podrían castigarte.",
+        "source": {
+          "bank": true,
+          "rsc": false,
+          "mods": {
+            "has_drunk": false,
+            "cata": null
+          },
+          "categories": [
+            {
+              "id": 8,
+              "items": [
+                {
+                  "i": 29986775,
+                  "p": 2,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -2,
+                    2,
+                    6
+                  ]
+                },
+                {
+                  "i": 29986801,
+                  "p": 35,
+                  "c": 4,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -35,
+                    4,
+                    4
+                  ]
+                },
+                {
+                  "i": 29974379,
+                  "p": 49,
+                  "c": 12,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -49,
+                    12,
+                    1
+                  ]
+                },
+                {
+                  "i": 29929658,
+                  "p": 50,
+                  "c": 12,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -50,
+                    12,
+                    8
+                  ]
+                },
+                {
+                  "i": 29928252,
+                  "p": 58,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -58,
+                    3,
+                    8
+                  ]
+                },
+                {
+                  "i": 29950277,
+                  "p": 65,
+                  "c": 6,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -65,
+                    6,
+                    6
+                  ]
+                },
+                {
+                  "i": 29973293,
+                  "p": 67,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -67,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "i": 29967570,
+                  "p": 111,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -111,
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "i": 29956727,
+                  "p": 138,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -138,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "i": 29974387,
+                  "p": 139,
+                  "c": 4,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -139,
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "i": 29967205,
+                  "p": 142,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -142,
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "i": 29958229,
+                  "p": 145,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -145,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "i": 29997146,
+                  "p": 279,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -279,
+                    1,
+                    9
+                  ]
+                },
+                {
+                  "i": 29923103,
+                  "p": 280,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -280,
+                    1,
+                    5
+                  ]
+                },
+                {
+                  "i": 29993469,
+                  "p": 281,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -281,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "i": 29923066,
+                  "p": 296,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -296,
+                    3,
+                    7
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 9,
+              "items": [
+                {
+                  "i": 29977927,
+                  "p": 3,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -3,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "i": 29955502,
+                  "p": 118,
+                  "c": 8,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -118,
+                    8,
+                    6
+                  ]
+                },
+                {
+                  "i": 29972690,
+                  "p": 120,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -120,
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "i": 29958191,
+                  "p": 121,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -121,
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "i": 29950310,
+                  "p": 124,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -124,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "i": 29986721,
+                  "p": 125,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -125,
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "i": 29958075,
+                  "p": 127,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -127,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "i": 29956486,
+                  "p": 149,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -149,
+                    1,
+                    7
+                  ]
+                },
+                {
+                  "i": 29993475,
+                  "p": 336,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -336,
+                    1,
+                    7
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 20,
+              "items": [
+                {
+                  "i": 29934886,
+                  "p": 12,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -12,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "i": 29957430,
+                  "p": 13,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -13,
+                    2,
+                    5
+                  ]
+                },
+                {
+                  "i": 29929407,
+                  "p": 20,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -20,
+                    2,
+                    5
+                  ]
+                },
+                {
+                  "i": 29927342,
+                  "p": 60,
+                  "c": 4,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -60,
+                    4,
+                    3
+                  ]
+                },
+                {
+                  "i": 29958054,
+                  "p": 92,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -92,
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "i": 29961076,
+                  "p": 98,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -98,
+                    3,
+                    4
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 25,
+              "items": [
+                {
+                  "i": 29929653,
+                  "p": 22,
+                  "c": 12,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -22,
+                    12,
+                    7
+                  ]
+                },
+                {
+                  "i": 29957455,
+                  "p": 36,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -36,
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "i": 29975293,
+                  "p": 38,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -38,
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "i": 29977188,
+                  "p": 41,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -41,
+                    1,
+                    7
+                  ]
+                },
+                {
+                  "i": 29936427,
+                  "p": 48,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -48,
+                    1,
+                    9
+                  ]
+                },
+                {
+                  "i": 29937749,
+                  "p": 68,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -68,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "i": 29927236,
+                  "p": 85,
+                  "c": 4,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -85,
+                    4,
+                    2
+                  ]
+                },
+                {
+                  "i": 29958065,
+                  "p": 105,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -105,
+                    1,
+                    7
+                  ]
+                },
+                {
+                  "i": 29962027,
+                  "p": 112,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -112,
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "i": 29923083,
+                  "p": 151,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -151,
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "i": 29927302,
+                  "p": 156,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -156,
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "i": 29943363,
+                  "p": 159,
+                  "c": 5,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -159,
+                    5,
+                    4
+                  ]
+                },
+                {
+                  "i": 29994244,
+                  "p": 185,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -185,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "i": 29936337,
+                  "p": 200,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -200,
+                    1,
+                    5
+                  ]
+                },
+                {
+                  "i": 29967102,
+                  "p": 237,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -237,
+                    3,
+                    3
+                  ]
+                },
+                {
+                  "i": 29984604,
+                  "p": 240,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -240,
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "i": 29984876,
+                  "p": 252,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -252,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "i": 29982882,
+                  "p": 265,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -265,
+                    1,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 15,
+              "items": [
+                {
+                  "i": 29958057,
+                  "p": 23,
+                  "c": 5,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -23,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "i": 29972692,
+                  "p": 76,
+                  "c": 10,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -76,
+                    10,
+                    8
+                  ]
+                },
+                {
+                  "i": 29983653,
+                  "p": 84,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -84,
+                    1,
+                    4
+                  ]
+                },
+                {
+                  "i": 29956480,
+                  "p": 115,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -115,
+                    1,
+                    5
+                  ]
+                },
+                {
+                  "i": 29957445,
+                  "p": 148,
+                  "c": 3,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -148,
+                    3,
+                    8
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 19,
+              "items": [
+                {
+                  "i": 29986763,
+                  "p": 52,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -52,
+                    1,
+                    5
+                  ]
+                },
+                {
+                  "i": 29951505,
+                  "p": 88,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -88,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "i": 29980467,
+                  "p": 154,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -154,
+                    1,
+                    7
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 24,
+              "items": [
+                {
+                  "i": 29923069,
+                  "p": 155,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -155,
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "i": 29956549,
+                  "p": 163,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -163,
+                    1,
+                    8
+                  ]
+                },
+                {
+                  "i": 29947911,
+                  "p": 174,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": "0 pts ataque",
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -174,
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "i": 29961075,
+                  "p": 178,
+                  "c": 2,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -178,
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "i": 29976365,
+                  "p": 232,
+                  "c": 1,
+                  "b": false,
+                  "h": false,
+                  "e": false,
+                  "w": null,
+                  "s": [
+                    0,
+                    0,
+                    0,
+                    -232,
+                    1,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "target": {
+          "bank": false,
+          "rsc": false,
+          "size": 7,
+          "heavy": 1,
+          "mods": {
+            "has_drunk": false,
+            "cata": null
+          },
+          "items": [
+            {
+              "i": 29947765,
+              "p": 315,
+              "c": 1,
+              "b": false,
+              "h": false,
+              "e": true,
+              "w": null,
+              "s": [
+                1,
+                0,
+                100,
+                -315,
+                1,
+                2
+              ]
+            },
+            {
+              "i": 29947772,
+              "p": 319,
+              "c": 1,
+              "b": false,
+              "h": false,
+              "e": true,
+              "w": null,
+              "s": [
+                1,
+                0,
+                80,
+                -319,
+                1,
+                1
+              ]
+            },
+            {
+              "i": 30001814,
+              "p": 1,
+              "c": 1,
+              "b": false,
+              "h": false,
+              "e": false,
+              "w": null,
+              "s": [
+                0,
+                0,
+                0,
+                -1,
+                1,
+                7
+              ]
+            },
+            {
+              "i": 29937554,
+              "p": 4,
+              "c": 1,
+              "b": false,
+              "h": false,
+              "e": false,
+              "w": "0 pts ataque",
+              "s": [
+                0,
+                0,
+                0,
+                -4,
+                1,
+                6
+              ]
+            }
+          ]
+        }
+      },
+      "hasDoggyBag2_inv": {
+        "29937554": {
+          "c": 1,
+          "p": 4
+        },
+        "29947765": {
+          "c": 1,
+          "p": 315
+        },
+        "29947772": {
+          "c": 1,
+          "p": 319
+        },
+        "30001814": {
+          "c": 1,
+          "p": 1
+        }
+      }
     }
+  },
+  "day2": {
+    "currentStep": 5,
+    "purge": false,
+    "startItems": {
+      "idFood": 4,
+      "idWater": 1,
+      "idInvFood": "29937554",
+      "idInvWater": "30001814"
+    },
+    "route": {
+      "way": [
+        {
+          "x": 0,
+          "y": 0,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "dried": true,
+          "opt": 0
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": -1,
+          "y": 4,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": -2,
+          "y": 4,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": -2,
+          "y": 3,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "dried": false,
+          "opt": 3
+        },
+        {
+          "x": -2,
+          "y": -1,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": -1,
+          "y": -1,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 0,
+          "y": -1,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "dried": false,
+          "opt": 2
+        }
+      ],
+      "tNotDried": 16,
+      "tOpt": 33,
+      "currentPoss": 0
+    },
+    "referenceStep": 5
   }
 }
