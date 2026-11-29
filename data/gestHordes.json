@@ -2129,7 +2129,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 30/11/2026 à 00:39 par LePotentat",
+      "date_dern_maj": "Dernière mise à jour le 30/11/2026 à 00:40 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -30749,7 +30749,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": 0,
-          "heure_maj": "00:39:56",
+          "heure_maj": "00:40:53",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -36782,7 +36782,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 2,
-          "fouille_maj_heure": "00:23:04",
+          "fouille_maj_heure": "00:40:59",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -36790,7 +36790,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "00:23:04",
+          "heure_maj": "00:40:59",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -65557,7 +65557,7 @@
         "devast": false,
         "water": 100,
         "saison": 19,
-        "date_time": "2026-11-30T00:39:56+01:00",
+        "date_time": "2026-11-30T00:40:58+01:00",
         "chaman": {
           "id": 26664,
           "id_my_hordes": 36504,
@@ -65565,9 +65565,9 @@
         },
         "guide": null,
         "update_by": {
-          "id": 28139,
-          "id_my_hordes": 38144,
-          "pseudo": "LePotentat"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8438,
