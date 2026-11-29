@@ -129,10 +129,10 @@
             "vlm": true,
             "don_jh": true,
             "x": -6,
-            "y": -2,
+            "y": -1,
             "en_ville": false,
             "pos_x": 10,
-            "pos_y": 16,
+            "pos_y": 15,
             "nb_camping": 0,
             "nb_camping_pro_noob": 6,
             "chance_camping_max": 100,
@@ -1616,7 +1616,17 @@
             }
           },
           "4": {
-            "objet_sol": [],
+            "objet_sol": {
+              "73": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 73,
+                "id_mh": 73,
+                "category_objet_id": 4,
+                "nbr_item_bank": 0,
+                "nbr_item_bank_casse": 0
+              }
+            },
             "category": {
               "id": 4,
               "nom": "Conteneurs et boîtes"
@@ -2000,17 +2010,17 @@
             "5": 36,
             "7": 53,
             "9": 74,
-            "11": 93,
-            "13": 111,
-            "15": 123,
-            "17": 129,
-            "19": 135,
-            "21": 140,
-            "23": 145,
-            "25": 149,
-            "27": 154,
-            "29": 154,
-            "99": 162
+            "11": 94,
+            "13": 112,
+            "15": 124,
+            "17": 130,
+            "19": 136,
+            "21": 141,
+            "23": 146,
+            "25": 150,
+            "27": 155,
+            "29": 155,
+            "99": 163
           },
           "total": {
             "3": 20,
@@ -2116,7 +2126,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 29/11/2026 à 15:19 par Carlos",
+      "date_dern_maj": "Dernière mise à jour le 29/11/2026 à 15:24 par Carlos",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -35747,7 +35757,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "15:12:45",
+          "fouille_maj_heure": "15:19:42",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -35755,7 +35765,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "15:12:45",
+          "heure_maj": "15:19:42",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -35835,6 +35845,12 @@
             {
               "id": 6236053,
               "item_id": 142,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6236401,
+              "item_id": 73,
               "nombre": 1,
               "broken": false
             }
@@ -38135,16 +38151,16 @@
           "x": 10,
           "y": 15,
           "ame_ids": [],
-          "zombie": null,
+          "zombie": 0,
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": null,
-          "dried": null,
-          "danger": null,
+          "pdc": 4,
+          "dried": false,
+          "danger": 0,
           "tag": null,
-          "day": null,
-          "vue": -1,
+          "day": 1,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -38161,7 +38177,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": null,
+          "heure_maj": "15:24:22",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -38185,9 +38201,9 @@
           "jour_kill": null,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": null,
+          "indic_visite": "vueAuj",
           "diff_jours": 0,
-          "zombie_estim": null,
+          "zombie_estim": 0,
           "carte_alter": {
             "112": null,
             "113": null,
@@ -38206,7 +38222,7 @@
           },
           "carte_scrut": null,
           "marqueur_only": false,
-          "citoyen_id": null,
+          "citoyen_id": 28006,
           "marqueur_id": null,
           "catapulte_id": null,
           "bat_id": null,
@@ -40468,7 +40484,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 5,
+          "pdc": 0,
           "dried": false,
           "danger": 0,
           "tag": null,
@@ -65253,7 +65269,7 @@
         "devast": false,
         "water": 107,
         "saison": 19,
-        "date_time": "2026-11-29T15:19:27+01:00",
+        "date_time": "2026-11-29T15:24:22+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
