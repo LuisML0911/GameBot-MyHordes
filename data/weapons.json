@@ -2,8 +2,8 @@
   "success": true,
   "status": 200,
   "data": {
-    "version": "0292f3eeddfb367ee22b70ffae62efb8",
-    "generated_at": 1795265634,
+    "version": "bf599372f49f1f5853da5a48288c5a56",
+    "generated_at": 1795909122,
     "items": [
       {
         "id": 1,
@@ -17260,7 +17260,7 @@
         "specifique_ville_prive": false,
         "has_hard_mode": false,
         "is_pande_building": false,
-        "description": "Des clotures en bois construites en amont de la muraille pour ralentir (du moins essayer) les zombies en marche vers la ville.",
+        "description": "Des clôtures en bois construites en amont de la muraille pour ralentir (du moins essayer) les zombies en marche vers la ville.",
         "hard_pa": null,
         "easy_pa": null,
         "pande_blueprint_level": null,
@@ -20362,7 +20362,7 @@
         "specifique_ville_prive": false,
         "has_hard_mode": false,
         "is_pande_building": false,
-        "description": "Des scies circulaires bricolées au pied de la muraille activées par un savant système d'élastique. Le bruit de la rotation des scies fait étrangement pensé à celui d'un cri humain...",
+        "description": "Des scies circulaires bricolées, installées au pied de la muraille et activées par un savant système d’élastiques. Le bruit strident produit par la rotation des scies fait étrangement penser à des cris humains…",
         "hard_pa": null,
         "easy_pa": null,
         "pande_blueprint_level": null,
@@ -20634,7 +20634,7 @@
         "specifique_ville_prive": false,
         "has_hard_mode": false,
         "is_pande_building": false,
-        "description": "Entre deux morts, celui qui bouge a plus de chances de vous bouffer ; trompez l’ennemi en éjectant vos morts dans la masse de zombies ! Chaque mort rapporte +20 points de défense au lieu de +10.",
+        "description": "Entre deux morts, celui qui bouge a plus de chances de vous bouffer ; trompez l’ennemi en éjectant vos morts dans la masse de zombies ! Chaque mort rapporte +10 points de défense.",
         "hard_pa": null,
         "easy_pa": null,
         "pande_blueprint_level": null,
@@ -21975,7 +21975,7 @@
         "specifique_ville_prive": false,
         "has_hard_mode": true,
         "is_pande_building": true,
-        "description": "En ajoutant un peu de métal au niveau du sol, ça n'arrêtera pas les zombies, mais ça les ralentirat peut-être.",
+        "description": "En ajoutant un peu de métal au niveau du sol, ça n'arrêtera pas les zombies, mais ça les ralentira peut-être.",
         "hard_pa": null,
         "easy_pa": null,
         "pande_blueprint_level": 1,
@@ -23155,9 +23155,9 @@
         "ruine_ho": false,
         "ruine_hs": true,
         "ruine_bu": false,
-        "orderby": 2,
+        "orderby": 8,
         "level_max": 0,
-        "order_by_listing": 2,
+        "order_by_listing": 8,
         "order_by_general": 97,
         "actif": true,
         "specifique_ville_prive": false,
@@ -23169,7 +23169,7 @@
         "pande_blueprint_level": 3,
         "max_construction": null,
         "id_mh": 102,
-        "parent_id": 153,
+        "parent_id": 103,
         "cat_chantier_id": 103,
         "children_ids": [],
         "ressources": [
@@ -23310,6 +23310,7 @@
           79,
           80,
           96,
+          102,
           121,
           143,
           146,
@@ -25511,7 +25512,7 @@
         "specifique_ville_prive": false,
         "has_hard_mode": true,
         "is_pande_building": true,
-        "description": "Un gros ballon tout rond qui vole dans le ciel, mais juste assez longtemps pour qu’un citoyen « volontaire » répertorie tout ce qu’il voit autour de notre ville. Ce chantier permet de révéler l’intégralité de l’Outre-Monde.",
+        "description": "Un gros ballon tout rond qui vole dans le ciel, mais juste assez longtemps pour qu’un citoyen « volontaire » répertorie tout ce qu’il voit autour de notre ville. Ce chantier permet de révéler l’intégralité de l’Outre-Monde et ce qu'il cachait jusqu'alors...",
         "hard_pa": null,
         "easy_pa": null,
         "pande_blueprint_level": 4,
@@ -26947,8 +26948,7 @@
         "cat_chantier_id": 103,
         "children_ids": [
           77,
-          78,
-          102
+          78
         ],
         "ressources": [
           {
@@ -27499,7 +27499,7 @@
       {
         "id": 161,
         "nom": "Salle de garde",
-        "icon": "small_watchmen",
+        "icon": "small_guardroom",
         "def": 0,
         "water": 0,
         "pa": 50,
@@ -27863,8 +27863,8 @@
       },
       {
         "id": 165,
-        "nom": "Centre d'essai des Apprivoiseurs",
-        "icon": "caged_animal",
+        "nom": "Système de Pièges des Apprivoiseurs",
+        "icon": "tamer_trap",
         "def": 0,
         "water": 0,
         "pa": 40,
@@ -27884,7 +27884,7 @@
         "specifique_ville_prive": false,
         "has_hard_mode": true,
         "is_pande_building": true,
-        "description": "Certains l'appellent innocemment « clinique vétérinaire ». Mais chaque nuit, les cris des animaux réveillent tout le quartier sud. En tout cas, ça marche : nos animaux sont joueurs, propres, joyeux et, grâce à leur dressage, ils peuvent attaquer des zombies qui pèsent trente fois leur poids.",
+        "description": "Personne n'y croyait quand Japhy a dit qu'il capturerait un gros chat avec des chewing-gums. Pourtant, le félin est là et il nous rend service : la promenade de demain devrait être plus sereine avec un appât pareil à vos côtés.Ce bâtiment attire des animaux en ville en les piégeant avec de la nourriture et vous donne un espace où les entraîner, ce qui les rend plus efficaces au combat.",
         "hard_pa": null,
         "easy_pa": null,
         "pande_blueprint_level": 3,
@@ -38986,7 +38986,7 @@
       },
       {
         "id": 117,
-        "type_action_id": 3,
+        "type_action_id": 9,
         "item_principal_id": 35,
         "item_needs": {
           "35": 1,
@@ -38998,7 +38998,7 @@
       },
       {
         "id": 118,
-        "type_action_id": 3,
+        "type_action_id": 9,
         "item_principal_id": 18,
         "item_needs": {
           "18": 1,
@@ -39012,7 +39012,7 @@
       },
       {
         "id": 119,
-        "type_action_id": 3,
+        "type_action_id": 9,
         "item_principal_id": 134,
         "item_needs": {
           "134": 1,
@@ -39148,6 +39148,13 @@
         "description": null,
         "nom_item_need": "S'ouvre à l'atelier ou avec un OB",
         "nom_item_obtain": "Par ouverture à l'atelier ou avec un OB"
+      },
+      {
+        "id": 9,
+        "nom": "Action à l'Établi des Techniciens",
+        "description": null,
+        "nom_item_need": "Se transforme à l'Établi des Techniciens",
+        "nom_item_obtain": "Par transformation à l'Établi des Techniciens"
       }
     ],
     "recipes_by_need": {
@@ -39213,7 +39220,7 @@
         "1": [
           63
         ],
-        "3": [
+        "9": [
           118
         ]
       },
@@ -39264,7 +39271,7 @@
           67,
           69
         ],
-        "3": [
+        "9": [
           117
         ]
       },
@@ -39281,7 +39288,9 @@
           46
         ],
         "3": [
-          82,
+          82
+        ],
+        "9": [
           118
         ]
       },
@@ -39299,7 +39308,7 @@
         ]
       },
       "52": {
-        "3": [
+        "9": [
           117
         ]
       },
@@ -39548,7 +39557,7 @@
         ]
       },
       "134": {
-        "3": [
+        "9": [
           119
         ]
       },
@@ -39688,7 +39697,7 @@
           26,
           55
         ],
-        "3": [
+        "9": [
           119
         ]
       },
@@ -39829,7 +39838,7 @@
           8,
           31
         ],
-        "3": [
+        "9": [
           118
         ]
       },
@@ -39915,7 +39924,7 @@
         "1": [
           63
         ],
-        "3": [
+        "9": [
           118
         ]
       },
@@ -40169,7 +40178,7 @@
         ]
       },
       "46": {
-        "3": [
+        "9": [
           118
         ]
       },
@@ -40539,7 +40548,7 @@
         ]
       },
       "135": {
-        "3": [
+        "9": [
           119
         ]
       },
@@ -40698,7 +40707,7 @@
         "1": [
           53
         ],
-        "3": [
+        "9": [
           117
         ]
       },
@@ -40768,7 +40777,7 @@
         ]
       },
       "231": {
-        "3": [
+        "9": [
           119
         ]
       },
@@ -49099,6 +49108,14 @@
         "id_mh": 742
       },
       {
+        "id": 532,
+        "titre": "Exploit de l'éphèmère",
+        "titre_feminin": null,
+        "nbr": 100,
+        "picto_id": 37,
+        "id_mh": 740
+      },
+      {
         "id": 21,
         "titre": "Mouilleur de cadavres",
         "titre_feminin": null,
@@ -51402,7 +51419,8 @@
         233,
         234,
         235,
-        237
+        237,
+        532
       ],
       "38": [
         238,
@@ -51859,6 +51877,471 @@
         "abrev": "Pande",
         "icon": "h_arma"
       }
-    ]
+    ],
+    "chantiers_metiers": [
+      {
+        "id": 1,
+        "chantier_id": 147,
+        "job_id": 3,
+        "action": "Creuser dans les galeries",
+        "ordre": 1,
+        "mode_cout_pa": "fixe",
+        "pa_metier": 1,
+        "limite_jour_metier": 3,
+        "pa_autres": 2,
+        "limite_jour_autres": 1,
+        "notes": [
+          {
+            "texte": "L'objet est tiré comme une fouille sur la case de la ville et déposé dans le sac, le coffre ou la banque : il faut de la place.",
+            "a_verifier": false
+          }
+        ],
+        "gains": [
+          {
+            "profil": null,
+            "type": "texte",
+            "valeur": null,
+            "item_id": null,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": "Un objet, selon la chance de fouille du citoyen (bornée entre 10 et 90 %)",
+            "a_verifier": false
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "chantier_id": 102,
+        "job_id": 4,
+        "action": "Cartographier le désert",
+        "ordre": 2,
+        "mode_cout_pa": "fixe",
+        "pa_metier": 1,
+        "limite_jour_metier": 1,
+        "pa_autres": 1,
+        "limite_jour_autres": 1,
+        "notes": [
+          {
+            "texte": "Le chantier active aussi les marquages des éclaireurs sur la carte.",
+            "a_verifier": false
+          }
+        ],
+        "gains": [
+          {
+            "profil": "metier",
+            "type": "sp_lendemain",
+            "valeur": 4,
+            "item_id": null,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": "autres",
+            "type": "sp_lendemain",
+            "valeur": 2,
+            "item_id": null,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "chantier_id": 101,
+        "job_id": 5,
+        "action": "Organiser les défenses",
+        "ordre": 3,
+        "mode_cout_pa": "fixe",
+        "pa_metier": 1,
+        "limite_jour_metier": 1,
+        "pa_autres": 2,
+        "limite_jour_autres": 1,
+        "notes": [
+          {
+            "texte": "Bonus total de la tour plafonné à 150 de défense. Valeurs par défaut d'une ville : elles peuvent varier selon la ville.",
+            "a_verifier": false
+          }
+        ],
+        "gains": [
+          {
+            "profil": "metier",
+            "type": "defense_temporaire",
+            "valeur": 10,
+            "item_id": null,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": "autres",
+            "type": "defense_temporaire",
+            "valeur": 5,
+            "item_id": null,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "chantier_id": 148,
+        "job_id": 6,
+        "action": "Trouver de l'eau",
+        "ordre": 4,
+        "mode_cout_pa": "fixe",
+        "pa_metier": 3,
+        "limite_jour_metier": 1,
+        "pa_autres": 3,
+        "limite_jour_autres": 1,
+        "notes": [],
+        "gains": [
+          {
+            "profil": "metier",
+            "type": "objet",
+            "valeur": null,
+            "item_id": 220,
+            "quantite": 1,
+            "probabilite": 100,
+            "groupe": 1,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": "metier",
+            "type": "objet",
+            "valeur": null,
+            "item_id": 221,
+            "quantite": 1,
+            "probabilite": 50,
+            "groupe": 2,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": "metier",
+            "type": "objet",
+            "valeur": null,
+            "item_id": 221,
+            "quantite": 2,
+            "probabilite": 50,
+            "groupe": 2,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": "autres",
+            "type": "objet",
+            "valeur": null,
+            "item_id": 220,
+            "quantite": 1,
+            "probabilite": 50,
+            "groupe": 1,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": "autres",
+            "type": "objet",
+            "valeur": null,
+            "item_id": 221,
+            "quantite": 1,
+            "probabilite": 50,
+            "groupe": 1,
+            "texte": null,
+            "a_verifier": false
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "chantier_id": 165,
+        "job_id": 7,
+        "action": "Tenter une capture",
+        "ordre": 5,
+        "mode_cout_pa": "fixe",
+        "pa_metier": 0,
+        "limite_jour_metier": 1,
+        "pa_autres": 0,
+        "limite_jour_autres": 1,
+        "notes": [
+          {
+            "texte": "3 nourritures différentes, prises dans la banque. Impossible pour un banni.",
+            "a_verifier": false
+          }
+        ],
+        "gains": [
+          {
+            "profil": "metier",
+            "type": "score_piege",
+            "valeur": 5,
+            "item_id": null,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": "autres",
+            "type": "score_piege",
+            "valeur": 0,
+            "item_id": null,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "chantier_id": 152,
+        "job_id": 8,
+        "action": "Transformer à l'Établi",
+        "ordre": 6,
+        "mode_cout_pa": "surcout_atelier",
+        "pa_metier": 3,
+        "limite_jour_metier": 1,
+        "pa_autres": 5,
+        "limite_jour_autres": 1,
+        "notes": [
+          {
+            "texte": "Coût de l'atelier : 3 PA, −1 avec une scie, −1 avec la Manufacture.",
+            "a_verifier": false
+          }
+        ],
+        "gains": [
+          {
+            "profil": null,
+            "type": "recette_au_choix",
+            "valeur": null,
+            "item_id": 142,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": null,
+            "type": "recette_au_choix",
+            "valeur": null,
+            "item_id": 145,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": null,
+            "type": "recette_au_choix",
+            "valeur": null,
+            "item_id": 143,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": null,
+            "type": "recette_au_choix",
+            "valeur": null,
+            "item_id": 71,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": null,
+            "type": "recette_au_choix",
+            "valeur": null,
+            "item_id": 73,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": null,
+            "type": "recette_au_choix",
+            "valeur": null,
+            "item_id": 117,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": null,
+            "type": "recette_au_choix",
+            "valeur": null,
+            "item_id": 307,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          },
+          {
+            "profil": null,
+            "type": "recette_exclue",
+            "valeur": null,
+            "item_id": 72,
+            "quantite": null,
+            "probabilite": null,
+            "groupe": null,
+            "texte": null,
+            "a_verifier": false
+          }
+        ]
+      }
+    ],
+    "piege": {
+      "nombre_appats": 3,
+      "malus_empoisonne": -1,
+      "a_verifier": true,
+      "objet_echec_id": 400,
+      "appats": {
+        "4": 7,
+        "44": 7,
+        "45": 5,
+        "59": 1,
+        "79": 1,
+        "89": 3,
+        "119": 1,
+        "120": 3,
+        "121": 5,
+        "122": 7,
+        "123": 5,
+        "124": 3,
+        "125": 1,
+        "126": 0,
+        "127": 3,
+        "129": 3,
+        "134": 0,
+        "149": 1,
+        "171": 7,
+        "172": 1,
+        "199": 0,
+        "203": 3,
+        "204": 0,
+        "219": 5,
+        "225": 1,
+        "235": 0,
+        "245": 1,
+        "246": 5,
+        "269": 5,
+        "297": 0,
+        "313": 3,
+        "344": 7,
+        "350": 3,
+        "376": 0,
+        "398": 0,
+        "400": 0,
+        "401": 0,
+        "403": 0
+      },
+      "paliers": [
+        {
+          "score_min": 0,
+          "quantite": 1,
+          "animaux": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            270,
+            282
+          ]
+        },
+        {
+          "score_min": 6,
+          "quantite": 2,
+          "animaux": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            270,
+            282
+          ]
+        },
+        {
+          "score_min": 10,
+          "quantite": 3,
+          "animaux": [
+            36,
+            37,
+            38,
+            40
+          ]
+        },
+        {
+          "score_min": 15,
+          "quantite": 3,
+          "animaux": [
+            39,
+            41,
+            270,
+            282
+          ]
+        },
+        {
+          "score_min": 20,
+          "quantite": 4,
+          "animaux": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            270,
+            282
+          ]
+        }
+      ],
+      "echecs": [
+        {
+          "captures_min": 0,
+          "taux": 0
+        },
+        {
+          "captures_min": 100,
+          "taux": 13
+        },
+        {
+          "captures_min": 200,
+          "taux": 26
+        },
+        {
+          "captures_min": 300,
+          "taux": 39
+        }
+      ]
+    }
   }
 }
