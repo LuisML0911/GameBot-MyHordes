@@ -1313,6 +1313,17 @@
           "y": 3
         }
       }
+    },
+    "20261129_204159_198": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8156949"
+        }
+      }
     }
   },
   "day1": {
