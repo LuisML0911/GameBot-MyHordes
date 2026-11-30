@@ -2301,6 +2301,92 @@
           "y": 2
         }
       }
+    },
+    "20261130_201510_592": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8157029"
+        }
+      }
+    },
+    "20261130_201510_789": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157029/29937554",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261130_201510_992": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157029/30001814",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261130_201516_241": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157029/30011287",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261130_201516_576": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157029/30002028",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261130_201519_128": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157029/30004908",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261130_201522_087": {
+      "request": {
+        "url": "/api/beyond/desert/action",
+        "method": "POST",
+        "body": {
+          "item": "29947772",
+          "action": null
+        }
+      }
+    },
+    "20261130_201543_539": {
+      "request": {
+        "url": "/api/beyond/desert/move",
+        "method": "POST",
+        "body": {
+          "x": 1,
+          "y": 3
+        }
+      }
     }
   },
   "day1": {
@@ -4527,7 +4613,7 @@
       ],
       "tNotDried": 16,
       "tOpt": 33,
-      "currentPoss": 5
+      "currentPoss": 6
     },
     "referenceStep": 5
   }
