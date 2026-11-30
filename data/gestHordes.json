@@ -29,12 +29,12 @@
         },
         "lvl_t_d_g": 0,
         "defense_data": {
-          "total": 140,
+          "total": 141,
           "buildings": 65,
           "upgrades": 0,
           "objet": 4,
           "bonus_od": 10,
-          "maison_citoyen": 36,
+          "maison_citoyen": 37,
           "gardiens": 25,
           "veilleurs": 0,
           "ames": 0,
@@ -43,7 +43,7 @@
           "day": 2,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 140,
+          "def_h_s_d": 141,
           "def_s_d": 0
         }
       },
@@ -2233,7 +2233,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 30/11/2026 à 18:57 par Carlos",
+      "date_dern_maj": "Dernière mise à jour le 30/11/2026 à 18:59 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -34427,7 +34427,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 2,
-          "fouille_maj_heure": "18:32:58",
+          "fouille_maj_heure": "18:59:34",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -34435,7 +34435,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "18:32:58",
+          "heure_maj": "18:59:34",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -65813,7 +65813,7 @@
         "devast": false,
         "water": 85,
         "saison": 19,
-        "date_time": "2026-11-30T18:57:08+01:00",
+        "date_time": "2026-11-30T18:59:34+01:00",
         "chaman": {
           "id": 26664,
           "id_my_hordes": 36504,
@@ -65821,9 +65821,9 @@
         },
         "guide": null,
         "update_by": {
-          "id": 28006,
-          "id_my_hordes": 37993,
-          "pseudo": "Carlos"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8438,
