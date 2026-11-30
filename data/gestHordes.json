@@ -2121,7 +2121,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 30/11/2026 à 02:49 par Milthx",
+      "date_dern_maj": "Dernière mise à jour le 30/11/2026 à 03:03 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -36731,7 +36731,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 2,
-          "fouille_maj_heure": "02:41:53",
+          "fouille_maj_heure": "03:03:36",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -36739,7 +36739,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "02:41:53",
+          "heure_maj": "03:03:36",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -65506,7 +65506,7 @@
         "devast": false,
         "water": 95,
         "saison": 19,
-        "date_time": "2026-11-30T02:49:09+01:00",
+        "date_time": "2026-11-30T03:03:36+01:00",
         "chaman": {
           "id": 26664,
           "id_my_hordes": 36504,
@@ -65514,9 +65514,9 @@
         },
         "guide": null,
         "update_by": {
-          "id": 19340,
-          "id_my_hordes": 28062,
-          "pseudo": "Milthx"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8438,
