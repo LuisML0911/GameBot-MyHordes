@@ -4534,6 +4534,50 @@
           "y": -1
         }
       }
+    },
+    "20261201_202810_766": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8157105"
+        }
+      }
+    },
+    "20261201_202811_246": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30020121",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261201_202818_555": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/29976420",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261201_202822_018": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30004907",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
     }
   },
   "day1": {
