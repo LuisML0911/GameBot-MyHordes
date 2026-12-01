@@ -1307,15 +1307,6 @@
           },
           "2": {
             "objet_sol": {
-              "24": {
-                "nbr_item": 1,
-                "nbr_item_casse": 0,
-                "id": 24,
-                "id_mh": 24,
-                "category_objet_id": 2,
-                "nbr_item_bank": 1,
-                "nbr_item_bank_casse": 0
-              },
               "108": {
                 "nbr_item": 1,
                 "nbr_item_casse": 0,
@@ -1769,7 +1760,7 @@
                 "nbr_item_bank_casse": 0
               },
               "248": {
-                "nbr_item": 2,
+                "nbr_item": 1,
                 "nbr_item_casse": 0,
                 "id": 248,
                 "id_mh": 248,
@@ -2176,7 +2167,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 01/12/2026 à 13:10 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 01/12/2026 à 13:28 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -34458,7 +34449,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 3,
-          "fouille_maj_heure": "13:10:28",
+          "fouille_maj_heure": "13:28:53",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -34466,7 +34457,7 @@
           "fouille_restante_maj_heure": "00:23:53",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "13:10:28",
+          "heure_maj": "13:28:53",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -34520,20 +34511,8 @@
           "status_bat": null,
           "items": [
             {
-              "id": 6248049,
-              "item_id": 24,
-              "nombre": 1,
-              "broken": false
-            },
-            {
               "id": 6248050,
               "item_id": 49,
-              "nombre": 1,
-              "broken": false
-            },
-            {
-              "id": 6248054,
-              "item_id": 248,
               "nombre": 1,
               "broken": false
             },
@@ -65951,7 +65930,7 @@
         "devast": false,
         "water": 77,
         "saison": 19,
-        "date_time": "2026-12-01T13:10:28+01:00",
+        "date_time": "2026-12-01T13:28:53+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
