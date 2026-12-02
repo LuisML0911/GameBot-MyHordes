@@ -2105,7 +2105,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 02/12/2026 à 18:41 par Carlos",
+      "date_dern_maj": "Dernière mise à jour le 02/12/2026 à 19:12 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -39054,7 +39054,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 3,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "18:40:08",
+          "fouille_maj_heure": "19:12:26",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -39062,7 +39062,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "18:40:08",
+          "heure_maj": "19:12:26",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -66043,7 +66043,7 @@
         "devast": false,
         "water": 44,
         "saison": 19,
-        "date_time": "2026-12-02T18:41:53+01:00",
+        "date_time": "2026-12-02T19:12:25+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
@@ -66055,9 +66055,9 @@
           "pseudo": "Nemesis"
         },
         "update_by": {
-          "id": 28006,
-          "id_my_hordes": 37993,
-          "pseudo": "Carlos"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8438,
