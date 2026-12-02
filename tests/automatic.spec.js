@@ -690,6 +690,11 @@ async function playInDeserted(){
 		*/
 		
 		if(currentSaved.route.currentPoss == 0 && currentPoss.x == 0 && currentPoss.y == 0){
+			try {
+				await doAction("/api/beyond/desert/rain", "POST", { mode: "role"})
+			}catch(err){
+				
+			}
 			// ir a la siguiente posición
 			const nextPoss = currentSaved.route.way[currentSaved.route.currentPoss + 1];
 			if((await doAction("/api/beyond/desert/move", "POST", { x: nextPoss.x, y: nextPoss.y })).error){
