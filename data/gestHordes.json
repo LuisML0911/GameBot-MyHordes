@@ -1703,7 +1703,7 @@
         "ressources_specifiques": {
           "water": 4,
           "potion": 0,
-          "b6": 12,
+          "b6": 13,
           "b7": 3,
           "alcool": 0,
           "drogue": 11,
@@ -1752,7 +1752,7 @@
           "10": 3,
           "20": 13,
           "30": 2,
-          "40": 1,
+          "40": 2,
           "120": 1,
           "130": 4,
           "160": 1,
@@ -1776,7 +1776,7 @@
           "760": 3,
           "810": 1,
           "820": 2,
-          "850": 4,
+          "850": 5,
           "880": 3,
           "920": 1,
           "980": 3,
@@ -1788,7 +1788,6 @@
           "1120": 10,
           "1140": 1,
           "1150": 1,
-          "1170": 1,
           "1180": 5,
           "1200": 2,
           "1210": 3,
@@ -2004,12 +2003,12 @@
         "max_pa": 30,
         "estim_day": 4,
         "estimation": {
-          "min_jour": 0,
-          "max_jour": 0,
+          "min_jour": 233,
+          "max_jour": 322,
           "maxed_jour": false,
-          "min_planif": null,
-          "max_planif": null,
-          "maxed_planif": null,
+          "min_planif": 0,
+          "max_planif": 0,
+          "maxed_planif": false,
           "day": 4
         }
       },
@@ -2070,7 +2069,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 02/12/2026 à 03:36 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 02/12/2026 à 03:40 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -38944,7 +38943,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 3,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "03:36:47",
+          "fouille_maj_heure": "03:40:37",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -38952,7 +38951,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "03:36:47",
+          "heure_maj": "03:40:37",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -65891,7 +65890,7 @@
         "devast": false,
         "water": 57,
         "saison": 19,
-        "date_time": "2026-12-02T03:36:46+01:00",
+        "date_time": "2026-12-02T03:40:36+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
