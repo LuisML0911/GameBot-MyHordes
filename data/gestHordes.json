@@ -56,10 +56,10 @@
         },
         "lvl_t_d_g": 0,
         "defense_data": {
-          "total": 330,
+          "total": 332,
           "buildings": 120,
           "upgrades": 0,
-          "objet": 10,
+          "objet": 12,
           "bonus_od": 10,
           "maison_citoyen": 32,
           "gardiens": 25,
@@ -70,7 +70,7 @@
           "day": 5,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 330,
+          "def_h_s_d": 332,
           "def_s_d": 0
         }
       },
@@ -1491,7 +1491,7 @@
                 "id": 112,
                 "id_mh": 112,
                 "category_objet_id": 8,
-                "nbr_item_bank": 10,
+                "nbr_item_bank": 8,
                 "nbr_item_bank_casse": 0
               },
               "128": {
@@ -1627,7 +1627,7 @@
           }
         },
         "ressources_specifiques": {
-          "water": 8,
+          "water": 6,
           "potion": 1,
           "b6": 17,
           "b7": 1,
@@ -1675,7 +1675,7 @@
           }
         ],
         "items_banque": {
-          "10": 7,
+          "10": 5,
           "20": 13,
           "40": 3,
           "50": 1,
@@ -1715,7 +1715,8 @@
           "1050": 3,
           "1080": 1,
           "1110": 6,
-          "1120": 10,
+          "1120": 8,
+          "1130": 2,
           "1160": 1,
           "1180": 4,
           "1200": 2,
@@ -1997,7 +1998,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 03/12/2026 à 00:33 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 03/12/2026 à 00:47 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -36547,7 +36548,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 5,
-          "fouille_maj_heure": "00:33:02",
+          "fouille_maj_heure": "00:47:55",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -36555,7 +36556,7 @@
           "fouille_restante_maj_heure": "22:44:15",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "00:33:02",
+          "heure_maj": "00:47:55",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -65970,7 +65971,7 @@
         "devast": false,
         "water": 48,
         "saison": 19,
-        "date_time": "2026-12-03T00:33:01+01:00",
+        "date_time": "2026-12-03T00:47:55+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
