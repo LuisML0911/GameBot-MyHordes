@@ -824,7 +824,7 @@
                 "id": 49,
                 "id_mh": 49,
                 "category_objet_id": 1,
-                "nbr_item_bank": 15,
+                "nbr_item_bank": 13,
                 "nbr_item_bank_casse": 0
               },
               "50": {
@@ -878,7 +878,7 @@
                 "id": 136,
                 "id_mh": 136,
                 "category_objet_id": 1,
-                "nbr_item_bank": 10,
+                "nbr_item_bank": 7,
                 "nbr_item_bank_casse": 0
               },
               "137": {
@@ -1414,7 +1414,7 @@
                 "nbr_item_bank_casse": 0
               },
               "112": {
-                "nbr_item": 8,
+                "nbr_item": 9,
                 "nbr_item_casse": 0,
                 "id": 112,
                 "id_mh": 112,
@@ -1564,10 +1564,10 @@
           }
         },
         "ressources_specifiques": {
-          "water": 23,
+          "water": 24,
           "potion": 0,
           "b6": 17,
-          "b7": 3,
+          "b7": 2,
           "alcool": 2,
           "drogue": 9,
           "drogue_pa": 1
@@ -1612,7 +1612,7 @@
           }
         ],
         "items_banque": {
-          "10": 22,
+          "10": 23,
           "20": 10,
           "40": 3,
           "50": 1,
@@ -1632,7 +1632,7 @@
           "430": 1,
           "440": 1,
           "480": 3,
-          "490": 15,
+          "490": 13,
           "500": 27,
           "520": 4,
           "580": 4,
@@ -1664,7 +1664,7 @@
           "1270": 1,
           "1340": 1,
           "1350": 1,
-          "1360": 10,
+          "1360": 7,
           "1370": 5,
           "1400": 1,
           "1460": 1,
@@ -1678,7 +1678,7 @@
           "1610": 2,
           "1630": 2,
           "1700": 1,
-          "1720": 2,
+          "1720": 1,
           "1740": 1,
           "1780": 1,
           "2000": 3,
@@ -1698,7 +1698,6 @@
           "2820": 1,
           "2840": 4,
           "2850": 1,
-          "2960": 1,
           "3030": 1,
           "3360": 1
         }
@@ -1872,8 +1871,8 @@
         "max_pa": 30,
         "estim_day": 6,
         "estimation": {
-          "min_jour": 4760,
-          "max_jour": 9002,
+          "min_jour": 4320,
+          "max_jour": 7073,
           "maxed_jour": false,
           "min_planif": 0,
           "max_planif": 0,
@@ -1938,7 +1937,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 04/12/2026 à 12:51 par Carlos",
+      "date_dern_maj": "Dernière mise à jour le 04/12/2026 à 13:04 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1953,7 +1952,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 13,
+        "water": 11,
         "saison": 19,
         "origin": 2,
         "map_id": 8438,
@@ -34094,7 +34093,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 6,
-          "fouille_maj_heure": "12:42:14",
+          "fouille_maj_heure": "13:04:22",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -34102,7 +34101,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "12:42:14",
+          "heure_maj": "13:04:22",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -34200,6 +34199,12 @@
             {
               "id": 6267431,
               "item_id": 309,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6267744,
+              "item_id": 112,
               "nombre": 1,
               "broken": false
             }
@@ -66125,9 +66130,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 13,
+        "water": 11,
         "saison": 19,
-        "date_time": "2026-12-04T12:51:13+01:00",
+        "date_time": "2026-12-04T13:04:22+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
@@ -66139,9 +66144,9 @@
           "pseudo": "Carlos"
         },
         "update_by": {
-          "id": 28006,
-          "id_my_hordes": 37993,
-          "pseudo": "Carlos"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8438,
