@@ -1825,8 +1825,8 @@
         "max_pa": 30,
         "estim_day": 6,
         "estimation": {
-          "min_jour": 3760,
-          "max_jour": 5787,
+          "min_jour": 3290,
+          "max_jour": 7716,
           "maxed_jour": false,
           "min_planif": 0,
           "max_planif": 0,
@@ -1891,7 +1891,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 04/12/2026 à 04:40 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 04/12/2026 à 05:12 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -36572,7 +36572,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 6,
-          "fouille_maj_heure": "04:40:15",
+          "fouille_maj_heure": "05:12:20",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -36580,7 +36580,7 @@
           "fouille_restante_maj_heure": "22:44:15",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "04:40:15",
+          "heure_maj": "05:12:20",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -66007,7 +66007,7 @@
         "devast": false,
         "water": 15,
         "saison": 19,
-        "date_time": "2026-12-04T04:40:14+01:00",
+        "date_time": "2026-12-04T05:12:20+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
