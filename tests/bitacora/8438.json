@@ -21133,7 +21133,8 @@
           "y": -1,
           "dried": false,
           "opt": 3,
-          "purged": true
+          "purged": true,
+          "digged": true
         },
         {
           "x": 4,
