@@ -9992,6 +9992,82 @@
           "y": 0
         }
       }
+    },
+    "20261204_232339_932": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8157054"
+        }
+      }
+    },
+    "20261204_232340_230": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157054/30094165",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261204_232343_386": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157054/30094157",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261204_232347_391": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157054/30036773",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261204_232351_145": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157054/30042624",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261204_232351_696": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157054/30080619",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261204_232355_881": {
+      "request": {
+        "url": "/api/beyond/desert/action",
+        "method": "POST",
+        "body": {
+          "item": "29947772",
+          "action": null
+        }
+      }
     }
   },
   "day1": {
