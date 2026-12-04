@@ -10326,6 +10326,48 @@
           "y": -1
         }
       }
+    },
+    "20261204_233642_712": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8157105"
+        }
+      }
+    },
+    "20261204_233646_296": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30094165",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261204_233646_556": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30094157",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261204_233649_037": {
+      "request": {
+        "url": "/api/beyond/desert/heroic",
+        "method": "POST",
+        "body": {
+          "action": "3"
+        }
+      }
     }
   },
   "day1": {
@@ -10478,7 +10520,7 @@
   "heroicAction": {
     "hallazgo": true,
     "retorno": true,
-    "golpe": true,
+    "golpe": false,
     "pa": true
   },
   "test": {
@@ -21090,7 +21132,8 @@
           "x": 4,
           "y": -1,
           "dried": false,
-          "opt": 3
+          "opt": 3,
+          "purged": true
         },
         {
           "x": 4,
@@ -21163,6 +21206,7 @@
       "tOpt": 19,
       "currentPoss": 5
     },
-    "referenceStep": 5
+    "referenceStep": 5,
+    "usedHeroicAction": true
   }
 }
