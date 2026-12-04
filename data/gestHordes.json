@@ -217,10 +217,10 @@
             "uppercut": true,
             "vlm": true,
             "don_jh": true,
-            "x": -3,
+            "x": -4,
             "y": -3,
             "en_ville": false,
-            "pos_x": 13,
+            "pos_x": 12,
             "pos_y": 17,
             "nb_camping": 0,
             "nb_camping_pro_noob": 6,
@@ -1876,8 +1876,8 @@
         "max_pa": 30,
         "estim_day": 6,
         "estimation": {
-          "min_jour": 4383,
-          "max_jour": 9002,
+          "min_jour": 2922,
+          "max_jour": 8359,
           "maxed_jour": false,
           "min_planif": 0,
           "max_planif": 0,
@@ -1942,7 +1942,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 04/12/2026 à 16:46 par Milthx",
+      "date_dern_maj": "Dernière mise à jour le 04/12/2026 à 17:04 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -33993,7 +33993,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 3,
           "fouille_maj_day": 6,
-          "fouille_maj_heure": "16:43:34",
+          "fouille_maj_heure": "17:04:22",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -34001,7 +34001,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "16:43:34",
+          "heure_maj": "17:04:22",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -43838,7 +43838,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 0,
+          "pdc": 6,
           "dried": false,
           "danger": 0,
           "tag": null,
@@ -43924,7 +43924,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 6,
+          "pdc": 0,
           "dried": true,
           "danger": 0,
           "tag": 5,
@@ -66136,7 +66136,7 @@
         "devast": false,
         "water": 6,
         "saison": 19,
-        "date_time": "2026-12-04T16:46:07+01:00",
+        "date_time": "2026-12-04T17:04:21+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
@@ -66148,9 +66148,9 @@
           "pseudo": "Carlos"
         },
         "update_by": {
-          "id": 19340,
-          "id_my_hordes": 28062,
-          "pseudo": "Milthx"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8438,
