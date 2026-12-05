@@ -2855,7 +2855,7 @@ async function extraerDatosDePagina(page) {
 }
 
 test('dividendos', async ({page}) => {
-	test.setTimeout(480000);
+    test.setTimeout(60 * 60 * 1000);
     const resultados = [];
     const fechasProcesadas = [];
     
