@@ -2779,44 +2779,39 @@ async function enviarTelegram(mensaje) {
     });
 }
 
+// 🔄 FUNCIÓN OPTIMIZADA: Usa la API interna de Nasdaq a través del contexto del navegador
 async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
-    let tempPage = null;
     try {
-        tempPage = await context.newPage();
-        // Navegamos a la página de la acción en minúsculas (Nasdaq lo requiere así en la URL)
-        await tempPage.goto(`https://www.nasdaq.com/market-activity/stocks/${ticker.toLowerCase()}`, {
-            waitUntil: 'domcontentloaded',
-            timeout: 15000
-        });
-
-        // Extraemos el precio buscando patrones de moneda en el DOM
-        const precio = await tempPage.evaluate(() => {
-            // Buscamos cualquier elemento que tenga el formato de precio principal (ej: "$150.25")
-            // Nasdaq suele poner el precio principal en contenedores destacados.
-            const elementos = document.querySelectorAll('div, span');
-            for (const el of elementos) {
-                const texto = el.textContent.trim();
-                // Regex para encontrar precios como $123.45 o 123.45
-                if (/^\$?[\d,]+\.\d{2}$/.test(texto)) {
-                    const valor = parseFloat(texto.replace(/[\$,]/g, ''));
-                    // Filtramos valores que sean demasiado pequeños (como cambios porcentuales) 
-                    // o demasiado grandes. El precio de la acción suele ser el primer valor grande válido.
-                    if (valor > 1.0) { 
-                        return valor;
-                    }
-                }
+        // Hacemos la petición usando la identidad del navegador (evita bloqueos y es instantáneo)
+        const response = await context.request.get(`https://qcapi.nasdaq.com/api/quote/${ticker}/summary?assetclass=STOCKS`, {
+            headers: {
+                'Referer': 'https://www.nasdaq.com/market-activity/dividends',
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+                'Accept': 'application/json'
             }
-            return null;
         });
-
-        await tempPage.close();
-        return precio;
-
-    } catch (error) {
-        if (tempPage) await tempPage.close().catch(() => {});
         
+        // Si Nasdaq nos bloquea, lanzamos error para activar el reintento
+        if (response.status() === 403 || response.status() === 429) {
+            throw new Error(`Bloqueo del servidor (HTTP ${response.status()})`);
+        }
+
+        if (response.ok()) {
+            const data = await response.json();
+            // Nasdaq a veces cambia el nombre del campo, probamos las ubicaciones más comunes
+            const precio = data.summary?.regularMarketPrice || data.summary?.lastSalePrice || data.quote?.lastSalePrice;
+            
+            if (precio && !isNaN(parseFloat(precio))) {
+                return parseFloat(precio);
+            }
+        }
+        
+        // Si no hay precio válido, forzamos un error para que salte la lógica de reintentos
+        throw new Error('Precio no encontrado en la respuesta JSON');
+        
+    } catch (error) {
         if (intentoActual < MAX_REINTENTOS) {
-            console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló. Esperando 5s...`);
+            console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló (${error.message}). Esperando 5s...`);
             await new Promise(r => setTimeout(r, TIEMPO_ESPERA_REINTENTO));
             console.log(`  🔄 ${ticker}: Reintentando (${intentoActual + 1}/${MAX_REINTENTOS})...`);
             return obtenerPrecioConPlaywright(context, ticker, intentoActual + 1);
