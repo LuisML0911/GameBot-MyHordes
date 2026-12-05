@@ -2862,7 +2862,7 @@ async function extraerDatosDePagina(page) {
     });
 }
 
-test('dividendos' async ({ page, context }) => {
+test('dividendos', async ({ page, context }) => {
     test.setTimeout(60 * 60 * 1000);
 
     console.log('🚀 Iniciando scraper de dividendos de Nasdaq...');
