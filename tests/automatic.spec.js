@@ -13,6 +13,7 @@ const util = require('util');
 const readFile = util.promisify(fs.readFile);
 const zlib = require('zlib');
 const GIFEncoder = require('gif-encoder-2')
+const https = require('https');
 
 //constantes
 let pag = undefined;
@@ -2734,3 +2735,234 @@ async function createGifFromPngs(inputDir, outputFile, delay = 250) {
 
     return outputFile;
 }
+
+
+
+
+
+
+
+
+
+
+const { chromium } = require('playwright');
+
+// ============================================
+// CONFIGURACIÓN - REEMPLAZA CON TUS DATOS
+// ============================================
+const TELEGRAM_BOT_TOKEN = 'TU_BOT_TOKEN_AQUI';
+const TELEGRAM_CHAT_ID = 'TU_CHAT_ID_AQUI';
+const MIN_RENTABILIDAD = 5; // Porcentaje mínimo para notificar
+const DIAS_A_BUSCAR = 15;
+// ============================================
+
+async function enviarTelegram(mensaje) {
+    return new Promise((resolve, reject) => {
+        const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`;
+        const postData = JSON.stringify({
+            chat_id: TELEGRAM_CHAT_ID,
+            text: mensaje,
+            parse_mode: 'HTML'
+        });
+
+        const options = {
+            hostname: 'api.telegram.org',
+            port: 443,
+            path: `/bot${TELEGRAM_BOT_TOKEN}/sendMessage`,
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Content-Length': Buffer.byteLength(postData)
+            }
+        };
+
+        const req = https.request(options, (res) => {
+            let data = '';
+            res.on('data', (chunk) => data += chunk);
+            res.on('end', () => resolve(data));
+        });
+
+        req.on('error', reject);
+        req.write(postData);
+        req.end();
+    });
+}
+
+async function obtenerPrecioYahoo(ticker) {
+    return new Promise((resolve, reject) => {
+        const url = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}?range=1d&interval=1d`;
+        
+        https.get(url, (res) => {
+            let data = '';
+            res.on('data', (chunk) => data += chunk);
+            res.on('end', () => {
+                try {
+                    const json = JSON.parse(data);
+                    if (json.chart?.result?.[0]?.meta?.regularMarketPrice) {
+                        resolve(json.chart.result[0].meta.regularMarketPrice);
+                    } else {
+                        resolve(null);
+                    }
+                } catch (e) {
+                    resolve(null);
+                }
+            });
+        }).on('error', () => resolve(null));
+    });
+}
+
+async function extraerDatosDePagina(page) {
+    return await page.evaluate(() => {
+        function buscarEnTodoElDOM(root, selector) {
+            let resultados = [];
+            if (root.querySelectorAll) {
+                root.querySelectorAll(selector).forEach(el => resultados.push(el));
+                root.querySelectorAll('*').forEach(el => {
+                    if (el.shadowRoot) {
+                        resultados = resultados.concat(buscarEnTodoElDOM(el.shadowRoot, selector));
+                    }
+                });
+            }
+            return resultados;
+        }
+
+        const todasLasCeldas = buscarEnTodoElDOM(document, 'div[part="table-cell"]');
+        const datos = [];
+        const totalAcciones = Math.floor(todasLasCeldas.length / 8);
+        
+        for (let i = 0; i < totalAcciones; i++) {
+            const baseIndex = i * 8;
+            const ticker = todasLasCeldas[baseIndex].textContent.trim();
+            const dividendo = todasLasCeldas[baseIndex + 5].textContent.trim();
+            
+            if (ticker && ticker.length <= 6 && /^[A-Z.]+$/.test(ticker)) {
+                datos.push({
+                    Ticker: ticker,
+                    DividendoPropuesto: parseFloat(dividendo) || 0
+                });
+            }
+        }
+        
+        return datos;
+    });
+}
+
+test('dividendos', async ({page}) => {
+    const resultados = [];
+    const fechasProcesadas = [];
+    
+    try {
+        // Navegar a la página principal
+        console.log('📅 Cargando calendario de dividendos...');
+        await page.goto('https://www.nasdaq.com/market-activity/dividends', {
+            waitUntil: 'networkidle',
+            timeout: 60000
+        });
+        
+        // Esperar a que cargue el time-belt
+        await page.waitForSelector('.time-belt__item', { timeout: 30000 });
+        
+        // Obtener todos los botones de días
+        const botonesDias = await page.$$('.time-belt__item');
+        console.log(`📊 Encontrados ${botonesDias.length} días disponibles`);
+        
+        const diasAProcesar = Math.min(botonesDias.length, DIAS_A_BUSCAR);
+        
+        // Iterar por cada día
+        for (let i = 0; i < diasAProcesar; i++) {
+            const boton = botonesDias[i];
+            const fechaTexto = await boton.getAttribute('aria-label');
+            console.log(`\n📆 Procesando: ${fechaTexto} (${i + 1}/${diasAProcesar})`);
+            
+            // Hacer clic en el día
+            await boton.click();
+            
+            // Esperar a que cargue la tabla
+            await page.waitForTimeout(3000);
+            
+            // Extraer datos de la página
+            const datosDia = await extraerDatosDePagina(page);
+            console.log(`✅ Encontradas ${datosDia.length} acciones para este día`);
+            
+            // Guardar datos con la fecha
+            for (const dato of datosDia) {
+                resultados.push({
+                    ...dato,
+                    Fecha: fechaTexto.replace('Click to view data for ', ''),
+                    PrecioActual: null,
+                    Rentabilidad: null
+                });
+            }
+            
+            fechasProcesadas.push(fechaTexto);
+            
+            // Pausa entre días
+            await page.waitForTimeout(1000);
+        }
+        
+        console.log(`\n💰 Consultando precios para ${resultados.length} acciones...`);
+        
+        // Consultar precios únicos
+        const tickersUnicos = [...new Set(resultados.map(r => r.Ticker))];
+        const preciosCache = {};
+        
+        for (let i = 0; i < tickersUnicos.length; i++) {
+            const ticker = tickersUnicos[i];
+            console.log(`📈 Consultando ${ticker}... (${i + 1}/${tickersUnicos.length})`);
+            
+            const precio = await obtenerPrecioYahoo(ticker);
+            preciosCache[ticker] = precio;
+            
+            // Pausa para no saturar la API
+            await new Promise(r => setTimeout(r, 300));
+        }
+        
+        // Calcular rentabilidades
+        for (const item of resultados) {
+            const precio = preciosCache[item.Ticker];
+            if (precio && item.DividendoPropuesto > 0) {
+                item.PrecioActual = precio;
+                item.Rentabilidad = (item.DividendoPropuesto / precio) * 100;
+            }
+        }
+        
+        // Filtrar los que tienen al menos 5% de rentabilidad
+        const oportunidades = resultados.filter(r => r.Rentabilidad >= MIN_RENTABILIDAD);
+        
+        console.log(`\n✅ Proceso completado`);
+        console.log(`📊 Total de acciones analizadas: ${resultados.length}`);
+        console.log(`🎯 Oportunidades con >= ${MIN_RENTABILIDAD}% de rentabilidad: ${oportunidades.length}`);
+        
+        if (oportunidades.length > 0) {
+            console.log('\n🔔 Enviando notificación a Telegram...');
+            
+            let mensaje = `<b>🚨 OPORTUNIDADES DE DIVIDENDOS</b>\n\n`;
+            mensaje += `Se encontraron <b>${oportunidades.length}</b> acciones con rentabilidad ≥ ${MIN_RENTABILIDAD}%\n\n`;
+            
+            for (const op of oportunidades) {
+                mensaje += `<b>${op.Ticker}</b>\n`;
+                mensaje += `📅 Fecha: ${op.Fecha}\n`;
+                mensaje += `💰 Dividendo: $${op.DividendoPropuesto.toFixed(2)}\n`;
+                mensaje += `💵 Precio: $${op.PrecioActual.toFixed(2)}\n`;
+                mensaje += `📈 Rentabilidad: <b>${op.Rentabilidad.toFixed(2)}%</b>\n\n`;
+            }
+            
+            mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
+            
+            await sendTelegramMessage(mensaje);
+            console.log('✅ Notificación enviada a Telegram');
+        } else {
+            console.log('ℹ️ No se encontraron oportunidades con la rentabilidad mínima especificada');
+        }
+        
+    } catch (error) {
+        console.error('❌ Error durante la ejecución:', error);
+    } finally {
+        await browser.close();
+    }
+});
+
+
+
+
+
