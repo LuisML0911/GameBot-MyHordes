@@ -2741,11 +2741,6 @@ async function createGifFromPngs(inputDir, outputFile, delay = 250) {
 
 
 
-// ============================================
-// CONFIGURACIÓN - REEMPLAZA CON TUS DATOS
-// ============================================
-const TELEGRAM_BOT_TOKEN = 'TU_BOT_TOKEN_AQUI';
-const TELEGRAM_CHAT_ID = 'TU_CHAT_ID_AQUI';
 const MIN_RENTABILIDAD = 5; // Porcentaje mínimo para notificar
 const DIAS_A_BUSCAR = 15;
 // ============================================
@@ -2860,13 +2855,6 @@ async function extraerDatosDePagina(page) {
 }
 
 test('dividendos', async ({page}) => {
-    console.log('🚀 Iniciando scraper de dividendos de Nasdaq...');
-    console.log(`⚙️  Configuración: ${MAX_REINTENTOS} reintentos con ${TIEMPO_ESPERA_REINTENTO/1000}s de espera entre cada uno`);
-    
-    const browser = await chromium.launch({ headless: false });
-    const context = await browser.newContext();
-    const page = await context.newPage();
-    
     const resultados = [];
     const fechasProcesadas = [];
     
