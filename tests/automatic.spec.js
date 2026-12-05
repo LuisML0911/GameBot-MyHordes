@@ -2743,8 +2743,8 @@ async function createGifFromPngs(inputDir, outputFile, delay = 250) {
 
 const MIN_RENTABILIDAD = 5; // Porcentaje mínimo para notificar
 const DIAS_A_BUSCAR = 15;
-const MAX_REINTENTOS = 3; // <--- ESTA VARIABLE FALTABA
-const TIEMPO_ESPERA_REINTENTO = 5000; // 5 segundos en milisegundos
+const MAX_REINTENTOS = 2; // <--- ESTA VARIABLE FALTABA
+const TIEMPO_ESPERA_REINTENTO = 1000; // 5 segundos en milisegundos
 // ============================================
 
 async function enviarTelegram(mensaje) {
@@ -2779,27 +2779,51 @@ async function enviarTelegram(mensaje) {
     });
 }
 
+// 🔄 FUNCIÓN MEJORADA: Consulta de precio con Proxy y Headers reales para evitar bloqueos
 async function obtenerPrecioYahoo(ticker, intentoActual = 1) {
-    return new Promise((resolve, reject) => {
-        const url = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}?range=1d&interval=1d`;
+    return new Promise((resolve) => {
+        const yahooUrl = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}?range=1d&interval=1d`;
         
-        https.get(url, (res) => {
+        // Usamos corsproxy.io para evitar el bloqueo de IP de GitHub Actions
+        const proxyUrl = `https://corsproxy.io/?${encodeURIComponent(yahooUrl)}`;
+        
+        const options = {
+            headers: {
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+                'Accept': 'application/json',
+                'Accept-Language': 'en-US,en;q=0.9',
+                'Origin': 'https://finance.yahoo.com',
+                'Referer': 'https://finance.yahoo.com/'
+            }
+        };
+
+        https.get(proxyUrl, options, (res) => {
             let data = '';
             res.on('data', (chunk) => data += chunk);
             res.on('end', () => {
                 try {
+                    // Si el proxy o Yahoo devuelven un error, lo registramos
+                    if (res.statusCode !== 200) {
+                        console.log(`  ⚠️ ${ticker}: Respuesta con estado ${res.statusCode}`);
+                        resolve(null);
+                        return;
+                    }
+                    
                     const json = JSON.parse(data);
                     if (json.chart?.result?.[0]?.meta?.regularMarketPrice) {
                         resolve(json.chart.result[0].meta.regularMarketPrice);
                     } else {
-                        // Respuesta inválida, tratar como fallo
                         resolve(null);
                     }
                 } catch (e) {
+                    console.log(`  ⚠️ ${ticker}: Error al procesar datos: ${e.message}`);
                     resolve(null);
                 }
             });
-        }).on('error', () => resolve(null));
+        }).on('error', (err) => {
+            console.log(`  ⚠️ ${ticker}: Error de red: ${err.message}`);
+            resolve(null);
+        });
     }).then(async (precio) => {
         // Si obtuvimos el precio, lo devolvemos
         if (precio !== null) {
@@ -2808,7 +2832,7 @@ async function obtenerPrecioYahoo(ticker, intentoActual = 1) {
         
         // Si no obtuvimos precio y aún quedan reintentos, esperamos y reintentamos
         if (intentoActual < MAX_REINTENTOS) {
-            console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló. Esperando 5 segundos para reintentar...`);
+            console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló. Esperando 5s...`);
             await new Promise(r => setTimeout(r, TIEMPO_ESPERA_REINTENTO));
             console.log(`  🔄 ${ticker}: Reintentando (${intentoActual + 1}/${MAX_REINTENTOS})...`);
             return obtenerPrecioYahoo(ticker, intentoActual + 1);
@@ -2972,7 +2996,7 @@ test('dividendos', async ({page}) => {
             
             mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
             
-            await enviarTelegram(mensaje);
+            await sendTelegramMessage(mensaje);
             console.log('✅ Notificación enviada a Telegram');
         } else {
             console.log('ℹ️ No se encontraron oportunidades con la rentabilidad mínima especificada');
@@ -2986,7 +3010,7 @@ test('dividendos', async ({page}) => {
             }
             mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
             
-            await enviarTelegram(mensaje);
+            await sendTelegramMessage(mensaje);
             console.log('✅ Notificación de resumen enviada a Telegram');
         }
         
