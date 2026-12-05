@@ -2378,8 +2378,9 @@ async function sendTelegramMessage(message) {
       `https://api.telegram.org/bot${botToken}/sendMessage`,
       {
         data: {
-          chat_id: chatId,
-          text: message,
+			chat_id: chatId,
+			text: message,
+			parse_mode: 'MarkdownV2'
         },
       }
     );
