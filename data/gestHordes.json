@@ -733,7 +733,7 @@
                 "id": 35,
                 "id_mh": 35,
                 "category_objet_id": 1,
-                "nbr_item_bank": 5,
+                "nbr_item_bank": 6,
                 "nbr_item_bank_casse": 0
               },
               "49": {
@@ -742,7 +742,7 @@
                 "id": 49,
                 "id_mh": 49,
                 "category_objet_id": 1,
-                "nbr_item_bank": 36,
+                "nbr_item_bank": 35,
                 "nbr_item_bank_casse": 0
               },
               "50": {
@@ -751,7 +751,7 @@
                 "id": 50,
                 "id_mh": 50,
                 "category_objet_id": 1,
-                "nbr_item_bank": 34,
+                "nbr_item_bank": 31,
                 "nbr_item_bank_casse": 0
               },
               "65": {
@@ -787,7 +787,7 @@
                 "id": 111,
                 "id_mh": 111,
                 "category_objet_id": 1,
-                "nbr_item_bank": 6,
+                "nbr_item_bank": 7,
                 "nbr_item_bank_casse": 0
               },
               "136": {
@@ -796,7 +796,7 @@
                 "id": 136,
                 "id_mh": 136,
                 "category_objet_id": 1,
-                "nbr_item_bank": 4,
+                "nbr_item_bank": 5,
                 "nbr_item_bank_casse": 0
               },
               "137": {
@@ -805,7 +805,7 @@
                 "id": 137,
                 "id_mh": 137,
                 "category_objet_id": 1,
-                "nbr_item_bank": 2,
+                "nbr_item_bank": 5,
                 "nbr_item_bank_casse": 0
               },
               "138": {
@@ -832,7 +832,7 @@
                 "id": 142,
                 "id_mh": 142,
                 "category_objet_id": 1,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
               },
               "145": {
@@ -841,7 +841,7 @@
                 "id": 145,
                 "id_mh": 145,
                 "category_objet_id": 1,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
               },
               "279": {
@@ -1150,7 +1150,7 @@
                 "id": 23,
                 "id_mh": 23,
                 "category_objet_id": 6,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
               },
               "76": {
@@ -1500,13 +1500,13 @@
           }
         },
         "ressources_specifiques": {
-          "water": 27,
+          "water": 28,
           "potion": 0,
           "b6": 29,
-          "b7": 4,
+          "b7": 3,
           "alcool": 0,
-          "drogue": 5,
-          "drogue_pa": 1
+          "drogue": 3,
+          "drogue_pa": 0
         },
         "max_alter": {
           "112": 5,
@@ -1548,7 +1548,7 @@
           }
         ],
         "items_banque": {
-          "10": 26,
+          "10": 27,
           "20": 10,
           "30": 2,
           "40": 3,
@@ -1559,16 +1559,15 @@
           "190": 1,
           "200": 4,
           "220": 18,
-          "230": 1,
           "260": 1,
-          "350": 5,
+          "350": 6,
           "360": 3,
           "380": 2,
           "410": 2,
           "440": 1,
           "480": 4,
-          "490": 36,
-          "500": 34,
+          "490": 35,
+          "500": 31,
           "520": 3,
           "580": 4,
           "600": 16,
@@ -1588,9 +1587,8 @@
           "1010": 1,
           "1040": 1,
           "1050": 3,
-          "1110": 6,
+          "1110": 7,
           "1120": 11,
-          "1140": 1,
           "1160": 1,
           "1200": 2,
           "1210": 3,
@@ -1598,12 +1596,10 @@
           "1270": 2,
           "1340": 1,
           "1350": 2,
-          "1360": 4,
-          "1370": 2,
+          "1360": 5,
+          "1370": 5,
           "1390": 3,
           "1400": 1,
-          "1420": 1,
-          "1450": 1,
           "1460": 1,
           "1480": 3,
           "1490": 2,
@@ -1615,7 +1611,6 @@
           "1600": 2,
           "1610": 2,
           "1630": 1,
-          "1720": 1,
           "1740": 1,
           "1780": 1,
           "1840": 1,
@@ -1875,7 +1870,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 06/12/2026 à 00:28 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 06/12/2026 à 00:45 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1890,7 +1885,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 37,
+        "water": 34,
         "saison": 19,
         "origin": 2,
         "map_id": 8438,
@@ -37071,7 +37066,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 8,
-          "fouille_maj_heure": "00:28:37",
+          "fouille_maj_heure": "00:45:57",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -37079,7 +37074,7 @@
           "fouille_restante_maj_heure": "10:56:50",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "00:28:37",
+          "heure_maj": "00:45:57",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -66078,9 +66073,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 37,
+        "water": 34,
         "saison": 19,
-        "date_time": "2026-12-06T00:28:37+01:00",
+        "date_time": "2026-12-06T00:45:56+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
