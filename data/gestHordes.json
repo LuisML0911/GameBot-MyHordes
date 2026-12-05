@@ -782,7 +782,7 @@
                 "id": 65,
                 "id_mh": 65,
                 "category_objet_id": 1,
-                "nbr_item_bank": 7,
+                "nbr_item_bank": 8,
                 "nbr_item_bank_casse": 0
               },
               "67": {
@@ -809,7 +809,7 @@
                 "id": 111,
                 "id_mh": 111,
                 "category_objet_id": 1,
-                "nbr_item_bank": 5,
+                "nbr_item_bank": 6,
                 "nbr_item_bank_casse": 0
               },
               "136": {
@@ -1594,7 +1594,7 @@
           "520": 2,
           "580": 4,
           "600": 16,
-          "650": 7,
+          "650": 8,
           "670": 2,
           "780": 1,
           "810": 1,
@@ -1610,7 +1610,7 @@
           "1030": 1,
           "1040": 1,
           "1050": 3,
-          "1110": 5,
+          "1110": 6,
           "1120": 10,
           "1160": 1,
           "1200": 2,
@@ -1630,7 +1630,7 @@
           "1540": 3,
           "1560": 3,
           "1590": 7,
-          "1600": 1,
+          "1600": 2,
           "1610": 2,
           "1630": 1,
           "1720": 2,
@@ -1892,7 +1892,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 05/12/2026 à 03:19 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 05/12/2026 à 03:23 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -39759,7 +39759,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 3,
           "fouille_maj_day": 7,
-          "fouille_maj_heure": "03:19:06",
+          "fouille_maj_heure": "03:23:42",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -39767,7 +39767,7 @@
           "fouille_restante_maj_heure": "21:26:14",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "03:19:06",
+          "heure_maj": "03:23:42",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -66097,7 +66097,7 @@
         "devast": false,
         "water": 41,
         "saison": 19,
-        "date_time": "2026-12-05T03:19:06+01:00",
+        "date_time": "2026-12-05T03:23:42+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
