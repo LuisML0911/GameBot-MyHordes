@@ -10411,6 +10411,92 @@
           "action": "13"
         }
       }
+    },
+    "20261205_131946_385": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8157105"
+        }
+      }
+    },
+    "20261205_131946_653": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30094157",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_131953_145": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30101506",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_131956_587": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30021267",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_131959_702": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30022831",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_132003_165": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157105/30026367",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_132006_576": {
+      "request": {
+        "url": "/api/beyond/desert/action",
+        "method": "POST",
+        "body": {
+          "item": "29947772",
+          "action": null
+        }
+      }
+    },
+    "20261205_132026_308": {
+      "request": {
+        "url": "/api/beyond/desert/move",
+        "method": "POST",
+        "body": {
+          "x": 4,
+          "y": 0
+        }
+      }
     }
   },
   "day1": {
@@ -21247,7 +21333,7 @@
       ],
       "tNotDried": 9,
       "tOpt": 19,
-      "currentPoss": 5
+      "currentPoss": 6
     },
     "referenceStep": 5,
     "usedHeroicAction": true
