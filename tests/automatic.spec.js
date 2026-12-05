@@ -2741,12 +2741,6 @@ async function createGifFromPngs(inputDir, outputFile, delay = 250) {
 
 
 
-
-
-
-
-const { chromium } = require('playwright');
-
 // ============================================
 // CONFIGURACIÓN - REEMPLAZA CON TUS DATOS
 // ============================================
@@ -2788,7 +2782,7 @@ async function enviarTelegram(mensaje) {
     });
 }
 
-async function obtenerPrecioYahoo(ticker) {
+async function obtenerPrecioYahoo(ticker, intentoActual = 1) {
     return new Promise((resolve, reject) => {
         const url = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}?range=1d&interval=1d`;
         
@@ -2801,6 +2795,7 @@ async function obtenerPrecioYahoo(ticker) {
                     if (json.chart?.result?.[0]?.meta?.regularMarketPrice) {
                         resolve(json.chart.result[0].meta.regularMarketPrice);
                     } else {
+                        // Respuesta inválida, tratar como fallo
                         resolve(null);
                     }
                 } catch (e) {
@@ -2808,6 +2803,23 @@ async function obtenerPrecioYahoo(ticker) {
                 }
             });
         }).on('error', () => resolve(null));
+    }).then(async (precio) => {
+        // Si obtuvimos el precio, lo devolvemos
+        if (precio !== null) {
+            return precio;
+        }
+        
+        // Si no obtuvimos precio y aún quedan reintentos, esperamos y reintentamos
+        if (intentoActual < MAX_REINTENTOS) {
+            console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló. Esperando 5 segundos para reintentar...`);
+            await new Promise(r => setTimeout(r, TIEMPO_ESPERA_REINTENTO));
+            console.log(`  🔄 ${ticker}: Reintentando (${intentoActual + 1}/${MAX_REINTENTOS})...`);
+            return obtenerPrecioYahoo(ticker, intentoActual + 1);
+        }
+        
+        // Si ya agotamos todos los reintentos
+        console.log(`  ❌ ${ticker}: No se pudo obtener el precio después de ${MAX_REINTENTOS} intentos.`);
+        return null;
     });
 }
 
@@ -2848,6 +2860,13 @@ async function extraerDatosDePagina(page) {
 }
 
 test('dividendos', async ({page}) => {
+    console.log('🚀 Iniciando scraper de dividendos de Nasdaq...');
+    console.log(`⚙️  Configuración: ${MAX_REINTENTOS} reintentos con ${TIEMPO_ESPERA_REINTENTO/1000}s de espera entre cada uno`);
+    
+    const browser = await chromium.launch({ headless: false });
+    const context = await browser.newContext();
+    const page = await context.newPage();
+    
     const resultados = [];
     const fechasProcesadas = [];
     
@@ -2901,10 +2920,12 @@ test('dividendos', async ({page}) => {
         }
         
         console.log(`\n💰 Consultando precios para ${resultados.length} acciones...`);
+        console.log(`   (Si falla, se reintentará hasta ${MAX_REINTENTOS} veces con 5s de espera)\n`);
         
-        // Consultar precios únicos
+        // Consultar precios únicos con sistema de reintentos
         const tickersUnicos = [...new Set(resultados.map(r => r.Ticker))];
         const preciosCache = {};
+        const tickersFallidos = [];
         
         for (let i = 0; i < tickersUnicos.length; i++) {
             const ticker = tickersUnicos[i];
@@ -2913,7 +2934,11 @@ test('dividendos', async ({page}) => {
             const precio = await obtenerPrecioYahoo(ticker);
             preciosCache[ticker] = precio;
             
-            // Pausa para no saturar la API
+            if (precio === null) {
+                tickersFallidos.push(ticker);
+            }
+            
+            // Pausa entre tickers (solo si no hubo reintentos recientes)
             await new Promise(r => setTimeout(r, 300));
         }
         
@@ -2933,6 +2958,10 @@ test('dividendos', async ({page}) => {
         console.log(`📊 Total de acciones analizadas: ${resultados.length}`);
         console.log(`🎯 Oportunidades con >= ${MIN_RENTABILIDAD}% de rentabilidad: ${oportunidades.length}`);
         
+        if (tickersFallidos.length > 0) {
+            console.log(`⚠️  Tickers sin precio (después de ${MAX_REINTENTOS} intentos): ${tickersFallidos.join(', ')}`);
+        }
+        
         if (oportunidades.length > 0) {
             console.log('\n🔔 Enviando notificación a Telegram...');
             
@@ -2947,16 +2976,39 @@ test('dividendos', async ({page}) => {
                 mensaje += `📈 Rentabilidad: <b>${op.Rentabilidad.toFixed(2)}%</b>\n\n`;
             }
             
+            if (tickersFallidos.length > 0) {
+                mensaje += `\n<i>⚠️ Nota: ${tickersFallidos.length} tickers no pudieron obtener su precio.</i>\n`;
+            }
+            
             mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
             
-            await sendTelegramMessage(mensaje);
+            await enviarTelegram(mensaje);
             console.log('✅ Notificación enviada a Telegram');
         } else {
             console.log('ℹ️ No se encontraron oportunidades con la rentabilidad mínima especificada');
+            
+            // Enviar notificación incluso si no hay oportunidades (opcional)
+            let mensaje = `<b>📊 REPORTE DE DIVIDENDOS</b>\n\n`;
+            mensaje += `No se encontraron oportunidades con rentabilidad ≥ ${MIN_RENTABILIDAD}%\n`;
+            mensaje += `📊 Total analizadas: ${resultados.length}\n`;
+            if (tickersFallidos.length > 0) {
+                mensaje += `⚠️ Tickers sin precio: ${tickersFallidos.join(', ')}\n`;
+            }
+            mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
+            
+            await enviarTelegram(mensaje);
+            console.log('✅ Notificación de resumen enviada a Telegram');
         }
         
     } catch (error) {
         console.error('❌ Error durante la ejecución:', error);
+        
+        // Notificar error por Telegram
+        try {
+            await enviarTelegram(`<b>❌ ERROR EN EL SCRAPER</b>\n\n${error.message}\n\n<i>${new Date().toLocaleString('es-ES')}</i>`);
+        } catch (e) {
+            console.error('No se pudo enviar notificación de error a Telegram');
+        }
     } finally {
         await browser.close();
     }
