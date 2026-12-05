@@ -2744,7 +2744,7 @@ async function createGifFromPngs(inputDir, outputFile, delay = 250) {
 
 const MIN_RENTABILIDAD = 5; // Porcentaje mínimo para notificar
 const DIAS_A_BUSCAR = 15;
-const MAX_REINTENTOS = 2; // <--- ESTA VARIABLE FALTABA
+const MAX_REINTENTOS = 3; // <--- ESTA VARIABLE FALTABA
 const TIEMPO_ESPERA_REINTENTO = 1000; // 5 segundos en milisegundos
 // ============================================
 
