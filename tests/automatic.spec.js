@@ -2978,7 +2978,7 @@ async function extraerDatosDePagina(page) {
 
 
 test('dividendos', async ({ page, context }) => {
-    test.setTimeout(120000);
+    test.setTimeout(60*60*1000);
     console.log('🚀 Iniciando scraper (15 días con date-picker + Shadow DOM)...');
     const resultados = [];
 
