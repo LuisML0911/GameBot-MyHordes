@@ -1545,7 +1545,7 @@
           "potion": 0,
           "b6": 26,
           "b7": 2,
-          "alcool": 2,
+          "alcool": 1,
           "drogue": 1,
           "drogue_pa": 0
         },
@@ -1638,6 +1638,7 @@
           "1350": 2,
           "1360": 4,
           "1370": 2,
+          "1400": 1,
           "1460": 1,
           "1480": 2,
           "1500": 3,
@@ -1669,8 +1670,7 @@
           "2810": 3,
           "2840": 4,
           "2850": 1,
-          "3090": 1,
-          "3360": 1
+          "3090": 1
         }
       },
       "expeditions": {
@@ -1908,7 +1908,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 05/12/2026 à 15:56 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 05/12/2026 à 16:19 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1923,7 +1923,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 37,
+        "water": 36,
         "saison": 19,
         "origin": 2,
         "map_id": 8438,
@@ -34839,7 +34839,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 7,
-          "fouille_maj_heure": "15:56:59",
+          "fouille_maj_heure": "16:19:35",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -34847,7 +34847,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "15:56:59",
+          "heure_maj": "16:19:35",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -66148,9 +66148,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 37,
+        "water": 36,
         "saison": 19,
-        "date_time": "2026-12-05T15:56:59+01:00",
+        "date_time": "2026-12-05T16:19:35+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
