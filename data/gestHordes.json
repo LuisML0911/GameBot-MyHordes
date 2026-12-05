@@ -70,10 +70,10 @@
         },
         "lvl_t_d_g": 1,
         "defense_data": {
-          "total": 712,
+          "total": 713,
           "buildings": 285,
           "upgrades": 0,
-          "objet": 15,
+          "objet": 16,
           "bonus_od": 10,
           "maison_citoyen": 32,
           "gardiens": 10,
@@ -84,7 +84,7 @@
           "day": 7,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 712,
+          "def_h_s_d": 713,
           "def_s_d": 0
         }
       },
@@ -764,7 +764,7 @@
                 "id": 49,
                 "id_mh": 49,
                 "category_objet_id": 1,
-                "nbr_item_bank": 16,
+                "nbr_item_bank": 18,
                 "nbr_item_bank_casse": 0
               },
               "50": {
@@ -773,7 +773,7 @@
                 "id": 50,
                 "id_mh": 50,
                 "category_objet_id": 1,
-                "nbr_item_bank": 24,
+                "nbr_item_bank": 26,
                 "nbr_item_bank_casse": 0
               },
               "65": {
@@ -845,7 +845,7 @@
                 "id": 139,
                 "id_mh": 139,
                 "category_objet_id": 1,
-                "nbr_item_bank": 9,
+                "nbr_item_bank": 11,
                 "nbr_item_bank_casse": 0
               },
               "142": {
@@ -1023,7 +1023,7 @@
                 "id": 16,
                 "id_mh": 16,
                 "category_objet_id": 3,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 2,
                 "nbr_item_bank_casse": 0
               },
               "20": {
@@ -1068,7 +1068,7 @@
                 "id": 135,
                 "id_mh": 135,
                 "category_objet_id": 3,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 2,
                 "nbr_item_bank_casse": 0
               },
               "170": {
@@ -1138,7 +1138,7 @@
                 "id": 52,
                 "id_mh": 52,
                 "category_objet_id": 5,
-                "nbr_item_bank": 2,
+                "nbr_item_bank": 3,
                 "nbr_item_bank_casse": 0
               },
               "88": {
@@ -1578,7 +1578,7 @@
           "50": 1,
           "120": 2,
           "130": 5,
-          "160": 1,
+          "160": 2,
           "200": 4,
           "220": 17,
           "230": 3,
@@ -1589,9 +1589,9 @@
           "410": 2,
           "440": 1,
           "480": 5,
-          "490": 16,
-          "500": 24,
-          "520": 2,
+          "490": 18,
+          "500": 26,
+          "520": 3,
           "580": 4,
           "600": 16,
           "650": 8,
@@ -1617,10 +1617,10 @@
           "1250": 1,
           "1270": 3,
           "1340": 1,
-          "1350": 1,
+          "1350": 2,
           "1360": 4,
           "1370": 5,
-          "1390": 9,
+          "1390": 11,
           "1400": 1,
           "1460": 1,
           "1480": 3,
@@ -1891,7 +1891,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 05/12/2026 à 06:15 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 05/12/2026 à 06:43 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -34195,7 +34195,7 @@
           "pdc": 0,
           "dried": true,
           "danger": 0,
-          "tag": null,
+          "tag": 5,
           "day": 5,
           "vue": 1,
           "camped": false,
@@ -36615,7 +36615,7 @@
           "pdc": 0,
           "dried": true,
           "danger": 0,
-          "tag": null,
+          "tag": 5,
           "day": 6,
           "vue": 1,
           "camped": false,
@@ -39758,7 +39758,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 7,
-          "fouille_maj_heure": "06:15:41",
+          "fouille_maj_heure": "06:43:34",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -39766,7 +39766,7 @@
           "fouille_restante_maj_heure": "21:26:14",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "06:15:41",
+          "heure_maj": "06:43:34",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -66096,7 +66096,7 @@
         "devast": false,
         "water": 40,
         "saison": 19,
-        "date_time": "2026-12-05T06:15:41+01:00",
+        "date_time": "2026-12-05T06:43:34+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
