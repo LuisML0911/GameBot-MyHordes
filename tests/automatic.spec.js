@@ -2855,6 +2855,7 @@ async function extraerDatosDePagina(page) {
 }
 
 test('dividendos', async ({page}) => {
+	test.setTimeout(480000);
     const resultados = [];
     const fechasProcesadas = [];
     
@@ -2996,8 +2997,6 @@ test('dividendos', async ({page}) => {
         } catch (e) {
             console.error('No se pudo enviar notificación de error a Telegram');
         }
-    } finally {
-        await browser.close();
     }
 });
 
