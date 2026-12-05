@@ -38,6 +38,8 @@ const actionsPlayTown = {
 	5: betweenSafeDays,
 	6: betweenSafeDays,
 	7: betweenSafeDays,
+	8: betweenSafeDays,
+	9: betweenSafeDays,
 }
 let idPlayerInv = undefined;
 const constFile = path.join(".", "tests", "constants");
