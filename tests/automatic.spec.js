@@ -2779,65 +2779,51 @@ async function enviarTelegram(mensaje) {
     });
 }
 
-// 🔄 FUNCIÓN MEJORADA: Usa la API interna de Nasdaq (más fiable que Yahoo)
-async function obtenerPrecioNasdaq(ticker, intentoActual = 1) {
-    return new Promise((resolve) => {
-        // API interna de Nasdaq (extraída del HTML del sitio)
-        const url = `https://qcapi.nasdaq.com/api/quote/${ticker}/summary?assetclass=STOCKS`;
-        
-        const options = {
-            headers: {
-                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-                'Accept': 'application/json',
-                'Accept-Language': 'en-US,en;q=0.9',
-                'Referer': 'https://www.nasdaq.com/'
-            }
-        };
-
-        https.get(url, options, (res) => {
-            let data = '';
-            res.on('data', (chunk) => data += chunk);
-            res.on('end', () => {
-                try {
-                    if (res.statusCode !== 200) {
-                        console.log(`  ⚠️ ${ticker}: Respuesta con estado ${res.statusCode}`);
-                        resolve(null);
-                        return;
-                    }
-                    
-                    const json = JSON.parse(data);
-                    // La API de Nasdaq devuelve el precio en "regularMarketPrice" o "lastSalePrice"
-                    const precio = json.summary?.regularMarketPrice || json.summary?.lastSalePrice;
-                    
-                    if (precio) {
-                        resolve(parseFloat(precio));
-                    } else {
-                        resolve(null);
-                    }
-                } catch (e) {
-                    console.log(`  ⚠️ ${ticker}: Error al procesar datos: ${e.message}`);
-                    resolve(null);
-                }
-            });
-        }).on('error', (err) => {
-            console.log(`  ⚠️ ${ticker}: Error de red: ${err.message}`);
-            resolve(null);
+async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
+    let tempPage = null;
+    try {
+        tempPage = await context.newPage();
+        // Navegamos a la página de la acción en minúsculas (Nasdaq lo requiere así en la URL)
+        await tempPage.goto(`https://www.nasdaq.com/market-activity/stocks/${ticker.toLowerCase()}`, {
+            waitUntil: 'domcontentloaded',
+            timeout: 15000
         });
-    }).then(async (precio) => {
-        if (precio !== null) {
-            return precio;
-        }
+
+        // Extraemos el precio buscando patrones de moneda en el DOM
+        const precio = await tempPage.evaluate(() => {
+            // Buscamos cualquier elemento que tenga el formato de precio principal (ej: "$150.25")
+            // Nasdaq suele poner el precio principal en contenedores destacados.
+            const elementos = document.querySelectorAll('div, span');
+            for (const el of elementos) {
+                const texto = el.textContent.trim();
+                // Regex para encontrar precios como $123.45 o 123.45
+                if (/^\$?[\d,]+\.\d{2}$/.test(texto)) {
+                    const valor = parseFloat(texto.replace(/[\$,]/g, ''));
+                    // Filtramos valores que sean demasiado pequeños (como cambios porcentuales) 
+                    // o demasiado grandes. El precio de la acción suele ser el primer valor grande válido.
+                    if (valor > 1.0) { 
+                        return valor;
+                    }
+                }
+            }
+            return null;
+        });
+
+        await tempPage.close();
+        return precio;
+
+    } catch (error) {
+        if (tempPage) await tempPage.close().catch(() => {});
         
         if (intentoActual < MAX_REINTENTOS) {
             console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló. Esperando 5s...`);
             await new Promise(r => setTimeout(r, TIEMPO_ESPERA_REINTENTO));
             console.log(`  🔄 ${ticker}: Reintentando (${intentoActual + 1}/${MAX_REINTENTOS})...`);
-            return obtenerPrecioNasdaq(ticker, intentoActual + 1);
+            return obtenerPrecioConPlaywright(context, ticker, intentoActual + 1);
         }
-        
         console.log(`  ❌ ${ticker}: No se pudo obtener el precio después de ${MAX_REINTENTOS} intentos.`);
         return null;
-    });
+    }
 }
 
 async function extraerDatosDePagina(page) {
@@ -2876,44 +2862,42 @@ async function extraerDatosDePagina(page) {
     });
 }
 
-test('dividendos', async ({page}) => {
+test('dividendos' async ({ page, context }) => {
     test.setTimeout(60 * 60 * 1000);
+
+    console.log('🚀 Iniciando scraper de dividendos de Nasdaq...');
     const resultados = [];
     const fechasProcesadas = [];
     
     try {
-        // Navegar a la página principal
         console.log('📅 Cargando calendario de dividendos...');
-        await page.goto('https://www.nasdaq.com/market-activity/dividends');
+        await page.goto('https://www.nasdaq.com/market-activity/dividends', { 
+            waitUntil: 'domcontentloaded', 
+            timeout: 60000 
+        });
         
-        // Esperar a que cargue el time-belt
-        await page.waitForSelector('.time-belt__item', { timeout: 30000 });
-		
-		await new Promise(r => setTimeout(r, 5000));
+        console.log('⏳ Esperando a que cargue la cinta de días (time-belt)...');
+        await page.waitForSelector('.time-belt__item', { state: 'visible', timeout: 30000 });
         
-        // Obtener todos los botones de días
+        // Pausa de seguridad para asegurar que los componentes web terminaron de renderizar
+        await new Promise(r => setTimeout(r, 3000));
+        
         const botonesDias = await page.$$('.time-belt__item');
         console.log(`📊 Encontrados ${botonesDias.length} días disponibles`);
         
         const diasAProcesar = Math.min(botonesDias.length, DIAS_A_BUSCAR);
         
-        // Iterar por cada día
         for (let i = 0; i < diasAProcesar; i++) {
             const boton = botonesDias[i];
             const fechaTexto = await boton.getAttribute('aria-label');
             console.log(`\n📆 Procesando: ${fechaTexto} (${i + 1}/${diasAProcesar})`);
             
-            // Hacer clic en el día
             await boton.click();
+            await page.waitForTimeout(3000); // Esperar a que la tabla se actualice
             
-            // Esperar a que cargue la tabla
-            await page.waitForTimeout(3000);
-            
-            // Extraer datos de la página
             const datosDia = await extraerDatosDePagina(page);
             console.log(`✅ Encontradas ${datosDia.length} acciones para este día`);
             
-            // Guardar datos con la fecha
             for (const dato of datosDia) {
                 resultados.push({
                     ...dato,
@@ -2922,17 +2906,13 @@ test('dividendos', async ({page}) => {
                     Rentabilidad: null
                 });
             }
-            
             fechasProcesadas.push(fechaTexto);
-            
-            // Pausa entre días
             await page.waitForTimeout(1000);
         }
         
         console.log(`\n💰 Consultando precios para ${resultados.length} acciones...`);
         console.log(`   (Si falla, se reintentará hasta ${MAX_REINTENTOS} veces con 5s de espera)\n`);
         
-        // Consultar precios únicos con sistema de reintentos
         const tickersUnicos = [...new Set(resultados.map(r => r.Ticker))];
         const preciosCache = {};
         const tickersFallidos = [];
@@ -2941,15 +2921,15 @@ test('dividendos', async ({page}) => {
             const ticker = tickersUnicos[i];
             console.log(`📈 Consultando ${ticker}... (${i + 1}/${tickersUnicos.length})`);
             
-            const precio = await obtenerPrecioNasdaq(ticker);
+            // ¡AQUÍ ESTÁ LA CLAVE! Pasamos 'context' para abrir pestañas en segundo plano
+            const precio = await obtenerPrecioConPlaywright(context, ticker);
             preciosCache[ticker] = precio;
             
             if (precio === null) {
                 tickersFallidos.push(ticker);
             }
             
-            // Pausa entre tickers (solo si no hubo reintentos recientes)
-            await new Promise(r => setTimeout(r, 300));
+            await new Promise(r => setTimeout(r, 500)); // Pausa para no sobrecargar
         }
         
         // Calcular rentabilidades
@@ -2961,7 +2941,6 @@ test('dividendos', async ({page}) => {
             }
         }
         
-        // Filtrar los que tienen al menos 5% de rentabilidad
         const oportunidades = resultados.filter(r => r.Rentabilidad >= MIN_RENTABILIDAD);
         
         console.log(`\n✅ Proceso completado`);
@@ -2969,13 +2948,13 @@ test('dividendos', async ({page}) => {
         console.log(`🎯 Oportunidades con >= ${MIN_RENTABILIDAD}% de rentabilidad: ${oportunidades.length}`);
         
         if (tickersFallidos.length > 0) {
-            console.log(`⚠️  Tickers sin precio (después de ${MAX_REINTENTOS} intentos): ${tickersFallidos.join(', ')}`);
+            console.log(`⚠️ Tickers sin precio (después de ${MAX_REINTENTOS} intentos): ${tickersFallidos.join(', ')}`);
         }
         
+        // Construir mensaje
+        let mensaje = '';
         if (oportunidades.length > 0) {
-            console.log('\n🔔 Enviando notificación a Telegram...');
-            
-            let mensaje = `<b>🚨 OPORTUNIDADES DE DIVIDENDOS</b>\n\n`;
+            mensaje = `<b>🚨 OPORTUNIDADES DE DIVIDENDOS</b>\n\n`;
             mensaje += `Se encontraron <b>${oportunidades.length}</b> acciones con rentabilidad ≥ ${MIN_RENTABILIDAD}%\n\n`;
             
             for (const op of oportunidades) {
@@ -2985,43 +2964,30 @@ test('dividendos', async ({page}) => {
                 mensaje += `💵 Precio: $${op.PrecioActual.toFixed(2)}\n`;
                 mensaje += `📈 Rentabilidad: <b>${op.Rentabilidad.toFixed(2)}%</b>\n\n`;
             }
-            
-            if (tickersFallidos.length > 0) {
-                mensaje += `\n<i>⚠️ Nota: ${tickersFallidos.length} tickers no pudieron obtener su precio.</i>\n`;
-            }
-            
-            mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
-            
-            await sendTelegramMessage(mensaje);
-            console.log('✅ Notificación enviada a Telegram');
         } else {
-            console.log('ℹ️ No se encontraron oportunidades con la rentabilidad mínima especificada');
-            
-            // Enviar notificación incluso si no hay oportunidades (opcional)
-            let mensaje = `<b>📊 REPORTE DE DIVIDENDOS</b>\n\n`;
+            mensaje = `<b>📊 REPORTE DE DIVIDENDOS</b>\n\n`;
             mensaje += `No se encontraron oportunidades con rentabilidad ≥ ${MIN_RENTABILIDAD}%\n`;
             mensaje += `📊 Total analizadas: ${resultados.length}\n`;
-            if (tickersFallidos.length > 0) {
-                mensaje += `⚠️ Tickers sin precio: ${tickersFallidos.join(', ')}\n`;
-            }
-            mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
-            
-            await sendTelegramMessage(mensaje);
-            console.log('✅ Notificación de resumen enviada a Telegram');
         }
+
+        if (tickersFallidos.length > 0) {
+            mensaje += `\n<i>⚠️ Nota: ${tickersFallidos.length} tickers no pudieron obtener su precio.</i>\n`;
+        }
+        
+        mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
+        
+        await sendTelegramMessage(mensaje);
+        console.log('✅ Notificación enviada (o omitida si faltan credenciales).');
         
     } catch (error) {
         console.error('❌ Error durante la ejecución:', error);
-        
-        // Notificar error por Telegram
         try {
-            await enviarTelegram(`<b>❌ ERROR EN EL SCRAPER</b>\n\n${error.message}\n\n<i>${new Date().toLocaleString('es-ES')}</i>`);
+            await sendTelegramMessage(`<b>❌ ERROR EN EL SCRAPER</b>\n\n${error.message}\n\n<i>${new Date().toLocaleString('es-ES')}</i>`);
         } catch (e) {
-            console.error('No se pudo enviar notificación de error a Telegram');
+            console.error('No se pudo enviar notificación de error a Telegram.');
         }
     }
 });
-
 
 
 
