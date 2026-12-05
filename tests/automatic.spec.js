@@ -2782,102 +2782,95 @@ async function enviarTelegram(mensaje) {
 async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
     let tempPage = null;
     try {
-        // 1. Abrir una pestaña nueva en el mismo contexto
         tempPage = await context.newPage();
-        
-        // 2. Navegar a la página de la acción (Nasdaq requiere minúsculas)
-        await tempPage.goto(`https://www.nasdaq.com/market-activity/stocks/${ticker.toLowerCase()}`, {
-            waitUntil: 'domcontentloaded',
-            timeout: 15000
-        });
 
-        // 3. Pequeña pausa para que los scripts de precio terminen de renderizar
-        await tempPage.waitForTimeout(1000);
+        // Nasdaq usa /stocks/ para acciones y /etf/ para ETFs; probamos ambos
+        const urls = [
+            `https://www.nasdaq.com/market-activity/stocks/${ticker.toLowerCase()}`,
+            `https://www.nasdaq.com/market-activity/etf/${ticker.toLowerCase()}`
+        ];
 
-        // 4. TOMAR SCREENSHOT DE FORMA SEGURA Y SINCRÓNICA (CON AWAIT)
+        let cargada = false;
+        for (const url of urls) {
+            const resp = await tempPage.goto(url, { waitUntil: 'domcontentloaded', timeout: 20000 });
+            // Si Nasdaq redirige o muestra 404, probamos la siguiente URL
+            if (resp && resp.status() < 400) { cargada = true; break; }
+        }
+        if (!cargada) throw new Error('Ninguna URL cargó correctamente');
+
+        // ⏳ ESPERAR a que el precio aparezca (incluyendo Shadow DOM)
+        // Regex flexible: 1 a 4 decimales (captura $25.255, $150.25, $9.66, etc.)
+        await tempPage.waitForFunction(() => {
+            const regex = /^\$?[\d,]+\.\d{1,4}$/;
+            const buscar = (root) => {
+                for (const el of root.querySelectorAll('*')) {
+                    const txt = (el.textContent || '').trim();
+                    if (regex.test(txt) && el.children.length === 0) {
+                        const val = parseFloat(txt.replace(/[\$,]/g, ''));
+                        if (val > 0.5 && val < 500000) return true;
+                    }
+                    if (el.shadowRoot && buscar(el.shadowRoot)) return true;
+                }
+                return false;
+            };
+            return buscar(document);
+        }, { timeout: 15000 }).catch(() => { /* seguimos, el evaluate hará el diagnóstico */ });
+
+        // 📸 SCREENSHOT SÍNCRONO (antes de cerrar, con await real)
         try {
-            if (!fs.existsSync('./temp')) {
-                fs.mkdirSync('./temp', { recursive: true });
-            }
-            
-            // Usamos await para garantizar que termine ANTES de cerrar la página
-            await tempPage.screenshot({
-                path: `./temp/div_${ticker}.png`,
-                fullPage: false // Recomendado: false en CI para evitar errores de páginas infinitas/lazy-load
-            });
-            
-            console.log(`  📸 Screenshot guardado: ./temp/div_${ticker}.png`);
-            
-            // Si tienes una función retryPush, llámala de forma segura
-            if (typeof retryPush === 'function') {
-                retryPush(`./temp/div_${ticker}.png`, 4);
-            }
-        } catch (screenshotError) {
-            console.error(`  ⚠️ Error al tomar screenshot de ${ticker}:`, screenshotError.message);
-            // No lanzamos el error aquí para no interrumpir la extracción del precio
+            if (!fs.existsSync('./temp')) fs.mkdirSync('./temp', { recursive: true });
+            await tempPage.screenshot({ path: `./temp/div_${ticker}.png`, fullPage: false });
+            if (typeof retryPush === 'function') retryPush(`./temp/div_${ticker}.png`, 4);
+        } catch (e) {
+            console.log(`  ⚠️ ${ticker}: screenshot falló (${e.message})`);
         }
 
-        // 5. Extraer el precio del DOM
+        // 💰 EXTRAER el precio con búsqueda recursiva en Shadow DOM
         const precio = await tempPage.evaluate(() => {
-            // Estrategia A: Selectores específicos
-            const selectores = [
-                '[data-testid="stock-page__price"]',
-                '.qdataPage__price',
-                '.stock-page__price',
-                '.summary-data__row--price',
-                'div[class*="price-module"] [class*="price"]'
-            ];
-            
-            for (const selector of selectores) {
-                const el = document.querySelector(selector);
-                if (el) {
-                    const match = el.textContent.trim().match(/[\$]?([\d,]+\.?\d*)/);
-                    if (match) return parseFloat(match[1].replace(',', ''));
-                }
-            }
-            
-            // Estrategia B: Título de la pestaña
-            const titleMatch = document.title.match(/\$\s*([\d,]+\.?\d*)/);
-            if (titleMatch) {
-                return parseFloat(titleMatch[1].replace(',', ''));
-            }
+            const regex = /^\$?[\d,]+\.\d{1,4}$/;
+            const candidatos = [];
 
-            // Estrategia C: Fallback
-            const elementos = document.querySelectorAll('span, div');
-            for (const el of elementos) {
-                const texto = el.textContent.trim();
-                if (/^\$?[\d,]+\.\d{2}$/.test(texto)) {
-                    const val = parseFloat(texto.replace(/[\$,]/g, ''));
-                    if (val > 1.0 && val < 50000) {
-                        return val;
+            const recolectar = (root) => {
+                for (const el of root.querySelectorAll('*')) {
+                    const txt = (el.textContent || '').trim();
+                    // Solo elementos "hoja" (sin hijos) para no capturar contenedores gigantes
+                    if (txt && regex.test(txt) && el.children.length === 0) {
+                        const val = parseFloat(txt.replace(/[\$,]/g, ''));
+                        if (val > 0.5 && val < 500000) {
+                            const decimales = (txt.split('.')[1] || '').length;
+                            candidatos.push({ val, decimales });
+                        }
                     }
+                    if (el.shadowRoot) recolectar(el.shadowRoot);
                 }
-            }
-            return null;
+            };
+            recolectar(document);
+
+            if (candidatos.length === 0) return null;
+
+            // 🎯 DESEMPATE INTELIGENTE:
+            // Los ejes del gráfico tienen precios redondeados (2 decimales: $25.24, $25.25)
+            // El precio REAL tiene más precisión (3-4 decimales: $25.255)
+            // → Ganamos con el candidato de MAYOR cantidad de decimales
+            candidatos.sort((a, b) => b.decimales - a.decimales);
+            return candidatos[0].val;
         });
 
-        // 6. Cerrar la página SOLO DESPUÉS de haber hecho todo (incluido el screenshot)
         await tempPage.close();
-        tempPage = null; // Nullificamos para que el catch no intente cerrarla de nuevo
-        
+        tempPage = null;
+
         if (precio !== null && !isNaN(precio)) {
+            console.log(`  ✅ ${ticker}: $${precio}`);
             return precio;
         }
-        
-        // Si no se encontró, lanzamos error para activar el reintento
-        throw new Error('Precio no encontrado en el DOM');
-        
+        throw new Error('Precio no encontrado en el DOM (Shadow DOM incluido)');
+
     } catch (error) {
-        // Cierre de emergencia seguro
-        if (tempPage) {
-            await tempPage.close().catch(() => {});
-            tempPage = null;
-        }
-        
+        if (tempPage) await tempPage.close().catch(() => {});
+
         if (intentoActual < MAX_REINTENTOS) {
             console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló (${error.message}). Esperando 5s...`);
             await new Promise(r => setTimeout(r, TIEMPO_ESPERA_REINTENTO));
-            console.log(`  🔄 ${ticker}: Reintentando (${intentoActual + 1}/${MAX_REINTENTOS})...`);
             return obtenerPrecioConPlaywright(context, ticker, intentoActual + 1);
         }
         console.log(`  ❌ ${ticker}: No se pudo obtener el precio después de ${MAX_REINTENTOS} intentos.`);
