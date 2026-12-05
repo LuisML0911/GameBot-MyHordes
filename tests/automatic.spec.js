@@ -2783,94 +2783,111 @@ async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
     let tempPage = null;
     try {
         tempPage = await context.newPage();
-
-        // Nasdaq usa /stocks/ para acciones y /etf/ para ETFs; probamos ambos
+        
+        // Navegar a la página del ticker (probar stocks y etf)
         const urls = [
             `https://www.nasdaq.com/market-activity/stocks/${ticker.toLowerCase()}`,
             `https://www.nasdaq.com/market-activity/etf/${ticker.toLowerCase()}`
         ];
-
+        
         let cargada = false;
         for (const url of urls) {
-            const resp = await tempPage.goto(url, { waitUntil: 'domcontentloaded', timeout: 20000 });
-            // Si Nasdaq redirige o muestra 404, probamos la siguiente URL
-            if (resp && resp.status() < 400) { cargada = true; break; }
+            const resp = await tempPage.goto(url, { 
+                waitUntil: 'domcontentloaded', 
+                timeout: 20000 
+            });
+            if (resp && resp.status() < 400) { 
+                cargada = true; 
+                break; 
+            }
         }
         if (!cargada) throw new Error('Ninguna URL cargó correctamente');
-
-        // ⏳ ESPERAR a que el precio aparezca (incluyendo Shadow DOM)
-        // Regex flexible: 1 a 4 decimales (captura $25.255, $150.25, $9.66, etc.)
-        await tempPage.waitForFunction(() => {
-            const regex = /^\$?[\d,]+\.\d{1,4}$/;
-            const buscar = (root) => {
-                for (const el of root.querySelectorAll('*')) {
-                    const txt = (el.textContent || '').trim();
-                    if (regex.test(txt) && el.children.length === 0) {
-                        const val = parseFloat(txt.replace(/[\$,]/g, ''));
-                        if (val > 0.5 && val < 500000) return true;
-                    }
-                    if (el.shadowRoot && buscar(el.shadowRoot)) return true;
+        
+        // ⏳ ESPERAR a que el componente quote-header cargue el precio
+        // Buscamos específicamente el precio dentro del quote-header, NO en la watchlist
+        await tempPage.waitForFunction((ticker) => {
+            // Buscar el componente quote-header
+            const quoteHeader = document.querySelector('quote-header');
+            if (!quoteHeader) return false;
+            
+            // Buscar dentro del quote-header o en sus sombras
+            const shadowRoot = quoteHeader.shadowRoot;
+            if (shadowRoot) {
+                const priceEl = shadowRoot.querySelector('[class*="price"], [class*="last"]');
+                if (priceEl && priceEl.textContent.trim()) return true;
+            }
+            
+            // Fallback: buscar en el DOM normal pero EXCLUYENDO la watchlist
+            const allPrices = document.querySelectorAll('p, span, div');
+            for (const el of allPrices) {
+                const texto = el.textContent.trim();
+                // Verificar que NO esté dentro de la watchlist
+                if (el.closest('.watchlist__slides, .watchlist__content')) continue;
+                
+                if (/^\$?[\d,]+\.\d{1,4}$/.test(texto)) {
+                    const val = parseFloat(texto.replace(/[\$,]/g, ''));
+                    if (val > 0.5 && val < 500000) return true;
                 }
-                return false;
-            };
-            return buscar(document);
-        }, { timeout: 15000 }).catch(() => { /* seguimos, el evaluate hará el diagnóstico */ });
-
-        // 📸 SCREENSHOT SÍNCRONO (antes de cerrar, con await real)
-        try {
-            if (!fs.existsSync('./temp')) fs.mkdirSync('./temp', { recursive: true });
-            await tempPage.screenshot({ path: `./temp/div_${ticker}.png`, fullPage: false });
-            if (typeof retryPush === 'function') retryPush(`./temp/div_${ticker}.png`, 4);
-        } catch (e) {
-            console.log(`  ⚠️ ${ticker}: screenshot falló (${e.message})`);
-        }
-
-        // 💰 EXTRAER el precio con búsqueda recursiva en Shadow DOM
+            }
+            return false;
+        }, { timeout: 10000 }, ticker).catch(() => {
+            // Si no encuentra, continuamos con la extracción
+        });
+        
+        // 💰 EXTRAER el precio EXCLUYENDO la watchlist
         const precio = await tempPage.evaluate(() => {
-            const regex = /^\$?[\d,]+\.\d{1,4}$/;
             const candidatos = [];
-
-            const recolectar = (root) => {
+            
+            const recolectar = (root, esWatchlist = false) => {
                 for (const el of root.querySelectorAll('*')) {
                     const txt = (el.textContent || '').trim();
-                    // Solo elementos "hoja" (sin hijos) para no capturar contenedores gigantes
-                    if (txt && regex.test(txt) && el.children.length === 0) {
+                    
+                    // Si es un elemento hoja con formato de precio
+                    if (txt && /^\$?[\d,]+\.\d{1,4}$/.test(txt) && el.children.length === 0) {
                         const val = parseFloat(txt.replace(/[\$,]/g, ''));
                         if (val > 0.5 && val < 500000) {
-                            const decimales = (txt.split('.')[1] || '').length;
-                            candidatos.push({ val, decimales });
+                            // Si NO está en la watchlist, es candidato válido
+                            if (!esWatchlist && !el.closest('.watchlist__slides, .watchlist__content')) {
+                                const decimales = (txt.split('.')[1] || '').length;
+                                candidatos.push({ val, decimales, texto: txt });
+                            }
                         }
                     }
-                    if (el.shadowRoot) recolectar(el.shadowRoot);
+                    
+                    // Recursividad en Shadow DOM
+                    if (el.shadowRoot) {
+                        const esWL = el.classList?.contains('watchlist__content') || false;
+                        recolectar(el.shadowRoot, esWL);
+                    }
                 }
             };
+            
             recolectar(document);
-
+            
             if (candidatos.length === 0) return null;
-
-            // 🎯 DESEMPATE INTELIGENTE:
-            // Los ejes del gráfico tienen precios redondeados (2 decimales: $25.24, $25.25)
-            // El precio REAL tiene más precisión (3-4 decimales: $25.255)
-            // → Ganamos con el candidato de MAYOR cantidad de decimales
+            
+            // Ganador: el candidato con más decimales (precio real vs ejes del gráfico)
             candidatos.sort((a, b) => b.decimales - a.decimales);
             return candidatos[0].val;
         });
-
+        
         await tempPage.close();
         tempPage = null;
-
+        
         if (precio !== null && !isNaN(precio)) {
             console.log(`  ✅ ${ticker}: $${precio}`);
             return precio;
         }
-        throw new Error('Precio no encontrado en el DOM (Shadow DOM incluido)');
-
+        
+        throw new Error('Precio no encontrado (excluyendo watchlist)');
+        
     } catch (error) {
         if (tempPage) await tempPage.close().catch(() => {});
-
+        
         if (intentoActual < MAX_REINTENTOS) {
             console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló (${error.message}). Esperando 5s...`);
             await new Promise(r => setTimeout(r, TIEMPO_ESPERA_REINTENTO));
+            console.log(`  🔄 ${ticker}: Reintentando (${intentoActual + 1}/${MAX_REINTENTOS})...`);
             return obtenerPrecioConPlaywright(context, ticker, intentoActual + 1);
         }
         console.log(`  ❌ ${ticker}: No se pudo obtener el precio después de ${MAX_REINTENTOS} intentos.`);
