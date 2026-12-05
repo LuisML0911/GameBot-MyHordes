@@ -2796,7 +2796,20 @@ async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
         // 3. Pequeña pausa para que los scripts de precio de Nasdaq terminen de renderizar
         await tempPage.waitForTimeout(1000);
 		try{
-		takeScreenshot(`./debug/div_${ticker}.png`);
+		    if (!fs.existsSync('./temp')) {
+		        fs.mkdirSync('./temp', { recursive: true });
+		    }
+		    screenshotPromise = 
+			screenshotPromise.then(() =>
+		        tempPage.screenshot({
+		            path: `./temp/div_${ticker}.png`,
+		            fullPage: true
+		        })
+		    )
+		    .then(() => {
+		        retryPush(`./temp/div_${ticker}.png`, 4);
+		    })
+			.catch((error) => {console.error(`Error al tomar screenshot de ./temp/div_${ticker}.png:`, error);});
 		}catch(exception){}
         // 4. Extraer el precio del DOM
         const precio = await tempPage.evaluate(() => {
