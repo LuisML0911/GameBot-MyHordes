@@ -2941,7 +2941,7 @@ test('dividendos', async ({page}) => {
             const ticker = tickersUnicos[i];
             console.log(`📈 Consultando ${ticker}... (${i + 1}/${tickersUnicos.length})`);
             
-            const precio = await obtenerPrecioYahoo(ticker);
+            const precio = await obtenerPrecioNasdaq(ticker);
             preciosCache[ticker] = precio;
             
             if (precio === null) {
