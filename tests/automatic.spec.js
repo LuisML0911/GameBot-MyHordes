@@ -2861,13 +2861,12 @@ test('dividendos', async ({page}) => {
     try {
         // Navegar a la página principal
         console.log('📅 Cargando calendario de dividendos...');
-        await page.goto('https://www.nasdaq.com/market-activity/dividends', {
-            waitUntil: 'networkidle',
-            timeout: 60000
-        });
+        await page.goto('https://www.nasdaq.com/market-activity/dividends');
         
         // Esperar a que cargue el time-belt
         await page.waitForSelector('.time-belt__item', { timeout: 30000 });
+		
+		await new Promise(r => setTimeout(r, 5000));
         
         // Obtener todos los botones de días
         const botonesDias = await page.$$('.time-belt__item');
