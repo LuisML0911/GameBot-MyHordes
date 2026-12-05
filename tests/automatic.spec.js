@@ -2381,8 +2381,7 @@ async function sendTelegramMessage(message) {
       {
         data: {
 			chat_id: chatId,
-			text: message,
-			parse_mode: 'MarkdownV2'
+			text: message
         },
       }
     );
@@ -3022,9 +3021,9 @@ test('dividendos', async ({ page, context }) => {
         let msg = '';
         if (oportunidades.length > 0) {
             for (const op of oportunidades) {
-                msg += `**${op.Ticker}**\n📅 ${op.Fecha}\n💰 **Div:** $${op.DividendoPropuesto.toFixed(2)}\n💵 **Precio:** $${op.PrecioActual.toFixed(2)}\n📈 **Rent:** **${op.Rentabilidad.toFixed(2)}%**\n\n`;
+                msg += `${op.Ticker}\n📅 ${op.Fecha}\n💰 Div: $${op.DividendoPropuesto.toFixed(2)}\n💵 Precio: $${op.PrecioActual.toFixed(2)}\n📈 Rent: ${op.Rentabilidad.toFixed(2)}%\n\n`;
             }
-			if (fallidos.length) msg += `\n⚠️ ${fallidos.length} tickers sin precio\.\n`;
+			if (fallidos.length) msg += `\n⚠️ ${fallidos.length} tickers sin precio.\n`;
 	
 	        await sendTelegramMessage(msg);
 	        console.log('✅ Notificación enviada.');
