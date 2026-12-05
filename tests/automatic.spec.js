@@ -2795,8 +2795,9 @@ async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
 
         // 3. Pequeña pausa para que los scripts de precio de Nasdaq terminen de renderizar
         await tempPage.waitForTimeout(1000);
+		try{
 		takeScreenshot(`./debug/div_${ticker}.png`);
-
+		}catch(exception){}
         // 4. Extraer el precio del DOM
         const precio = await tempPage.evaluate(() => {
             // Estrategia A: Selectores específicos que Nasdaq usa para el precio principal
