@@ -10959,6 +10959,81 @@
           "action": "172"
         }
       }
+    },
+    "20261205_202637_585": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8157057"
+        }
+      }
+    },
+    "20261205_202640_625": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157057/30028209",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_202640_965": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157057/30021267",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_202643_644": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157057/30022831",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_202646_457": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157057/30026367",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261205_202649_254": {
+      "request": {
+        "url": "/api/beyond/desert/action",
+        "method": "POST",
+        "body": {
+          "item": "29947772",
+          "action": null
+        }
+      }
+    },
+    "20261205_202710_798": {
+      "request": {
+        "url": "/api/beyond/desert/move",
+        "method": "POST",
+        "body": {
+          "x": 1,
+          "y": 3
+        }
+      }
     }
   },
   "day1": {
@@ -21799,7 +21874,7 @@
       ],
       "tNotDried": 9,
       "tOpt": 19,
-      "currentPoss": 11
+      "currentPoss": 12
     },
     "referenceStep": 5,
     "usedHeroicAction": true
