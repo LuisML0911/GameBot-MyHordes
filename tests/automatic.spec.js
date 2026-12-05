@@ -2747,38 +2747,6 @@ const MAX_REINTENTOS = 2; // <--- ESTA VARIABLE FALTABA
 const TIEMPO_ESPERA_REINTENTO = 1000; // 5 segundos en milisegundos
 // ============================================
 
-async function enviarTelegram(mensaje) {
-    return new Promise((resolve, reject) => {
-        const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`;
-        const postData = JSON.stringify({
-            chat_id: TELEGRAM_CHAT_ID,
-            text: mensaje,
-            parse_mode: 'HTML'
-        });
-
-        const options = {
-            hostname: 'api.telegram.org',
-            port: 443,
-            path: `/bot${TELEGRAM_BOT_TOKEN}/sendMessage`,
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-                'Content-Length': Buffer.byteLength(postData)
-            }
-        };
-
-        const req = https.request(options, (res) => {
-            let data = '';
-            res.on('data', (chunk) => data += chunk);
-            res.on('end', () => resolve(data));
-        });
-
-        req.on('error', reject);
-        req.write(postData);
-        req.end();
-    });
-}
-
 async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
     let tempPage = null;
     try {
@@ -3055,20 +3023,19 @@ test('dividendos', async ({ page, context }) => {
             for (const op of oportunidades) {
                 msg += `<b>${op.Ticker}</b>\n📅 ${op.Fecha}\n💰 Div: $${op.DividendoPropuesto.toFixed(2)}\n💵 Precio: $${op.PrecioActual.toFixed(2)}\n📈 Rent: <b>${op.Rentabilidad.toFixed(2)}%</b>\n\n`;
             }
-        } else {
-            msg = `<b>📊 REPORTE (15 días)</b>\n\nSin oportunidades ≥ ${MIN_RENTABILIDAD}%.\n📊 Analizadas: ${resultados.length}\n`;
+	        if (fallidos.length) msg += `\n<i>⚠️ ${fallidos.length} tickers sin precio.</i>\n`;
+	        msg += `\n<i>${new Date().toLocaleString('es-ES')}</i>`;
+	
+	        await sendTelegramMessage(msg);
+	        console.log('✅ Notificación enviada.');
         }
-        if (fallidos.length) msg += `\n<i>⚠️ ${fallidos.length} tickers sin precio.</i>\n`;
-        msg += `\n<i>${new Date().toLocaleString('es-ES')}</i>`;
-
-        await enviarTelegram(msg);
-        console.log('✅ Notificación enviada.');
-
     } catch (error) {
         console.error('❌ Error:', error);
+		/*
         try {
-            await enviarTelegram(`<b>❌ ERROR</b>\n\n${error.message}\n\n<i>${new Date().toLocaleString('es-ES')}</i>`);
+            await sendTelegramMessage(`<b>❌ ERROR</b>\n\n${error.message}\n\n<i>${new Date().toLocaleString('es-ES')}</i>`);
         } catch (e) {}
+		*/
     }
 });
 
