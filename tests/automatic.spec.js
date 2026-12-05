@@ -2894,6 +2894,59 @@ async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
         return null;
     }
 }
+const MESES_ABREV = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+async function seleccionarFecha(page, fechaObj) {
+    const ariaLabel = fechaObj.toLocaleDateString('en-US', {
+        weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+    });
+
+    // 1. Intentar en la time-belt (solo 7 días)
+    const botonTimeBelt = page.locator(`.time-belt__item[aria-label*="${ariaLabel}"]`);
+    if (await botonTimeBelt.count() > 0) {
+        await botonTimeBelt.first().click();
+        await page.waitForTimeout(2500);
+        return true;
+    }
+
+    // 2. Abrir el date-picker
+    await page.locator('.date-picker__toggle').click();
+    await page.waitForSelector('.date-picker__calendar', { state: 'visible', timeout: 5000 });
+
+    // 3. Navegar al mes/año correcto usando .date-picker__arrow--next / --prev
+    const mesAbrev = MESES_ABREV[fechaObj.getMonth()];
+    const anioObjetivo = fechaObj.getFullYear();
+
+    for (let i = 0; i < 24; i++) {
+        // El título tiene formato: <span>Dec</span>2026
+        const titulo = await page.locator('.date-picker__month-year').textContent();
+        const mesActual = titulo.match(/(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/)?.[0];
+        const anioActual = parseInt(titulo.match(/(\d{4})/)?.[1]);
+
+        if (mesActual === mesAbrev && anioActual === anioObjetivo) break;
+
+        // Determinar dirección: ¿adelantar o retroceder?
+        const idxActual = MESES_ABREV.indexOf(mesActual);
+        const idxObjetivo = MESES_ABREV.indexOf(mesAbrev);
+        const vaAdelante = (anioActual < anioObjetivo) || (anioActual === anioObjetivo && idxActual < idxObjetivo);
+
+        const boton = vaAdelante
+            ? page.locator('.date-picker__arrow--next')
+            : page.locator('.date-picker__arrow--prev');
+        await boton.click();
+        await page.waitForTimeout(400);
+    }
+
+    // 4. Clic en el día exacto
+    const enlaceDia = page.locator(`.ui-datepicker-calendar a[aria-label="${ariaLabel}"]`);
+    if (await enlaceDia.count() === 0) {
+        console.log(`  ⚠️ Fecha no disponible: ${ariaLabel}`);
+        return false;
+    }
+    await enlaceDia.click();
+    await page.waitForTimeout(2500);
+    return true;
+}
 
 async function extraerDatosDePagina(page) {
     return await page.evaluate(() => {
@@ -2902,159 +2955,120 @@ async function extraerDatosDePagina(page) {
             if (root.querySelectorAll) {
                 root.querySelectorAll(selector).forEach(el => resultados.push(el));
                 root.querySelectorAll('*').forEach(el => {
-                    if (el.shadowRoot) {
-                        resultados = resultados.concat(buscarEnTodoElDOM(el.shadowRoot, selector));
-                    }
+                    if (el.shadowRoot) resultados = resultados.concat(buscarEnTodoElDOM(el.shadowRoot, selector));
                 });
             }
             return resultados;
         }
-
-        const todasLasCeldas = buscarEnTodoElDOM(document, 'div[part="table-cell"]');
+        const celdas = buscarEnTodoElDOM(document, 'div[part="table-cell"]');
         const datos = [];
-        const totalAcciones = Math.floor(todasLasCeldas.length / 8);
-        
-        for (let i = 0; i < totalAcciones; i++) {
-            const baseIndex = i * 8;
-            const ticker = todasLasCeldas[baseIndex].textContent.trim();
-            const dividendo = todasLasCeldas[baseIndex + 5].textContent.trim();
-            
+        const total = Math.floor(celdas.length / 8);
+        for (let i = 0; i < total; i++) {
+            const b = i * 8;
+            const ticker = celdas[b].textContent.trim();
+            const dividendo = celdas[b + 5].textContent.trim();
             if (ticker && ticker.length <= 6 && /^[A-Z.]+$/.test(ticker)) {
-                datos.push({
-                    Ticker: ticker,
-                    DividendoPropuesto: parseFloat(dividendo) || 0
-                });
+                datos.push({ Ticker: ticker, DividendoPropuesto: parseFloat(dividendo) || 0 });
             }
         }
-        
         return datos;
     });
 }
 
-test('dividendos', async ({ page, context }) => {
-    test.setTimeout(60 * 60 * 1000);
 
-    console.log('🚀 Iniciando scraper de dividendos de Nasdaq...');
+
+test('dividendos', async ({ page, context }) => {
+    test.setTimeout(120000);
+    console.log('🚀 Iniciando scraper (15 días con date-picker + Shadow DOM)...');
     const resultados = [];
-    const fechasProcesadas = [];
-    
+
     try {
-        console.log('📅 Cargando calendario de dividendos...');
-        await page.goto('https://www.nasdaq.com/market-activity/dividends', { 
-            waitUntil: 'domcontentloaded', 
-            timeout: 60000 
+        await page.goto('https://www.nasdaq.com/market-activity/dividends', {
+            waitUntil: 'domcontentloaded', timeout: 60000
         });
-        
-        console.log('⏳ Esperando a que cargue la cinta de días (time-belt)...');
         await page.waitForSelector('.time-belt__item', { state: 'visible', timeout: 30000 });
-        
-        // Pausa de seguridad para asegurar que los componentes web terminaron de renderizar
-        await new Promise(r => setTimeout(r, 3000));
-        
-        const botonesDias = await page.$$('.time-belt__item');
-        console.log(`📊 Encontrados ${botonesDias.length} días disponibles`);
-        
-        const diasAProcesar = Math.min(botonesDias.length, DIAS_A_BUSCAR);
-        
-        for (let i = 0; i < diasAProcesar; i++) {
-            const boton = botonesDias[i];
-            const fechaTexto = await boton.getAttribute('aria-label');
-            console.log(`\n📆 Procesando: ${fechaTexto} (${i + 1}/${diasAProcesar})`);
-            
-            await boton.click();
-            await page.waitForTimeout(3000); // Esperar a que la tabla se actualice
-            
+        await page.waitForTimeout(3000);
+
+        const fechas = [];
+        const hoy = new Date();
+        for (let i = 0; i < DIAS_A_BUSCAR; i++) {
+            const d = new Date(hoy);
+            d.setDate(hoy.getDate() + i);
+            fechas.push(d);
+        }
+
+        for (let i = 0; i < fechas.length; i++) {
+            const f = fechas[i];
+            const label = f.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+            console.log(`\n📆 [${i + 1}/${fechas.length}] ${label}`);
+
+            const ok = await seleccionarFecha(page, f);
+            if (!ok) continue;
+
+            await page.waitForTimeout(1500);
             const datosDia = await extraerDatosDePagina(page);
-            console.log(`✅ Encontradas ${datosDia.length} acciones para este día`);
-            
-            for (const dato of datosDia) {
+            console.log(`  ✅ ${datosDia.length} acciones`);
+
+            const fechaCorta = f.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+            for (const d of datosDia) {
                 resultados.push({
-                    ...dato,
-                    Fecha: fechaTexto.replace('Click to view data for ', ''),
-                    PrecioActual: null,
-                    Rentabilidad: null
+                    Fecha: fechaCorta, Ticker: d.Ticker,
+                    DividendoPropuesto: d.DividendoPropuesto,
+                    PrecioActual: null, Rentabilidad: null
                 });
             }
-            fechasProcesadas.push(fechaTexto);
-            await page.waitForTimeout(1000);
-        }
-        
-        console.log(`\n💰 Consultando precios para ${resultados.length} acciones...`);
-        console.log(`   (Si falla, se reintentará hasta ${MAX_REINTENTOS} veces con 5s de espera)\n`);
-        
-        const tickersUnicos = [...new Set(resultados.map(r => r.Ticker))];
-        const preciosCache = {};
-        const tickersFallidos = [];
-        
-        for (let i = 0; i < tickersUnicos.length; i++) {
-            const ticker = tickersUnicos[i];
-            console.log(`📈 Consultando ${ticker}... (${i + 1}/${tickersUnicos.length})`);
-            
-            // ¡AQUÍ ESTÁ LA CLAVE! Pasamos 'context' para abrir pestañas en segundo plano
-            const precio = await obtenerPrecioConPlaywright(context, ticker);
-            preciosCache[ticker] = precio;
-            
-            if (precio === null) {
-                tickersFallidos.push(ticker);
-            }
-            
-            await new Promise(r => setTimeout(r, 500)); // Pausa para no sobrecargar
-        }
-        
-        // Calcular rentabilidades
-        for (const item of resultados) {
-            const precio = preciosCache[item.Ticker];
-            if (precio && item.DividendoPropuesto > 0) {
-                item.PrecioActual = precio;
-                item.Rentabilidad = (item.DividendoPropuesto / precio) * 100;
-            }
-        }
-        
-        const oportunidades = resultados.filter(r => r.Rentabilidad >= MIN_RENTABILIDAD);
-        
-        console.log(`\n✅ Proceso completado`);
-        console.log(`📊 Total de acciones analizadas: ${resultados.length}`);
-        console.log(`🎯 Oportunidades con >= ${MIN_RENTABILIDAD}% de rentabilidad: ${oportunidades.length}`);
-        
-        if (tickersFallidos.length > 0) {
-            console.log(`⚠️ Tickers sin precio (después de ${MAX_REINTENTOS} intentos): ${tickersFallidos.join(', ')}`);
-        }
-        
-        // Construir mensaje
-        let mensaje = '';
-        if (oportunidades.length > 0) {
-            mensaje = `<b>🚨 OPORTUNIDADES DE DIVIDENDOS</b>\n\n`;
-            mensaje += `Se encontraron <b>${oportunidades.length}</b> acciones con rentabilidad ≥ ${MIN_RENTABILIDAD}%\n\n`;
-            
-            for (const op of oportunidades) {
-                mensaje += `<b>${op.Ticker}</b>\n`;
-                mensaje += `📅 Fecha: ${op.Fecha}\n`;
-                mensaje += `💰 Dividendo: $${op.DividendoPropuesto.toFixed(2)}\n`;
-                mensaje += `💵 Precio: $${op.PrecioActual.toFixed(2)}\n`;
-                mensaje += `📈 Rentabilidad: <b>${op.Rentabilidad.toFixed(2)}%</b>\n\n`;
-            }
-        } else {
-            mensaje = `<b>📊 REPORTE DE DIVIDENDOS</b>\n\n`;
-            mensaje += `No se encontraron oportunidades con rentabilidad ≥ ${MIN_RENTABILIDAD}%\n`;
-            mensaje += `📊 Total analizadas: ${resultados.length}\n`;
+            await page.waitForTimeout(500);
         }
 
-        if (tickersFallidos.length > 0) {
-            mensaje += `\n<i>⚠️ Nota: ${tickersFallidos.length} tickers no pudieron obtener su precio.</i>\n`;
+        console.log(`\n💰 Consultando precios...`);
+        const tickersUnicos = [...new Set(resultados.map(r => r.Ticker))];
+        const cache = {};
+        const fallidos = [];
+
+        for (let i = 0; i < tickersUnicos.length; i++) {
+            const t = tickersUnicos[i];
+            console.log(`📈 ${t} (${i + 1}/${tickersUnicos.length})`);
+            const p = await obtenerPrecioConPlaywright(context, t);
+            cache[t] = p;
+            if (p === null) fallidos.push(t);
+            else console.log(`  ✅ ${t}: $${p}`);
+            await new Promise(r => setTimeout(r, 400));
         }
-        
-        mensaje += `\n<i>Fecha de análisis: ${new Date().toLocaleString('es-ES')}</i>`;
-        
-        await sendTelegramMessage(mensaje);
-        console.log('✅ Notificación enviada (o omitida si faltan credenciales).');
-        
+
+        for (const item of resultados) {
+            const p = cache[item.Ticker];
+            if (p && item.DividendoPropuesto > 0) {
+                item.PrecioActual = p;
+                item.Rentabilidad = (item.DividendoPropuesto / p) * 100;
+            }
+        }
+
+        const oportunidades = resultados.filter(r => r.Rentabilidad >= MIN_RENTABILIDAD);
+
+        console.log(`\n✅ Completado. Analizadas: ${resultados.length} | Oportunidades ≥${MIN_RENTABILIDAD}%: ${oportunidades.length}`);
+        if (fallidos.length) console.log(`⚠️ Sin precio: ${fallidos.join(', ')}`);
+
+        let msg = '';
+        if (oportunidades.length > 0) {
+            msg = `<b>🚨 OPORTUNIDADES DE DIVIDENDOS (15 días)</b>\n\n`;
+            msg += `Se encontraron <b>${oportunidades.length}</b> acciones con rentabilidad ≥ ${MIN_RENTABILIDAD}%\n\n`;
+            for (const op of oportunidades) {
+                msg += `<b>${op.Ticker}</b>\n📅 ${op.Fecha}\n💰 Div: $${op.DividendoPropuesto.toFixed(2)}\n💵 Precio: $${op.PrecioActual.toFixed(2)}\n📈 Rent: <b>${op.Rentabilidad.toFixed(2)}%</b>\n\n`;
+            }
+        } else {
+            msg = `<b>📊 REPORTE (15 días)</b>\n\nSin oportunidades ≥ ${MIN_RENTABILIDAD}%.\n📊 Analizadas: ${resultados.length}\n`;
+        }
+        if (fallidos.length) msg += `\n<i>⚠️ ${fallidos.length} tickers sin precio.</i>\n`;
+        msg += `\n<i>${new Date().toLocaleString('es-ES')}</i>`;
+
+        await enviarTelegram(msg);
+        console.log('✅ Notificación enviada.');
+
     } catch (error) {
-        console.error('❌ Error durante la ejecución:', error);
+        console.error('❌ Error:', error);
         try {
-            await sendTelegramMessage(`<b>❌ ERROR EN EL SCRAPER</b>\n\n${error.message}\n\n<i>${new Date().toLocaleString('es-ES')}</i>`);
-        } catch (e) {
-            console.error('No se pudo enviar notificación de error a Telegram.');
-        }
+            await enviarTelegram(`<b>❌ ERROR</b>\n\n${error.message}\n\n<i>${new Date().toLocaleString('es-ES')}</i>`);
+        } catch (e) {}
     }
 });
 
