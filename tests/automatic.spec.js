@@ -3017,15 +3017,15 @@ test('dividendos', async ({ page, context }) => {
 
         console.log(`\n✅ Completado. Analizadas: ${resultados.length} | Oportunidades ≥${MIN_RENTABILIDAD}%: ${oportunidades.length}`);
         if (fallidos.length) console.log(`⚠️ Sin precio: ${fallidos.join(', ')}`);
-		const tickersUnicos = new Map();
+		const tickersUnicosFilter = new Map();
 		for (const op of oportunidades) {
-		    if (!tickersUnicos.has(op.Ticker)) {
-		        tickersUnicos.set(op.Ticker, op);
+		    if (!tickersUnicosFilter.has(op.Ticker)) {
+		        tickersUnicosFilter.set(op.Ticker, op);
 		    }
 		}
         let msg = '';
-		if (tickersUnicos.size > 0) {
-    	for (const [ticker, op] of tickersUnicos) {
+		if (tickersUnicosFilter.size > 0) {
+    	for (const [ticker, op] of tickersUnicosFilter) {
                 msg += `${op.Ticker}\n📅 ${op.Fecha}\n💰 Div: $${op.DividendoPropuesto.toFixed(2)}\n💵 Precio: $${op.PrecioActual.toFixed(2)}\n📈 Rent: ${op.Rentabilidad.toFixed(2)}%\n\n`;
             }
 			if (fallidos.length) msg += `\n⚠️ ${fallidos.length} tickers sin precio.\n`;
