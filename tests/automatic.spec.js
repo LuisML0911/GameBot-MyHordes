@@ -2779,41 +2779,47 @@ async function enviarTelegram(mensaje) {
     });
 }
 
-// 🔄 FUNCIÓN ULTRA-ROBUSTA: Usa navegación real del navegador para vencer el bloqueo 403
 async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
     let tempPage = null;
     try {
-        // 1. Abrir una pestaña nueva en el mismo contexto (mantiene cookies y sesión)
+        // 1. Abrir una pestaña nueva en el mismo contexto
         tempPage = await context.newPage();
-		pag = tempPage;
         
-        // 2. Navegar a la página de la acción (Nasdaq requiere minúsculas en la URL)
+        // 2. Navegar a la página de la acción (Nasdaq requiere minúsculas)
         await tempPage.goto(`https://www.nasdaq.com/market-activity/stocks/${ticker.toLowerCase()}`, {
             waitUntil: 'domcontentloaded',
             timeout: 15000
         });
 
-        // 3. Pequeña pausa para que los scripts de precio de Nasdaq terminen de renderizar
+        // 3. Pequeña pausa para que los scripts de precio terminen de renderizar
         await tempPage.waitForTimeout(1000);
-		try{
-		    if (!fs.existsSync('./temp')) {
-		        fs.mkdirSync('./temp', { recursive: true });
-		    }
-		    screenshotPromise = 
-			screenshotPromise.then(() =>
-		        tempPage.screenshot({
-		            path: `./temp/div_${ticker}.png`,
-		            fullPage: true
-		        })
-		    )
-		    .then(() => {
-		        retryPush(`./temp/div_${ticker}.png`, 4);
-		    })
-			.catch((error) => {console.error(`Error al tomar screenshot de ./temp/div_${ticker}.png:`, error);});
-		}catch(exception){}
-        // 4. Extraer el precio del DOM
+
+        // 4. TOMAR SCREENSHOT DE FORMA SEGURA Y SINCRÓNICA (CON AWAIT)
+        try {
+            if (!fs.existsSync('./temp')) {
+                fs.mkdirSync('./temp', { recursive: true });
+            }
+            
+            // Usamos await para garantizar que termine ANTES de cerrar la página
+            await tempPage.screenshot({
+                path: `./temp/div_${ticker}.png`,
+                fullPage: false // Recomendado: false en CI para evitar errores de páginas infinitas/lazy-load
+            });
+            
+            console.log(`  📸 Screenshot guardado: ./temp/div_${ticker}.png`);
+            
+            // Si tienes una función retryPush, llámala de forma segura
+            if (typeof retryPush === 'function') {
+                retryPush(`./temp/div_${ticker}.png`, 4);
+            }
+        } catch (screenshotError) {
+            console.error(`  ⚠️ Error al tomar screenshot de ${ticker}:`, screenshotError.message);
+            // No lanzamos el error aquí para no interrumpir la extracción del precio
+        }
+
+        // 5. Extraer el precio del DOM
         const precio = await tempPage.evaluate(() => {
-            // Estrategia A: Selectores específicos que Nasdaq usa para el precio principal
+            // Estrategia A: Selectores específicos
             const selectores = [
                 '[data-testid="stock-page__price"]',
                 '.qdataPage__price',
@@ -2830,20 +2836,18 @@ async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
                 }
             }
             
-            // Estrategia B: A veces Nasdaq pone el precio en el título de la pestaña
+            // Estrategia B: Título de la pestaña
             const titleMatch = document.title.match(/\$\s*([\d,]+\.?\d*)/);
             if (titleMatch) {
                 return parseFloat(titleMatch[1].replace(',', ''));
             }
 
-            // Estrategia C (Fallback): Buscar cualquier texto que parezca un precio válido
+            // Estrategia C: Fallback
             const elementos = document.querySelectorAll('span, div');
             for (const el of elementos) {
                 const texto = el.textContent.trim();
                 if (/^\$?[\d,]+\.\d{2}$/.test(texto)) {
                     const val = parseFloat(texto.replace(/[\$,]/g, ''));
-                    // Filtramos para evitar capturar cambios porcentuales (< 5) o índices gigantes (> 50000)
-                    // El precio de la acción suele ser el primer valor grande y válido que aparece
                     if (val > 1.0 && val < 50000) {
                         return val;
                     }
@@ -2852,7 +2856,9 @@ async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
             return null;
         });
 
+        // 6. Cerrar la página SOLO DESPUÉS de haber hecho todo (incluido el screenshot)
         await tempPage.close();
+        tempPage = null; // Nullificamos para que el catch no intente cerrarla de nuevo
         
         if (precio !== null && !isNaN(precio)) {
             return precio;
@@ -2862,7 +2868,11 @@ async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
         throw new Error('Precio no encontrado en el DOM');
         
     } catch (error) {
-        if (tempPage) await tempPage.close().catch(() => {});
+        // Cierre de emergencia seguro
+        if (tempPage) {
+            await tempPage.close().catch(() => {});
+            tempPage = null;
+        }
         
         if (intentoActual < MAX_REINTENTOS) {
             console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló (${error.message}). Esperando 5s...`);
