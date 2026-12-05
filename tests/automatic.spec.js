@@ -2779,30 +2779,26 @@ async function enviarTelegram(mensaje) {
     });
 }
 
-// 🔄 FUNCIÓN MEJORADA: Consulta de precio con Proxy y Headers reales para evitar bloqueos
-async function obtenerPrecioYahoo(ticker, intentoActual = 1) {
+// 🔄 FUNCIÓN MEJORADA: Usa la API interna de Nasdaq (más fiable que Yahoo)
+async function obtenerPrecioNasdaq(ticker, intentoActual = 1) {
     return new Promise((resolve) => {
-        const yahooUrl = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}?range=1d&interval=1d`;
-        
-        // Usamos corsproxy.io para evitar el bloqueo de IP de GitHub Actions
-        const proxyUrl = `https://corsproxy.io/?${encodeURIComponent(yahooUrl)}`;
+        // API interna de Nasdaq (extraída del HTML del sitio)
+        const url = `https://qcapi.nasdaq.com/api/quote/${ticker}/summary?assetclass=STOCKS`;
         
         const options = {
             headers: {
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
                 'Accept': 'application/json',
                 'Accept-Language': 'en-US,en;q=0.9',
-                'Origin': 'https://finance.yahoo.com',
-                'Referer': 'https://finance.yahoo.com/'
+                'Referer': 'https://www.nasdaq.com/'
             }
         };
 
-        https.get(proxyUrl, options, (res) => {
+        https.get(url, options, (res) => {
             let data = '';
             res.on('data', (chunk) => data += chunk);
             res.on('end', () => {
                 try {
-                    // Si el proxy o Yahoo devuelven un error, lo registramos
                     if (res.statusCode !== 200) {
                         console.log(`  ⚠️ ${ticker}: Respuesta con estado ${res.statusCode}`);
                         resolve(null);
@@ -2810,8 +2806,11 @@ async function obtenerPrecioYahoo(ticker, intentoActual = 1) {
                     }
                     
                     const json = JSON.parse(data);
-                    if (json.chart?.result?.[0]?.meta?.regularMarketPrice) {
-                        resolve(json.chart.result[0].meta.regularMarketPrice);
+                    // La API de Nasdaq devuelve el precio en "regularMarketPrice" o "lastSalePrice"
+                    const precio = json.summary?.regularMarketPrice || json.summary?.lastSalePrice;
+                    
+                    if (precio) {
+                        resolve(parseFloat(precio));
                     } else {
                         resolve(null);
                     }
@@ -2825,20 +2824,17 @@ async function obtenerPrecioYahoo(ticker, intentoActual = 1) {
             resolve(null);
         });
     }).then(async (precio) => {
-        // Si obtuvimos el precio, lo devolvemos
         if (precio !== null) {
             return precio;
         }
         
-        // Si no obtuvimos precio y aún quedan reintentos, esperamos y reintentamos
         if (intentoActual < MAX_REINTENTOS) {
             console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló. Esperando 5s...`);
             await new Promise(r => setTimeout(r, TIEMPO_ESPERA_REINTENTO));
             console.log(`  🔄 ${ticker}: Reintentando (${intentoActual + 1}/${MAX_REINTENTOS})...`);
-            return obtenerPrecioYahoo(ticker, intentoActual + 1);
+            return obtenerPrecioNasdaq(ticker, intentoActual + 1);
         }
         
-        // Si ya agotamos todos los reintentos
         console.log(`  ❌ ${ticker}: No se pudo obtener el precio después de ${MAX_REINTENTOS} intentos.`);
         return null;
     });
