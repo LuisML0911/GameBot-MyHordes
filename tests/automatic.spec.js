@@ -2779,37 +2779,77 @@ async function enviarTelegram(mensaje) {
     });
 }
 
-// 🔄 FUNCIÓN OPTIMIZADA: Usa la API interna de Nasdaq a través del contexto del navegador
+// 🔄 FUNCIÓN ULTRA-ROBUSTA: Usa navegación real del navegador para vencer el bloqueo 403
 async function obtenerPrecioConPlaywright(context, ticker, intentoActual = 1) {
+    let tempPage = null;
     try {
-        // Hacemos la petición usando la identidad del navegador (evita bloqueos y es instantáneo)
-        const response = await context.request.get(`https://qcapi.nasdaq.com/api/quote/${ticker}/summary?assetclass=STOCKS`, {
-            headers: {
-                'Referer': 'https://www.nasdaq.com/market-activity/dividends',
-                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-                'Accept': 'application/json'
-            }
+        // 1. Abrir una pestaña nueva en el mismo contexto (mantiene cookies y sesión)
+        tempPage = await context.newPage();
+		pag = tempPage;
+        
+        // 2. Navegar a la página de la acción (Nasdaq requiere minúsculas en la URL)
+        await tempPage.goto(`https://www.nasdaq.com/market-activity/stocks/${ticker.toLowerCase()}`, {
+            waitUntil: 'domcontentloaded',
+            timeout: 15000
         });
-        
-        // Si Nasdaq nos bloquea, lanzamos error para activar el reintento
-        if (response.status() === 403 || response.status() === 429) {
-            throw new Error(`Bloqueo del servidor (HTTP ${response.status()})`);
-        }
 
-        if (response.ok()) {
-            const data = await response.json();
-            // Nasdaq a veces cambia el nombre del campo, probamos las ubicaciones más comunes
-            const precio = data.summary?.regularMarketPrice || data.summary?.lastSalePrice || data.quote?.lastSalePrice;
+        // 3. Pequeña pausa para que los scripts de precio de Nasdaq terminen de renderizar
+        await tempPage.waitForTimeout(1000);
+		takeScreenshot(`./debug/div_${ticker}.png`);
+
+        // 4. Extraer el precio del DOM
+        const precio = await tempPage.evaluate(() => {
+            // Estrategia A: Selectores específicos que Nasdaq usa para el precio principal
+            const selectores = [
+                '[data-testid="stock-page__price"]',
+                '.qdataPage__price',
+                '.stock-page__price',
+                '.summary-data__row--price',
+                'div[class*="price-module"] [class*="price"]'
+            ];
             
-            if (precio && !isNaN(parseFloat(precio))) {
-                return parseFloat(precio);
+            for (const selector of selectores) {
+                const el = document.querySelector(selector);
+                if (el) {
+                    const match = el.textContent.trim().match(/[\$]?([\d,]+\.?\d*)/);
+                    if (match) return parseFloat(match[1].replace(',', ''));
+                }
             }
+            
+            // Estrategia B: A veces Nasdaq pone el precio en el título de la pestaña
+            const titleMatch = document.title.match(/\$\s*([\d,]+\.?\d*)/);
+            if (titleMatch) {
+                return parseFloat(titleMatch[1].replace(',', ''));
+            }
+
+            // Estrategia C (Fallback): Buscar cualquier texto que parezca un precio válido
+            const elementos = document.querySelectorAll('span, div');
+            for (const el of elementos) {
+                const texto = el.textContent.trim();
+                if (/^\$?[\d,]+\.\d{2}$/.test(texto)) {
+                    const val = parseFloat(texto.replace(/[\$,]/g, ''));
+                    // Filtramos para evitar capturar cambios porcentuales (< 5) o índices gigantes (> 50000)
+                    // El precio de la acción suele ser el primer valor grande y válido que aparece
+                    if (val > 1.0 && val < 50000) {
+                        return val;
+                    }
+                }
+            }
+            return null;
+        });
+
+        await tempPage.close();
+        
+        if (precio !== null && !isNaN(precio)) {
+            return precio;
         }
         
-        // Si no hay precio válido, forzamos un error para que salte la lógica de reintentos
-        throw new Error('Precio no encontrado en la respuesta JSON');
+        // Si no se encontró, lanzamos error para activar el reintento
+        throw new Error('Precio no encontrado en el DOM');
         
     } catch (error) {
+        if (tempPage) await tempPage.close().catch(() => {});
+        
         if (intentoActual < MAX_REINTENTOS) {
             console.log(`  ⏳ ${ticker}: Intento ${intentoActual}/${MAX_REINTENTOS} falló (${error.message}). Esperando 5s...`);
             await new Promise(r => setTimeout(r, TIEMPO_ESPERA_REINTENTO));
