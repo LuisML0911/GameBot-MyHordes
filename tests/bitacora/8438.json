@@ -12470,6 +12470,59 @@
           "y": 3
         }
       }
+    },
+    "20261206_202542_584": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8157057"
+        }
+      }
+    },
+    "20261206_202543_084": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157057/30111856",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261206_202545_706": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8157057/30041548",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8161130
+        }
+      }
+    },
+    "20261206_202548_702": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8161130/30041548",
+        "method": "PATCH",
+        "body": {
+          "d": "down",
+          "mod": null,
+          "to": 8157057
+        }
+      }
+    },
+    "20261206_202549_086": {
+      "request": {
+        "url": "/api/beyond/desert/heroic",
+        "method": "POST",
+        "body": {
+          "action": "1"
+        }
+      }
     }
   },
   "day1": {
@@ -12621,7 +12674,7 @@
   "hasUsedDrugs": false,
   "heroicAction": {
     "hallazgo": true,
-    "retorno": true,
+    "retorno": false,
     "golpe": false,
     "pa": true
   },
@@ -25015,7 +25068,7 @@
     "usedHeroicAction": true
   },
   "day8": {
-    "currentStep": 5,
+    "currentStep": 6,
     "purge": false,
     "startItems": {
       "idFood": 127,
@@ -25104,7 +25157,8 @@
           "x": 2,
           "y": 3,
           "dried": false,
-          "opt": 2
+          "opt": 2,
+          "purged": true
         },
         {
           "x": 1,
@@ -25141,6 +25195,8 @@
       "tOpt": 20,
       "currentPoss": 11
     },
-    "referenceStep": 5
-  }
+    "referenceStep": 5,
+    "usedHeroicAction": true
+  },
+  "postToDay": true
 }
