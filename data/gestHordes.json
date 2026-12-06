@@ -755,7 +755,7 @@
                 "nbr_item_bank_casse": 0
               },
               "65": {
-                "nbr_item": 7,
+                "nbr_item": 8,
                 "nbr_item_casse": 0,
                 "id": 65,
                 "id_mh": 65,
@@ -1889,7 +1889,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 06/12/2026 à 17:03 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 06/12/2026 à 17:25 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -37196,7 +37196,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 8,
-          "fouille_maj_heure": "17:03:50",
+          "fouille_maj_heure": "17:25:07",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -37204,7 +37204,7 @@
           "fouille_restante_maj_heure": "16:59:11",
           "fouille_restante_maj_by_id": 8572,
           "dig": null,
-          "heure_maj": "17:03:50",
+          "heure_maj": "17:25:07",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -37278,6 +37278,12 @@
             {
               "id": 6279573,
               "item_id": 78,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6280118,
+              "item_id": 65,
               "nombre": 1,
               "broken": false
             }
@@ -66131,7 +66137,7 @@
         "devast": false,
         "water": 23,
         "saison": 19,
-        "date_time": "2026-12-06T17:03:50+01:00",
+        "date_time": "2026-12-06T17:25:07+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
