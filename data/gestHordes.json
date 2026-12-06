@@ -1386,7 +1386,7 @@
                 "nbr_item_bank_casse": 0
               },
               "150": {
-                "nbr_item": 1,
+                "nbr_item": 2,
                 "nbr_item_casse": 0,
                 "id": 150,
                 "id_mh": 150,
@@ -1881,7 +1881,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 06/12/2026 à 13:51 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 06/12/2026 à 14:18 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -37188,7 +37188,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 8,
-          "fouille_maj_heure": "13:51:00",
+          "fouille_maj_heure": "14:18:51",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -37196,7 +37196,7 @@
           "fouille_restante_maj_heure": "16:59:11",
           "fouille_restante_maj_by_id": 8572,
           "dig": null,
-          "heure_maj": "13:51:00",
+          "heure_maj": "14:18:51",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -37258,6 +37258,12 @@
             {
               "id": 6278278,
               "item_id": 76,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6279200,
+              "item_id": 150,
               "nombre": 1,
               "broken": false
             }
@@ -38866,7 +38872,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 6,
+          "pdc": 4,
           "dried": false,
           "danger": 0,
           "tag": null,
@@ -66111,7 +66117,7 @@
         "devast": false,
         "water": 25,
         "saison": 19,
-        "date_time": "2026-12-06T13:51:00+01:00",
+        "date_time": "2026-12-06T14:18:51+01:00",
         "chaman": {
           "id": 27997,
           "id_my_hordes": 37978,
