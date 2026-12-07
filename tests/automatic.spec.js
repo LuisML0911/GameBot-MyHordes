@@ -1181,6 +1181,7 @@ async function acceptDead(){
 	
 	const latestDay = Object.keys(dataSaved).sort((a, b) => parseInt(a.slice(3)) - parseInt(b.slice(3))).pop();
 	await sendTelegramMessage(`Juego Terminado: ${latestDay} en el paso: ${dataSaved[latestDay].currentStep}`);
+	/*
 	try {
 		const gifPath = `./debug/${lastDataSaved?.idTown}.gif`;
 		await createGifFromPngs('./debug', gifPath, 250);
@@ -1188,6 +1189,7 @@ async function acceptDead(){
 	} catch (exception) {
 		console.log('No se pudo generar/enviar el GIF:', exception);
 	}
+	*/
 	try {
 		fs.rmSync('./debug', { recursive: true, force: true });
 		fs.mkdirSync('./debug', { recursive: true });
@@ -2316,7 +2318,7 @@ function logTrace(url, method, body = undefined, status = undefined, result = un
 		};
 		console.log(dataSaved.log[currentDate]);
 		
-		takeScreenshot(`./debug/${currentDate}.png`);
+		//takeScreenshot(`./debug/${currentDate}.png`);
 	}
 	//console.log(dataSaved.log[currentDate]);
 	//writeJSON(nameFile_dataSaved, dataSaved);
