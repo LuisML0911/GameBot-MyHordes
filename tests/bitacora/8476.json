@@ -1,0 +1,25 @@
+{
+  "log": {
+    "20261207_204542_965": {
+      "request": {
+        "url": "/rest/v1/game/welcome/8476",
+        "method": "PATCH",
+        "body": {
+          "identity": null,
+          "profession": {
+            "id": 3
+          },
+          "skills": {
+            "ids": [
+              25,
+              29,
+              33,
+              37,
+              41
+            ]
+          }
+        }
+      }
+    }
+  }
+}
