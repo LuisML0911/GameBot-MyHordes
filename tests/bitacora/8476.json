@@ -86,10 +86,19 @@
           "to": "8213477"
         }
       }
+    },
+    "20261207_205531_800": {
+      "request": {
+        "url": "/rest/v1/game/town/core/door",
+        "method": "PATCH",
+        "body": {
+          "action": "open"
+        }
+      }
     }
   },
   "day1": {
-    "currentStep": 3,
+    "currentStep": 4,
     "purge": false,
     "startItems": {
       "idFood": 119,
