@@ -967,9 +967,9 @@
           "water": 1,
           "potion": 0,
           "b6": 6,
-          "b7": 2,
+          "b7": 1,
           "alcool": 0,
-          "drogue": 14,
+          "drogue": 13,
           "drogue_pa": 2
         },
         "max_alter": {
@@ -1031,7 +1031,6 @@
           "920": 5,
           "1110": 1,
           "1140": 1,
-          "1150": 1,
           "1160": 1,
           "1180": 2,
           "1200": 1,
@@ -1050,7 +1049,7 @@
           "1550": 1,
           "1590": 4,
           "1610": 1,
-          "1720": 2,
+          "1720": 1,
           "1740": 1,
           "1990": 2,
           "2320": 1,
@@ -1306,7 +1305,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 08/12/2026 à 10:56 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 08/12/2026 à 11:19 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -26314,7 +26313,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "10:56:22",
+          "fouille_maj_heure": "11:19:35",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -26322,7 +26321,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "10:56:22",
+          "heure_maj": "11:19:35",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -64155,7 +64154,7 @@
         "devast": false,
         "water": 92,
         "saison": 19,
-        "date_time": "2026-12-08T10:56:22+01:00",
+        "date_time": "2026-12-08T11:19:35+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
