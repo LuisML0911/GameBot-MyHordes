@@ -563,6 +563,41 @@
         ],
         "citoyens_ville": [
           {
+            "id": 248661,
+            "citoyen": {
+              "id": 21420,
+              "id_my_hordes": 30435,
+              "pseudo": "AdriMartn",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": false,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 1,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": 0,
+            "en_ville": true,
+            "pos_x": 17,
+            "pos_y": 10,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
             "id": 248494,
             "citoyen": {
               "id": 29886,
@@ -1135,13 +1170,22 @@
                 "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
+              "111": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 111,
+                "id_mh": 111,
+                "category_objet_id": 1,
+                "nbr_item_bank": 1,
+                "nbr_item_bank_casse": 0
+              },
               "138": {
                 "nbr_item": 1,
                 "nbr_item_casse": 0,
                 "id": 138,
                 "id_mh": 138,
                 "category_objet_id": 1,
-                "nbr_item_bank": 3,
+                "nbr_item_bank": 4,
                 "nbr_item_bank_casse": 0
               },
               "296": {
@@ -1392,7 +1436,7 @@
           "1250": 2,
           "1260": 1,
           "1360": 1,
-          "1380": 3,
+          "1380": 4,
           "1390": 2,
           "1450": 2,
           "1480": 2,
@@ -1658,7 +1702,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 08/12/2026 à 22:17 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 08/12/2026 à 22:49 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -26789,9 +26833,9 @@
           "excavated_maj_day": null,
           "excavated_maj_heure": null,
           "excavated_maj_by_id": null,
-          "fouille_lvl": 2,
+          "fouille_lvl": 1,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "22:17:37",
+          "fouille_maj_heure": "22:49:12",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -26799,7 +26843,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "22:17:37",
+          "heure_maj": "22:49:12",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -26861,6 +26905,12 @@
             {
               "id": 6295626,
               "item_id": 67,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6296563,
+              "item_id": 111,
               "nombre": 1,
               "broken": false
             }
@@ -64578,7 +64628,7 @@
       "niveau_habilitation": "user",
       "is_co": false,
       "my_ville": false,
-      "pts_saison": 29,
+      "pts_saison": 30,
       "user": {
         "id": 0,
         "id_my_hordes": 0,
@@ -64609,7 +64659,7 @@
         "devast": false,
         "water": 85,
         "saison": 19,
-        "date_time": "2026-12-08T22:17:36+01:00",
+        "date_time": "2026-12-08T22:49:12+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
@@ -64621,8 +64671,8 @@
         "map_id": 8476,
         "origin": 2,
         "nb_heros": 28,
-        "nb_vivants": 29,
-        "nombre_point_saison": 29,
+        "nb_vivants": 30,
+        "nombre_point_saison": 30,
         "plans_chantier_date_maj": "2026-12-08T22:03:18+01:00",
         "plans_chantier_update_by": {
           "id": 27997,
