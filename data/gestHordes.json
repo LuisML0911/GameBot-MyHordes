@@ -421,41 +421,6 @@
             "position_maj_heure": null
           },
           {
-            "id": 248326,
-            "citoyen": {
-              "id": 29299,
-              "id_my_hordes": 39438,
-              "pseudo": "SofiTag",
-              "tem_arma": false,
-              "nb_charge_camaraderie": 0
-            },
-            "mort": false,
-            "dehors": true,
-            "ban": false,
-            "corps_sain": true,
-            "charge_apag": 3,
-            "job_id": 6,
-            "pef": true,
-            "rdh": true,
-            "sauvetage": true,
-            "second_souffle": true,
-            "trouvaille": true,
-            "uppercut": true,
-            "vlm": true,
-            "don_jh": true,
-            "x": -2,
-            "y": -4,
-            "en_ville": false,
-            "pos_x": 15,
-            "pos_y": 14,
-            "nb_camping": 0,
-            "nb_camping_pro_noob": 6,
-            "chance_camping_max": 100,
-            "position_source": null,
-            "position_maj_jour": null,
-            "position_maj_heure": null
-          },
-          {
             "id": 248551,
             "citoyen": {
               "id": 16636,
@@ -983,6 +948,41 @@
             "position_maj_heure": null
           },
           {
+            "id": 248326,
+            "citoyen": {
+              "id": 29299,
+              "id_my_hordes": 39438,
+              "pseudo": "SofiTag",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": false,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 6,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": 0,
+            "en_ville": true,
+            "pos_x": 17,
+            "pos_y": 10,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 100,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
             "id": 248462,
             "citoyen": {
               "id": 19933,
@@ -1221,7 +1221,17 @@
             }
           },
           "3": {
-            "objet_sol": [],
+            "objet_sol": {
+              "57": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 57,
+                "id_mh": 57,
+                "category_objet_id": 3,
+                "nbr_item_bank": 0,
+                "nbr_item_bank_casse": 0
+              }
+            },
             "category": {
               "id": 3,
               "nom": "Armurerie"
@@ -1718,7 +1728,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 08/12/2026 à 23:50 par SofiTag",
+      "date_dern_maj": "Dernière mise à jour le 08/12/2026 à 23:55 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -26851,7 +26861,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "23:35:36",
+          "fouille_maj_heure": "23:55:34",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -26859,7 +26869,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "23:35:36",
+          "heure_maj": "23:55:34",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -26927,6 +26937,12 @@
             {
               "id": 6296563,
               "item_id": 111,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6296750,
+              "item_id": 57,
               "nombre": 1,
               "broken": false
             }
@@ -35675,7 +35691,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 3,
+          "pdc": 0,
           "dried": false,
           "danger": 0,
           "tag": null,
@@ -64682,13 +64698,13 @@
         "devast": false,
         "water": 84,
         "saison": 19,
-        "date_time": "2026-12-08T23:50:25+01:00",
+        "date_time": "2026-12-08T23:55:34+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
-          "id": 29299,
-          "id_my_hordes": 39438,
-          "pseudo": "SofiTag"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8476,
