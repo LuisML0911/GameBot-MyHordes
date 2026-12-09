@@ -269,10 +269,10 @@
             "vlm": true,
             "don_jh": true,
             "x": 2,
-            "y": 1,
+            "y": 2,
             "en_ville": false,
             "pos_x": 19,
-            "pos_y": 9,
+            "pos_y": 8,
             "nb_camping": 0,
             "nb_camping_pro_noob": 6,
             "chance_camping_max": 90,
@@ -1469,7 +1469,7 @@
                 "nbr_item_bank_casse": 0
               },
               "142": {
-                "nbr_item": 1,
+                "nbr_item": 2,
                 "nbr_item_casse": 0,
                 "id": 142,
                 "id_mh": 142,
@@ -2126,7 +2126,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 09/12/2026 à 16:32 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 09/12/2026 à 16:44 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -22403,7 +22403,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 0,
+          "pdc": 5,
           "dried": false,
           "danger": 0,
           "tag": null,
@@ -24745,7 +24745,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 5,
+          "pdc": 0,
           "dried": true,
           "danger": 0,
           "tag": null,
@@ -27559,7 +27559,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "16:32:24",
+          "fouille_maj_heure": "16:44:32",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -27567,7 +27567,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "16:32:24",
+          "heure_maj": "16:44:32",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -27635,6 +27635,12 @@
             {
               "id": 6300054,
               "item_id": 269,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6300481,
+              "item_id": 142,
               "nombre": 1,
               "broken": false
             }
@@ -65231,7 +65237,7 @@
         "devast": false,
         "water": 80,
         "saison": 19,
-        "date_time": "2026-12-09T16:32:24+01:00",
+        "date_time": "2026-12-09T16:44:31+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
