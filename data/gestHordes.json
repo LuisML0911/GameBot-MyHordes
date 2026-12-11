@@ -1479,8 +1479,8 @@
           "b6": 16,
           "b7": 0,
           "alcool": 0,
-          "drogue": 26,
-          "drogue_pa": 4
+          "drogue": 25,
+          "drogue_pa": 3
         },
         "max_alter": {
           "112": 2,
@@ -1542,7 +1542,7 @@
           "360": 2,
           "370": 3,
           "410": 2,
-          "430": 3,
+          "430": 2,
           "480": 7,
           "490": 5,
           "500": 17,
@@ -1851,7 +1851,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 11/12/2026 à 16:59 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 11/12/2026 à 17:16 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -20010,7 +20010,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 3,
-          "fouille_maj_heure": "16:59:25",
+          "fouille_maj_heure": "17:16:53",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -20018,7 +20018,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "16:59:25",
+          "heure_maj": "17:16:53",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -65210,7 +65210,7 @@
         "devast": false,
         "water": 50,
         "saison": 19,
-        "date_time": "2026-12-11T16:59:25+01:00",
+        "date_time": "2026-12-11T17:16:52+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
