@@ -4638,6 +4638,41 @@
           "y": 0
         }
       }
+    },
+    "20261211_201810_247": {
+      "request": {
+        "url": "/api/beyond/desert/exit",
+        "method": "POST",
+        "body": {}
+      }
+    },
+    "20261211_201813_176": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8213477",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8202828"
+        }
+      }
+    },
+    "20261211_201814_176": {
+      "request": {
+        "url": "/jx/town/house/dash",
+        "method": "POST",
+        "body": {}
+      }
+    },
+    "20261211_201814_572": {
+      "request": {
+        "url": "/api/town/house/action",
+        "method": "POST",
+        "body": {
+          "item": "30150805",
+          "action": "163"
+        }
+      }
     }
   },
   "day1": {
@@ -8573,6 +8608,10 @@
           "p": 120
         }
       }
+    },
+    "20261211_201810_016": {
+      "outfit": "30150805",
+      "getActionIdFromHtmlObj": "163"
     }
   },
   "day2": {
@@ -8723,7 +8762,7 @@
     "referenceStep": 5
   },
   "day3": {
-    "currentStep": 5,
+    "currentStep": 6,
     "purge": false,
     "startItems": {
       "idFood": 120,
