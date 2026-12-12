@@ -5863,6 +5863,28 @@
           "y": -1
         }
       }
+    },
+    "20261212_201401_152": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8213477",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8203609"
+        }
+      }
+    },
+    "20261212_201401_938": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8203609/30215087",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8213477
+        }
+      }
     }
   },
   "day1": {
