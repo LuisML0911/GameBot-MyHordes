@@ -7162,6 +7162,37 @@
           "y": -5
         }
       }
+    },
+    "20261213_202307_605": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8213477",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8203658"
+        }
+      }
+    },
+    "20261213_202308_056": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8203658/30256741",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8213477
+        }
+      }
+    },
+    "20261213_202308_229": {
+      "request": {
+        "url": "/api/beyond/desert/heroic",
+        "method": "POST",
+        "body": {
+          "action": "3"
+        }
+      }
     }
   },
   "day1": {
@@ -15184,7 +15215,8 @@
           "x": 0,
           "y": -5,
           "dried": false,
-          "opt": 2
+          "opt": 2,
+          "purged": true
         },
         {
           "x": 0,
