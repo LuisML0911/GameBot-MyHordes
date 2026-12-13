@@ -8650,6 +8650,17 @@
           "action": "3"
         }
       }
+    },
+    "20261213_210444_610": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8213477",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8203658"
+        }
+      }
     }
   },
   "day1": {
