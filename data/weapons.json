@@ -2,8 +2,8 @@
   "success": true,
   "status": 200,
   "data": {
-    "version": "bf599372f49f1f5853da5a48288c5a56",
-    "generated_at": 1796513931,
+    "version": "67682e957a81d0febcc092ecb5635cbc",
+    "generated_at": 1797118347,
     "items": [
       {
         "id": 1,
@@ -49932,6 +49932,14 @@
         "id_mh": 5
       },
       {
+        "id": 533,
+        "titre": "Hérétique, au bûcher !",
+        "titre_feminin": null,
+        "nbr": 300,
+        "picto_id": 112,
+        "id_mh": 778
+      },
+      {
         "id": 26,
         "titre": "Citoyen libre !",
         "titre_feminin": null,
@@ -51807,7 +51815,8 @@
       "112": [
         492,
         493,
-        494
+        494,
+        533
       ],
       "113": [
         495,
