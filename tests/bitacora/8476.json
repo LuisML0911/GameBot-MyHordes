@@ -11327,6 +11327,48 @@
           "action": "3"
         }
       }
+    },
+    "20261213_220020_283": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8213477",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8203658"
+        }
+      }
+    },
+    "20261213_220020_857": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8203658/30256741",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8213477
+        }
+      }
+    },
+    "20261213_220021_069": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8203658/30256741",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8213477
+        }
+      }
+    },
+    "20261213_220021_494": {
+      "request": {
+        "url": "/api/beyond/desert/camping ",
+        "method": "POST",
+        "body": {
+          "action": "6"
+        }
+      }
     }
   },
   "day1": {
@@ -19388,6 +19430,140 @@
       "currentPoss": 11
     },
     "referenceStep": 5,
-    "usedHeroicAction": true
+    "usedHeroicAction": true,
+    "camping": true
+  },
+  "day6": {
+    "currentStep": 5,
+    "purge": false,
+    "startItems": {
+      "idFood": 120,
+      "idWater": 1,
+      "idInvWater": "30256741"
+    },
+    "route": {
+      "way": [
+        {
+          "x": 0,
+          "y": 0,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "dried": false,
+          "opt": 0,
+          "digged": true
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "dried": true,
+          "opt": 0,
+          "digged": true
+        },
+        {
+          "x": -3,
+          "y": 0,
+          "dried": true,
+          "opt": 0,
+          "digged": true
+        },
+        {
+          "x": -3,
+          "y": -1,
+          "dried": false,
+          "opt": 3,
+          "digged": true
+        },
+        {
+          "x": -3,
+          "y": -2,
+          "dried": false,
+          "opt": 3,
+          "digged": true
+        },
+        {
+          "x": -3,
+          "y": -3,
+          "dried": false,
+          "opt": 2,
+          "digged": true
+        },
+        {
+          "x": -2,
+          "y": -3,
+          "dried": false,
+          "opt": 2,
+          "digged": true
+        },
+        {
+          "x": -2,
+          "y": -4,
+          "dried": false,
+          "opt": 2,
+          "digged": true
+        },
+        {
+          "x": -2,
+          "y": -5,
+          "dried": false,
+          "opt": 2,
+          "digged": true
+        },
+        {
+          "x": -1,
+          "y": -5,
+          "dried": false,
+          "opt": 2,
+          "purged": true,
+          "digged": true
+        },
+        {
+          "x": 0,
+          "y": -5,
+          "dried": false,
+          "opt": 2,
+          "purged": true
+        },
+        {
+          "x": 0,
+          "y": -4,
+          "dried": false,
+          "opt": 2
+        },
+        {
+          "x": 0,
+          "y": -3,
+          "dried": true,
+          "opt": 0
+        },
+        {
+          "x": 0,
+          "y": -2,
+          "dried": true,
+          "opt": 0
+        },
+        {
+          "x": 0,
+          "y": -1,
+          "dried": true,
+          "opt": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "dried": false,
+          "opt": 2
+        }
+      ],
+      "tNotDried": 10,
+      "tOpt": 20,
+      "currentPoss": 11
+    },
+    "referenceStep": 5,
+    "usedHeroicAction": true,
+    "camping": true
   }
 }
