@@ -20,10 +20,54 @@
           }
         }
       }
+    },
+    "20261215_023329_083": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8246168/30276614",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8246167
+        }
+      }
+    },
+    "20261215_023329_343": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8246168/30276615",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8246167
+        }
+      }
+    },
+    "20261215_023329_592": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8246168/30276620",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8246167
+        }
+      }
+    },
+    "20261215_023330_007": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8246167",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8241547"
+        }
+      }
     }
   },
   "day1": {
-    "currentStep": 0,
+    "currentStep": 1,
     "purge": false
   },
   "hasUsedDrugs": false,
