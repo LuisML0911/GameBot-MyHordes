@@ -40,7 +40,7 @@
             "citoyen": {
               "id": 29982,
               "id_my_hordes": 40228,
-              "pseudo": "aerathel",
+              "pseudo": "Aera",
               "tem_arma": false,
               "nb_charge_camaraderie": 0
             },
@@ -1236,7 +1236,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 15/12/2026 à 16:30 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 15/12/2026 à 16:45 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -28646,7 +28646,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "16:30:38",
+          "fouille_maj_heure": "16:45:50",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -28654,7 +28654,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "16:30:38",
+          "heure_maj": "16:45:50",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -55046,7 +55046,7 @@
         },
         "29982": {
           "id": 29982,
-          "pseudo": "aerathel"
+          "pseudo": "Aera"
         }
       },
       "user_perso": {
@@ -55115,7 +55115,7 @@
         "devast": false,
         "water": 161,
         "saison": 19,
-        "date_time": "2026-12-15T16:30:37+01:00",
+        "date_time": "2026-12-15T16:45:50+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
@@ -55133,7 +55133,7 @@
         "plans_chantier_update_by": {
           "id": 29982,
           "id_my_hordes": 40228,
-          "pseudo": "aerathel"
+          "pseudo": "Aera"
         },
         "pos_x": 15,
         "pos_y": 12
