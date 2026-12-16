@@ -1475,7 +1475,17 @@
             }
           },
           "6": {
-            "objet_sol": [],
+            "objet_sol": {
+              "148": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 148,
+                "id_mh": 148,
+                "category_objet_id": 6,
+                "nbr_item_bank": 4,
+                "nbr_item_bank_casse": 0
+              }
+            },
             "category": {
               "id": 6,
               "nom": "Pharmacie"
@@ -1929,7 +1939,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 16/12/2026 à 06:58 par Falyce",
+      "date_dern_maj": "Dernière mise à jour le 16/12/2026 à 07:19 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -29641,7 +29651,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "06:54:25",
+          "fouille_maj_heure": "07:19:31",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -29649,7 +29659,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "06:54:25",
+          "heure_maj": "07:19:31",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -29705,6 +29715,12 @@
             {
               "id": 6345789,
               "item_id": 161,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6346057,
+              "item_id": 148,
               "nombre": 1,
               "broken": false
             }
@@ -55983,13 +55999,13 @@
         "devast": false,
         "water": 150,
         "saison": 19,
-        "date_time": "2026-12-16T06:58:35+01:00",
+        "date_time": "2026-12-16T07:19:31+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
-          "id": 13591,
-          "id_my_hordes": 21558,
-          "pseudo": "Falyce"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8507,
