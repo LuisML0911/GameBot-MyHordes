@@ -1068,7 +1068,8 @@
           "x": 5,
           "y": 3,
           "dried": false,
-          "opt": 3
+          "opt": 3,
+          "diggedRuin": true
         },
         {
           "x": 4,
