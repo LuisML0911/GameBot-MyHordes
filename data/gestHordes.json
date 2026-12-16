@@ -1123,6 +1123,41 @@
             "position_maj_heure": null
           },
           {
+            "id": 249802,
+            "citoyen": {
+              "id": 30001,
+              "id_my_hordes": 40243,
+              "pseudo": "Sigilo_perma",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": false,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 1,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": 0,
+            "en_ville": true,
+            "pos_x": 15,
+            "pos_y": 12,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
             "id": 249602,
             "citoyen": {
               "id": 28545,
@@ -1804,7 +1839,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 16/12/2026 à 03:05 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 16/12/2026 à 03:17 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -29522,7 +29557,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "03:05:34",
+          "fouille_maj_heure": "03:17:44",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -29530,7 +29565,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "03:05:34",
+          "heure_maj": "03:17:44",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -55826,7 +55861,7 @@
       "niveau_habilitation": "user",
       "is_co": false,
       "my_ville": false,
-      "pts_saison": 32,
+      "pts_saison": 33,
       "user": {
         "id": 0,
         "id_my_hordes": 0,
@@ -55857,7 +55892,7 @@
         "devast": false,
         "water": 153,
         "saison": 19,
-        "date_time": "2026-12-16T03:05:34+01:00",
+        "date_time": "2026-12-16T03:17:43+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
@@ -55869,8 +55904,8 @@
         "map_id": 8507,
         "origin": 2,
         "nb_heros": 29,
-        "nb_vivants": 32,
-        "nombre_point_saison": 32,
+        "nb_vivants": 33,
+        "nombre_point_saison": 33,
         "plans_chantier_date_maj": "2026-12-15T03:10:37+01:00",
         "plans_chantier_update_by": {
           "id": 29982,
