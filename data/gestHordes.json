@@ -1053,6 +1053,41 @@
             "position_maj_heure": null
           },
           {
+            "id": 249806,
+            "citoyen": {
+              "id": 15820,
+              "id_my_hordes": 23998,
+              "pseudo": "Gormus",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": false,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 2,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": 0,
+            "en_ville": true,
+            "pos_x": 15,
+            "pos_y": 12,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 0,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
             "id": 249711,
             "citoyen": {
               "id": 29696,
@@ -1523,7 +1558,7 @@
           "b6": 4,
           "b7": 0,
           "alcool": 0,
-          "drogue": 11,
+          "drogue": 12,
           "drogue_pa": 0
         },
         "max_alter": {
@@ -1576,7 +1611,7 @@
           "500": 8,
           "600": 4,
           "650": 2,
-          "760": 8,
+          "760": 9,
           "850": 1,
           "920": 1,
           "980": 1,
@@ -1848,7 +1883,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 16/12/2026 à 04:38 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 16/12/2026 à 04:54 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1863,7 +1898,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 152,
+        "water": 151,
         "saison": 19,
         "origin": 2,
         "map_id": 8507,
@@ -29566,7 +29601,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "04:38:44",
+          "fouille_maj_heure": "04:54:26",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -29574,7 +29609,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "04:38:44",
+          "heure_maj": "04:54:26",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -55877,7 +55912,7 @@
       "niveau_habilitation": "user",
       "is_co": false,
       "my_ville": false,
-      "pts_saison": 33,
+      "pts_saison": 34,
       "user": {
         "id": 0,
         "id_my_hordes": 0,
@@ -55906,9 +55941,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 152,
+        "water": 151,
         "saison": 19,
-        "date_time": "2026-12-16T04:38:44+01:00",
+        "date_time": "2026-12-16T04:54:26+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
@@ -55920,8 +55955,8 @@
         "map_id": 8507,
         "origin": 2,
         "nb_heros": 30,
-        "nb_vivants": 33,
-        "nombre_point_saison": 33,
+        "nb_vivants": 34,
+        "nombre_point_saison": 34,
         "plans_chantier_date_maj": "2026-12-15T03:10:37+01:00",
         "plans_chantier_update_by": {
           "id": 29982,
