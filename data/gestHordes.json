@@ -2287,7 +2287,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 17/12/2026 à 05:33 par Nouchtchev",
+      "date_dern_maj": "Dernière mise à jour le 17/12/2026 à 05:57 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -32502,7 +32502,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 2,
-          "fouille_maj_heure": "05:32:26",
+          "fouille_maj_heure": "05:57:17",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -32510,7 +32510,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "05:32:26",
+          "heure_maj": "05:57:17",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -57085,7 +57085,7 @@
         "devast": false,
         "water": 129,
         "saison": 19,
-        "date_time": "2026-12-17T05:33:22+01:00",
+        "date_time": "2026-12-17T05:57:17+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
@@ -57093,9 +57093,9 @@
         },
         "guide": null,
         "update_by": {
-          "id": 2514,
-          "id_my_hordes": 8026,
-          "pseudo": "Nouchtchev"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8507,
