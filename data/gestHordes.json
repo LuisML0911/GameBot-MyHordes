@@ -1755,7 +1755,7 @@
                 "nbr_item_bank_casse": 0
               },
               "146": {
-                "nbr_item": 2,
+                "nbr_item": 3,
                 "nbr_item_casse": 0,
                 "id": 146,
                 "id_mh": 146,
@@ -2436,7 +2436,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 18/12/2026 à 18:41 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 18/12/2026 à 18:56 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -24240,7 +24240,7 @@
           "zombie_kill": null,
           "pdc": 4,
           "dried": false,
-          "danger": 2,
+          "danger": 0,
           "tag": null,
           "day": 3,
           "vue": 1,
@@ -24286,7 +24286,7 @@
           "zombie_recalcule": false,
           "indic_visite": "vueAuj",
           "diff_jours": 0,
-          "zombie_estim": 3,
+          "zombie_estim": 0,
           "carte_alter": {
             "112": 0,
             "113": 0,
@@ -37394,7 +37394,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 3,
-          "fouille_maj_heure": "18:41:29",
+          "fouille_maj_heure": "18:56:18",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -37402,7 +37402,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "18:41:29",
+          "heure_maj": "18:56:18",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -37443,7 +37443,7 @@
             "114": 0,
             "116": 0,
             "117": 0,
-            "118": 0
+            "118": 1
           },
           "carte_scrut": null,
           "marqueur_only": false,
@@ -37470,6 +37470,12 @@
             {
               "id": 6362125,
               "item_id": 60,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6362950,
+              "item_id": 146,
               "nombre": 1,
               "broken": false
             }
@@ -57647,7 +57653,7 @@
         "devast": false,
         "water": 105,
         "saison": 19,
-        "date_time": "2026-12-18T18:41:29+01:00",
+        "date_time": "2026-12-18T18:56:17+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
