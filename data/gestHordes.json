@@ -43,10 +43,10 @@
         },
         "lvl_t_d_g": 0,
         "defense_data": {
-          "total": 180,
+          "total": 179,
           "buildings": 65,
           "upgrades": 0,
-          "objet": 11,
+          "objet": 10,
           "bonus_od": 10,
           "maison_citoyen": 26,
           "gardiens": 20,
@@ -57,7 +57,7 @@
           "day": 4,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 180,
+          "def_h_s_d": 179,
           "def_s_d": 0
         }
       },
@@ -1026,7 +1026,7 @@
           "1": {
             "objet_sol": {
               "2": {
-                "nbr_item": 12,
+                "nbr_item": 13,
                 "nbr_item_casse": 0,
                 "id": 2,
                 "id_mh": 2,
@@ -1511,7 +1511,7 @@
                 "id": 1,
                 "id_mh": 1,
                 "category_objet_id": 7,
-                "nbr_item_bank": 6,
+                "nbr_item_bank": 7,
                 "nbr_item_bank_casse": 0
               },
               "3": {
@@ -1762,7 +1762,7 @@
                 "id": 241,
                 "id_mh": 241,
                 "category_objet_id": 8,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
               }
             },
@@ -1780,7 +1780,7 @@
           }
         },
         "ressources_specifiques": {
-          "water": 6,
+          "water": 7,
           "potion": 1,
           "b6": 0,
           "b7": 0,
@@ -1828,7 +1828,7 @@
           }
         ],
         "items_banque": {
-          "10": 6,
+          "10": 7,
           "20": 21,
           "30": 4,
           "50": 3,
@@ -1875,7 +1875,7 @@
           "1500": 5,
           "1510": 1,
           "1530": 3,
-          "1540": 3,
+          "1540": 2,
           "1560": 1,
           "1590": 6,
           "1600": 1,
@@ -1889,7 +1889,6 @@
           "2050": 1,
           "2320": 3,
           "2370": 6,
-          "2410": 1,
           "2650": 9,
           "2700": 1,
           "2770": 1,
@@ -2137,7 +2136,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 14:25 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 14:56 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -2152,7 +2151,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 67,
+        "water": 66,
         "saison": 19,
         "origin": 2,
         "map_id": 8507,
@@ -34977,7 +34976,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "14:25:12",
+          "fouille_maj_heure": "14:56:21",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -34985,7 +34984,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "14:25:12",
+          "heure_maj": "14:56:21",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -35041,6 +35040,12 @@
             {
               "id": 6367590,
               "item_id": 277,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6368173,
+              "item_id": 2,
               "nombre": 1,
               "broken": false
             }
@@ -57404,9 +57409,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 67,
+        "water": 66,
         "saison": 19,
-        "date_time": "2026-12-19T14:25:12+01:00",
+        "date_time": "2026-12-19T14:56:20+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
@@ -57428,7 +57433,7 @@
         "nb_heros": 36,
         "nb_vivants": 24,
         "nombre_point_saison": 119,
-        "plans_chantier_date_maj": "2026-12-19T02:33:47+01:00",
+        "plans_chantier_date_maj": "2026-12-19T14:56:20+01:00",
         "plans_chantier_update_by": {
           "id": 27997,
           "id_my_hordes": 37978,
