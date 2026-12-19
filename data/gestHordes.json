@@ -43,10 +43,10 @@
         },
         "lvl_t_d_g": 0,
         "defense_data": {
-          "total": 206,
+          "total": 207,
           "buildings": 90,
           "upgrades": 0,
-          "objet": 10,
+          "objet": 11,
           "bonus_od": 10,
           "maison_citoyen": 28,
           "gardiens": 20,
@@ -57,7 +57,7 @@
           "day": 4,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 206,
+          "def_h_s_d": 207,
           "def_s_d": 0
         }
       },
@@ -1877,7 +1877,7 @@
           "1500": 5,
           "1510": 1,
           "1530": 3,
-          "1540": 2,
+          "1540": 3,
           "1560": 1,
           "1590": 6,
           "1600": 1,
@@ -2138,7 +2138,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 16:17 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 16:27 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -34978,7 +34978,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "16:17:28",
+          "fouille_maj_heure": "16:27:20",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -34986,7 +34986,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "16:17:28",
+          "heure_maj": "16:27:20",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -57413,7 +57413,7 @@
         "devast": false,
         "water": 64,
         "saison": 19,
-        "date_time": "2026-12-19T16:17:28+01:00",
+        "date_time": "2026-12-19T16:27:20+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
