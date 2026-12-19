@@ -1782,7 +1782,7 @@
         "ressources_specifiques": {
           "water": 7,
           "potion": 2,
-          "b6": 1,
+          "b6": 0,
           "b7": 0,
           "alcool": 0,
           "drogue": 10,
@@ -1884,7 +1884,6 @@
           "1610": 1,
           "1620": 1,
           "1630": 2,
-          "1710": 1,
           "1920": 1,
           "1930": 1,
           "2000": 1,
@@ -2139,7 +2138,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 15:33 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 15:49 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -34979,7 +34978,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "15:33:20",
+          "fouille_maj_heure": "15:49:14",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -34987,7 +34986,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "15:33:20",
+          "heure_maj": "15:49:14",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -57414,7 +57413,7 @@
         "devast": false,
         "water": 64,
         "saison": 19,
-        "date_time": "2026-12-19T15:33:19+01:00",
+        "date_time": "2026-12-19T15:49:14+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
