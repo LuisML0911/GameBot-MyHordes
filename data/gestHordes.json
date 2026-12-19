@@ -1485,7 +1485,7 @@
                 "id": 115,
                 "id_mh": 115,
                 "category_objet_id": 6,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 2,
                 "nbr_item_bank_casse": 0
               },
               "148": {
@@ -1511,7 +1511,7 @@
                 "id": 1,
                 "id_mh": 1,
                 "category_objet_id": 7,
-                "nbr_item_bank": 15,
+                "nbr_item_bank": 16,
                 "nbr_item_bank_casse": 0
               },
               "3": {
@@ -1586,7 +1586,7 @@
           "8": {
             "objet_sol": {
               "22": {
-                "nbr_item": 2,
+                "nbr_item": 3,
                 "nbr_item_casse": 0,
                 "id": 22,
                 "id_mh": 22,
@@ -1771,12 +1771,12 @@
           }
         },
         "ressources_specifiques": {
-          "water": 15,
+          "water": 16,
           "potion": 2,
           "b6": 0,
           "b7": 0,
           "alcool": 0,
-          "drogue": 11,
+          "drogue": 12,
           "drogue_pa": 0
         },
         "max_alter": {
@@ -1819,7 +1819,7 @@
           }
         ],
         "items_banque": {
-          "10": 15,
+          "10": 16,
           "20": 21,
           "30": 4,
           "50": 3,
@@ -1856,7 +1856,7 @@
           "1110": 4,
           "1120": 8,
           "1130": 1,
-          "1150": 1,
+          "1150": 2,
           "1160": 6,
           "1360": 11,
           "1370": 2,
@@ -2131,7 +2131,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 09:02 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 09:34 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -2146,7 +2146,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 75,
+        "water": 74,
         "saison": 19,
         "origin": 2,
         "map_id": 8507,
@@ -34749,7 +34749,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 1,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "09:02:29",
+          "fouille_maj_heure": "09:34:12",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -34757,7 +34757,7 @@
           "fouille_restante_maj_heure": "21:10:50",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "09:02:29",
+          "heure_maj": "09:34:12",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -34831,6 +34831,12 @@
             {
               "id": 6366245,
               "item_id": 50,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6366646,
+              "item_id": 22,
               "nombre": 1,
               "broken": false
             }
@@ -57373,9 +57379,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 75,
+        "water": 74,
         "saison": 19,
-        "date_time": "2026-12-19T09:02:29+01:00",
+        "date_time": "2026-12-19T09:34:12+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
