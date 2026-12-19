@@ -2112,7 +2112,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 04:38 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 05:01 par Falyce",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -7316,7 +7316,7 @@
           "x": 10,
           "y": 2,
           "ame_ids": [],
-          "zombie": 1,
+          "zombie": 2,
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
@@ -7324,7 +7324,7 @@
           "dried": false,
           "danger": 1,
           "tag": null,
-          "day": 3,
+          "day": 4,
           "vue": 1,
           "camped": false,
           "empty": false,
@@ -7342,7 +7342,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "21:13:05",
+          "heure_maj": "05:01:51",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -7366,8 +7366,8 @@
           "jour_kill": null,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": "vue24",
-          "diff_jours": 1,
+          "indic_visite": "vueAuj",
+          "diff_jours": 0,
           "zombie_estim": 2,
           "carte_alter": {
             "112": 1,
@@ -34730,7 +34730,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "04:38:24",
+          "fouille_maj_heure": "04:48:35",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -34738,7 +34738,7 @@
           "fouille_restante_maj_heure": "21:10:50",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "04:38:24",
+          "heure_maj": "04:48:35",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -57344,7 +57344,7 @@
         "devast": false,
         "water": 81,
         "saison": 19,
-        "date_time": "2026-12-19T04:38:24+01:00",
+        "date_time": "2026-12-19T05:01:51+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
@@ -57356,9 +57356,9 @@
           "pseudo": "Adrian231"
         },
         "update_by": {
-          "id": 27997,
-          "id_my_hordes": 37978,
-          "pseudo": "MylHordez"
+          "id": 13591,
+          "id_my_hordes": 21558,
+          "pseudo": "Falyce"
         },
         "lang": "es",
         "map_id": 8507,
