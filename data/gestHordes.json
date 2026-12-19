@@ -2112,7 +2112,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 05:01 par Falyce",
+      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 05:15 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -34730,7 +34730,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "04:48:35",
+          "fouille_maj_heure": "05:15:37",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -34738,7 +34738,7 @@
           "fouille_restante_maj_heure": "21:10:50",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "04:48:35",
+          "heure_maj": "05:15:37",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -57344,7 +57344,7 @@
         "devast": false,
         "water": 81,
         "saison": 19,
-        "date_time": "2026-12-19T05:01:51+01:00",
+        "date_time": "2026-12-19T05:15:37+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
@@ -57356,9 +57356,9 @@
           "pseudo": "Adrian231"
         },
         "update_by": {
-          "id": 13591,
-          "id_my_hordes": 21558,
-          "pseudo": "Falyce"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8507,
