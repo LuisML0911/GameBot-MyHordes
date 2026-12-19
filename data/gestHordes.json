@@ -43,10 +43,10 @@
         },
         "lvl_t_d_g": 0,
         "defense_data": {
-          "total": 180,
+          "total": 179,
           "buildings": 65,
           "upgrades": 0,
-          "objet": 11,
+          "objet": 10,
           "bonus_od": 10,
           "maison_citoyen": 26,
           "gardiens": 20,
@@ -57,12 +57,47 @@
           "day": 4,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 180,
+          "def_h_s_d": 179,
           "def_s_d": 0
         }
       },
       "citoyens": {
         "citoyens_dehors": [
+          {
+            "id": 249794,
+            "citoyen": {
+              "id": 23,
+              "id_my_hordes": 117,
+              "pseudo": "Eliam",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": true,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 3,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 4,
+            "y": 1,
+            "en_ville": false,
+            "pos_x": 19,
+            "pos_y": 11,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
           {
             "id": 249746,
             "citoyen": {
@@ -360,41 +395,6 @@
             "corps_sain": true,
             "charge_apag": 3,
             "job_id": 5,
-            "pef": true,
-            "rdh": true,
-            "sauvetage": true,
-            "second_souffle": true,
-            "trouvaille": true,
-            "uppercut": true,
-            "vlm": true,
-            "don_jh": true,
-            "x": 0,
-            "y": 0,
-            "en_ville": true,
-            "pos_x": 15,
-            "pos_y": 12,
-            "nb_camping": 0,
-            "nb_camping_pro_noob": 6,
-            "chance_camping_max": 90,
-            "position_source": null,
-            "position_maj_jour": null,
-            "position_maj_heure": null
-          },
-          {
-            "id": 249794,
-            "citoyen": {
-              "id": 23,
-              "id_my_hordes": 117,
-              "pseudo": "Eliam",
-              "tem_arma": false,
-              "nb_charge_camaraderie": 0
-            },
-            "mort": false,
-            "dehors": false,
-            "ban": false,
-            "corps_sain": true,
-            "charge_apag": 3,
-            "job_id": 3,
             "pef": true,
             "rdh": true,
             "sauvetage": true,
@@ -1437,7 +1437,7 @@
                 "id": 76,
                 "id_mh": 76,
                 "category_objet_id": 6,
-                "nbr_item_bank": 8,
+                "nbr_item_bank": 7,
                 "nbr_item_bank_casse": 0
               },
               "115": {
@@ -1472,7 +1472,7 @@
                 "id": 1,
                 "id_mh": 1,
                 "category_objet_id": 7,
-                "nbr_item_bank": 12,
+                "nbr_item_bank": 14,
                 "nbr_item_bank_casse": 0
               },
               "3": {
@@ -1528,6 +1528,15 @@
                 "category_objet_id": 7,
                 "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
+              },
+              "269": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 269,
+                "id_mh": 269,
+                "category_objet_id": 7,
+                "nbr_item_bank": 0,
+                "nbr_item_bank_casse": 0
               }
             },
             "category": {
@@ -1570,7 +1579,7 @@
                 "id": 48,
                 "id_mh": 48,
                 "category_objet_id": 8,
-                "nbr_item_bank": 9,
+                "nbr_item_bank": 8,
                 "nbr_item_bank_casse": 0
               },
               "77": {
@@ -1580,6 +1589,15 @@
                 "id_mh": 77,
                 "category_objet_id": 8,
                 "nbr_item_bank": 0,
+                "nbr_item_bank_casse": 0
+              },
+              "105": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 105,
+                "id_mh": 105,
+                "category_objet_id": 8,
+                "nbr_item_bank": 2,
                 "nbr_item_bank_casse": 0
               },
               "112": {
@@ -1714,13 +1732,13 @@
           }
         },
         "ressources_specifiques": {
-          "water": 12,
+          "water": 14,
           "potion": 0,
           "b6": 0,
           "b7": 0,
           "alcool": 0,
-          "drogue": 15,
-          "drogue_pa": 2
+          "drogue": 13,
+          "drogue_pa": 1
         },
         "max_alter": {
           "112": 9,
@@ -1762,7 +1780,7 @@
           }
         ],
         "items_banque": {
-          "10": 12,
+          "10": 14,
           "20": 21,
           "30": 4,
           "50": 3,
@@ -1779,8 +1797,8 @@
           "380": 1,
           "410": 1,
           "420": 1,
-          "430": 2,
-          "480": 9,
+          "430": 1,
+          "480": 8,
           "490": 24,
           "500": 19,
           "520": 2,
@@ -1789,7 +1807,7 @@
           "650": 5,
           "670": 5,
           "700": 1,
-          "760": 8,
+          "760": 7,
           "820": 2,
           "850": 4,
           "880": 2,
@@ -1798,7 +1816,6 @@
           "980": 2,
           "1020": 1,
           "1050": 2,
-          "1070": 1,
           "1080": 2,
           "1110": 4,
           "1120": 7,
@@ -1830,7 +1847,7 @@
           "2320": 3,
           "2370": 6,
           "2650": 4,
-          "2700": 2,
+          "2700": 1,
           "2770": 1,
           "2800": 4,
           "2810": 3,
@@ -2075,7 +2092,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 01:55 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 19/12/2026 à 02:20 par Eliam",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -2090,7 +2107,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 90,
+        "water": 85,
         "saison": 19,
         "origin": 2,
         "map_id": 8507,
@@ -28051,16 +28068,16 @@
           "x": 19,
           "y": 11,
           "ame_ids": [],
-          "zombie": 0,
+          "zombie": 2,
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 0,
+          "pdc": 2,
           "dried": false,
-          "danger": 0,
+          "danger": 1,
           "tag": null,
-          "day": 1,
-          "vue": 0,
+          "day": 4,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -28077,7 +28094,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "13:55:14",
+          "heure_maj": "02:20:21",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -28101,15 +28118,15 @@
           "jour_kill": null,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": "vue48",
-          "diff_jours": 3,
-          "zombie_estim": 3,
+          "indic_visite": "vueAuj",
+          "diff_jours": 0,
+          "zombie_estim": 2,
           "carte_alter": {
             "112": 1,
             "113": 0,
             "114": 0,
             "116": 0,
-            "117": 0,
+            "117": 1,
             "118": 0
           },
           "carte_alter_encombrant": {
@@ -28122,7 +28139,7 @@
           },
           "carte_scrut": null,
           "marqueur_only": false,
-          "citoyen_id": 8310,
+          "citoyen_id": 23,
           "marqueur_id": null,
           "catapulte_id": null,
           "bat_id": null,
@@ -28133,6 +28150,18 @@
             {
               "id": 6347737,
               "item_id": 49,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6365639,
+              "item_id": 105,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6365640,
+              "item_id": 269,
               "nombre": 1,
               "broken": false
             }
@@ -34681,7 +34710,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "01:55:18",
+          "fouille_maj_heure": "02:13:53",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -34689,7 +34718,7 @@
           "fouille_restante_maj_heure": "21:10:50",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "01:55:18",
+          "heure_maj": "02:13:53",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -57293,9 +57322,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 90,
+        "water": 85,
         "saison": 19,
-        "date_time": "2026-12-19T01:55:17+01:00",
+        "date_time": "2026-12-19T02:20:21+01:00",
         "chaman": {
           "id": 19933,
           "id_my_hordes": 28751,
@@ -57307,9 +57336,9 @@
           "pseudo": "Adrian231"
         },
         "update_by": {
-          "id": 27997,
-          "id_my_hordes": 37978,
-          "pseudo": "MylHordez"
+          "id": 23,
+          "id_my_hordes": 117,
+          "pseudo": "Eliam"
         },
         "lang": "es",
         "map_id": 8507,
@@ -57317,11 +57346,11 @@
         "nb_heros": 36,
         "nb_vivants": 24,
         "nombre_point_saison": 119,
-        "plans_chantier_date_maj": "2026-12-19T00:57:38+01:00",
+        "plans_chantier_date_maj": "2026-12-19T02:20:21+01:00",
         "plans_chantier_update_by": {
-          "id": 27997,
-          "id_my_hordes": 37978,
-          "pseudo": "MylHordez"
+          "id": 23,
+          "id_my_hordes": 117,
+          "pseudo": "Eliam"
         },
         "pos_x": 15,
         "pos_y": 12
