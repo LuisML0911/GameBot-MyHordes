@@ -2,8 +2,8 @@
   "success": true,
   "status": 200,
   "data": {
-    "version": "67682e957a81d0febcc092ecb5635cbc",
-    "generated_at": 1797118347,
+    "version": "489b8a34d4d532028293e9db64ade40f",
+    "generated_at": 1797672894,
     "items": [
       {
         "id": 1,
@@ -48548,6 +48548,14 @@
         "id_mh": 82
       },
       {
+        "id": 534,
+        "titre": "Voyage voyage",
+        "titre_feminin": null,
+        "nbr": 50,
+        "picto_id": 115,
+        "id_mh": 796
+      },
+      {
         "id": 33,
         "titre": "Cordon bleu du village",
         "titre_feminin": null,
@@ -51832,7 +51840,8 @@
         524,
         526,
         528,
-        530
+        530,
+        534
       ]
     },
     "objectifs_ville": [
