@@ -7186,6 +7186,38 @@
           "action": "12"
         }
       }
+    },
+    "20261220_211638_670": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8246167",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8241889"
+        }
+      }
+    },
+    "20261220_211639_132": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8241889/30349466",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8246167
+        }
+      }
+    },
+    "20261220_211639_759": {
+      "request": {
+        "url": "/api/beyond/desert/action",
+        "method": "POST",
+        "body": {
+          "item": "30349466",
+          "action": "12"
+        }
+      }
     }
   },
   "day1": {
