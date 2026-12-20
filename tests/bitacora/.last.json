@@ -1,9 +1,3 @@
 {
-  "idTown": "8507",
-  "inv": {
-    "IdInvPer": "8246167",
-    "IdInvSto": "8241547",
-    "IdInvBau": "8246168"
-  },
-  "invSize": 7
+  "idTown": "8507"
 }
