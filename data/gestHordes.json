@@ -106,6 +106,41 @@
             "position_maj_heure": null
           },
           {
+            "id": 250432,
+            "citoyen": {
+              "id": 12680,
+              "id_my_hordes": 3837,
+              "pseudo": "INFLUX",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": true,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 4,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": -1,
+            "y": 3,
+            "en_ville": false,
+            "pos_x": 13,
+            "pos_y": 14,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
             "id": 250508,
             "citoyen": {
               "id": 25120,
@@ -318,11 +353,11 @@
             "position_maj_heure": null
           },
           {
-            "id": 250509,
+            "id": 250513,
             "citoyen": {
-              "id": 30066,
-              "id_my_hordes": 40311,
-              "pseudo": "Froggy",
+              "id": 27549,
+              "id_my_hordes": 37479,
+              "pseudo": "FirceCombat",
               "tem_arma": false,
               "nb_charge_camaraderie": 0
             },
@@ -353,16 +388,16 @@
             "position_maj_heure": null
           },
           {
-            "id": 250432,
+            "id": 250509,
             "citoyen": {
-              "id": 12680,
-              "id_my_hordes": 3837,
-              "pseudo": "INFLUX",
+              "id": 30066,
+              "id_my_hordes": 40311,
+              "pseudo": "Froggy",
               "tem_arma": false,
               "nb_charge_camaraderie": 0
             },
             "mort": false,
-            "dehors": true,
+            "dehors": false,
             "ban": false,
             "corps_sain": true,
             "charge_apag": 3,
@@ -943,7 +978,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 21/12/2026 à 18:08 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 21/12/2026 à 18:19 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -33407,7 +33442,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 7,
+          "pdc": 10,
           "dried": null,
           "danger": 2,
           "tag": null,
@@ -40201,7 +40236,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 3,
+          "pdc": 0,
           "dried": null,
           "danger": 0,
           "tag": null,
@@ -40400,7 +40435,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "18:08:27",
+          "fouille_maj_heure": "18:19:24",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -40408,7 +40443,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "18:08:27",
+          "heure_maj": "18:19:24",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -59196,7 +59231,7 @@
       "niveau_habilitation": "user",
       "is_co": false,
       "my_ville": false,
-      "pts_saison": 11,
+      "pts_saison": 12,
       "user": {
         "id": 0,
         "id_my_hordes": 0,
@@ -59227,7 +59262,7 @@
         "devast": false,
         "water": 127,
         "saison": 19,
-        "date_time": "2026-12-21T18:08:27+01:00",
+        "date_time": "2026-12-21T18:19:24+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
@@ -59238,9 +59273,9 @@
         "lang": "es",
         "map_id": 8538,
         "origin": 2,
-        "nb_heros": 9,
-        "nb_vivants": 11,
-        "nombre_point_saison": 11,
+        "nb_heros": 10,
+        "nb_vivants": 12,
+        "nombre_point_saison": 12,
         "plans_chantier_date_maj": null,
         "plans_chantier_update_by": null,
         "pos_x": 14,
