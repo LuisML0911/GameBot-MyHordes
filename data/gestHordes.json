@@ -58,10 +58,10 @@
             "uppercut": true,
             "vlm": true,
             "don_jh": true,
-            "x": 2,
+            "x": 1,
             "y": -1,
             "en_ville": false,
-            "pos_x": 16,
+            "pos_x": 15,
             "pos_y": 18,
             "nb_camping": 0,
             "nb_camping_pro_noob": 6,
@@ -657,6 +657,15 @@
                 "category_objet_id": 7,
                 "nbr_item_bank": 2,
                 "nbr_item_bank_casse": 0
+              },
+              "336": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 336,
+                "id_mh": 336,
+                "category_objet_id": 7,
+                "nbr_item_bank": 0,
+                "nbr_item_bank_casse": 0
               }
             },
             "category": {
@@ -932,21 +941,21 @@
             "99": 1
           },
           "decouverte": {
-            "3": 12,
-            "5": 18,
-            "7": 22,
-            "9": 25,
-            "11": 27,
-            "13": 29,
-            "15": 31,
-            "17": 33,
-            "19": 36,
-            "21": 40,
-            "23": 42,
-            "25": 42,
-            "27": 42,
-            "29": 42,
-            "99": 42
+            "3": 13,
+            "5": 19,
+            "7": 23,
+            "9": 26,
+            "11": 28,
+            "13": 30,
+            "15": 32,
+            "17": 34,
+            "19": 37,
+            "21": 41,
+            "23": 43,
+            "25": 43,
+            "27": 43,
+            "29": 43,
+            "99": 43
           },
           "total": {
             "3": 20,
@@ -1052,7 +1061,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 21/12/2026 à 21:34 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 21/12/2026 à 21:56 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -40620,7 +40629,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "21:34:53",
+          "fouille_maj_heure": "21:56:27",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -40628,7 +40637,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "21:34:53",
+          "heure_maj": "21:56:27",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -40690,6 +40699,12 @@
             {
               "id": 6384811,
               "item_id": 30,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6385489,
+              "item_id": 336,
               "nombre": 1,
               "broken": false
             }
@@ -42683,12 +42698,12 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": null,
+          "pdc": 8,
           "dried": null,
-          "danger": null,
+          "danger": 0,
           "tag": null,
           "day": null,
-          "vue": -1,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -42731,7 +42746,7 @@
           "zombie_recalcule": false,
           "indic_visite": null,
           "diff_jours": 0,
-          "zombie_estim": null,
+          "zombie_estim": 0,
           "carte_alter": {
             "112": null,
             "113": null,
@@ -42769,7 +42784,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 8,
+          "pdc": 0,
           "dried": false,
           "danger": 0,
           "tag": null,
@@ -59349,7 +59364,7 @@
         "devast": false,
         "water": 126,
         "saison": 19,
-        "date_time": "2026-12-21T21:34:52+01:00",
+        "date_time": "2026-12-21T21:56:27+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
