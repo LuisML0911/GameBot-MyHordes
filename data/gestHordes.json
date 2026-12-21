@@ -15,12 +15,12 @@
         },
         "lvl_t_d_g": 0,
         "defense_data": {
-          "total": 13,
+          "total": 15,
           "buildings": 0,
           "upgrades": 0,
           "objet": 0,
           "bonus_od": 10,
-          "maison_citoyen": 3,
+          "maison_citoyen": 5,
           "gardiens": 0,
           "veilleurs": 0,
           "ames": 0,
@@ -29,7 +29,7 @@
           "day": 1,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 13,
+          "def_h_s_d": 15,
           "def_s_d": 0
         }
       },
@@ -63,6 +63,41 @@
             "en_ville": false,
             "pos_x": 16,
             "pos_y": 18,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
+            "id": 250501,
+            "citoyen": {
+              "id": 30063,
+              "id_my_hordes": 40308,
+              "pseudo": "Goddlucy66",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": true,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 8,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": -2,
+            "en_ville": false,
+            "pos_x": 14,
+            "pos_y": 19,
             "nb_camping": 0,
             "nb_camping_pro_noob": 6,
             "chance_camping_max": 90,
@@ -139,6 +174,41 @@
             "position_source": null,
             "position_maj_jour": null,
             "position_maj_heure": null
+          },
+          {
+            "id": 250503,
+            "citoyen": {
+              "id": 27144,
+              "id_my_hordes": 2225,
+              "pseudo": "z4tan",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": true,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 3,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": -5,
+            "en_ville": false,
+            "pos_x": 14,
+            "pos_y": 22,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
           }
         ],
         "citoyens_ville": [
@@ -172,41 +242,6 @@
             "pos_y": 17,
             "nb_camping": 0,
             "nb_camping_pro_noob": 0,
-            "chance_camping_max": 90,
-            "position_source": null,
-            "position_maj_jour": null,
-            "position_maj_heure": null
-          },
-          {
-            "id": 250501,
-            "citoyen": {
-              "id": 30063,
-              "id_my_hordes": 40308,
-              "pseudo": "Goddlucy66",
-              "tem_arma": false,
-              "nb_charge_camaraderie": 0
-            },
-            "mort": false,
-            "dehors": false,
-            "ban": false,
-            "corps_sain": true,
-            "charge_apag": 3,
-            "job_id": 1,
-            "pef": true,
-            "rdh": true,
-            "sauvetage": true,
-            "second_souffle": true,
-            "trouvaille": true,
-            "uppercut": true,
-            "vlm": true,
-            "don_jh": true,
-            "x": 0,
-            "y": 0,
-            "en_ville": true,
-            "pos_x": 14,
-            "pos_y": 17,
-            "nb_camping": 0,
-            "nb_camping_pro_noob": 6,
             "chance_camping_max": 90,
             "position_source": null,
             "position_maj_jour": null,
@@ -425,9 +460,9 @@
           "water": 0,
           "potion": 0,
           "b6": 0,
-          "b7": 0,
+          "b7": 1,
           "alcool": 0,
-          "drogue": 3,
+          "drogue": 4,
           "drogue_pa": 0
         },
         "max_alter": {
@@ -470,22 +505,25 @@
           }
         ],
         "items_banque": {
-          "20": 2,
-          "220": 1,
+          "20": 1,
+          "220": 2,
           "270": 1,
+          "400": 1,
           "700": 1,
-          "760": 2,
-          "830": 1,
+          "760": 3,
+          "980": 1,
           "1180": 1,
+          "1290": 1,
+          "1480": 1,
           "1510": 1,
           "1610": 1,
-          "2320": 1,
-          "2400": 1
+          "2400": 2
         }
       },
       "expeditions": {
         "couleur_hordes": {
-          "32285": "#FFFFFF"
+          "32285": "#FFFFFF",
+          "32287": "#0000FF"
         },
         "list_exp": [],
         "list_exp_biblio": [],
@@ -576,6 +614,67 @@
             "day": 1,
             "nom": "[Mí Ruta Día 1] :S",
             "pseudo": "MylHordez"
+          },
+          {
+            "id": 32287,
+            "coordonnee": [
+              [
+                14,
+                17
+              ],
+              [
+                12,
+                17
+              ],
+              [
+                13,
+                17
+              ],
+              [
+                12,
+                17
+              ],
+              [
+                12,
+                16
+              ],
+              [
+                12,
+                17
+              ],
+              [
+                12,
+                16
+              ],
+              [
+                12,
+                17
+              ],
+              [
+                12,
+                16
+              ],
+              [
+                12,
+                17
+              ],
+              [
+                13,
+                17
+              ],
+              [
+                12,
+                17
+              ],
+              [
+                14,
+                17
+              ]
+            ],
+            "length": 14,
+            "day": 1,
+            "nom": "caminos",
+            "pseudo": "Goddlucy66"
           }
         ],
         "list_exp_inscrit": [],
@@ -606,21 +705,21 @@
             "99": 0
           },
           "decouverte": {
-            "3": 7,
-            "5": 9,
-            "7": 10,
-            "9": 11,
-            "11": 12,
-            "13": 13,
-            "15": 13,
-            "17": 13,
-            "19": 13,
-            "21": 13,
-            "23": 13,
-            "25": 13,
-            "27": 13,
-            "29": 13,
-            "99": 13
+            "3": 9,
+            "5": 12,
+            "7": 14,
+            "9": 16,
+            "11": 17,
+            "13": 18,
+            "15": 18,
+            "17": 18,
+            "19": 18,
+            "21": 18,
+            "23": 18,
+            "25": 18,
+            "27": 18,
+            "29": 18,
+            "99": 18
           },
           "total": {
             "3": 20,
@@ -726,7 +825,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 21/12/2026 à 14:57 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 21/12/2026 à 15:15 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -741,7 +840,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 131,
+        "water": 129,
         "saison": 19,
         "origin": 2,
         "map_id": 8538,
@@ -40183,7 +40282,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "14:57:36",
+          "fouille_maj_heure": "15:15:46",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -40191,7 +40290,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "14:57:36",
+          "heure_maj": "15:15:46",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -42246,12 +42345,12 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": null,
+          "pdc": 0,
           "dried": null,
-          "danger": null,
+          "danger": 0,
           "tag": null,
           "day": null,
-          "vue": -1,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -42294,7 +42393,7 @@
           "zombie_recalcule": false,
           "indic_visite": null,
           "diff_jours": 0,
-          "zombie_estim": null,
+          "zombie_estim": 0,
           "carte_alter": {
             "112": null,
             "113": null,
@@ -44482,12 +44581,12 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": null,
+          "pdc": 3,
           "dried": null,
-          "danger": null,
+          "danger": 0,
           "tag": null,
           "day": null,
-          "vue": -1,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -44530,7 +44629,7 @@
           "zombie_recalcule": false,
           "indic_visite": null,
           "diff_jours": 0,
-          "zombie_estim": null,
+          "zombie_estim": 0,
           "carte_alter": {
             "112": null,
             "113": null,
@@ -46718,12 +46817,12 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": null,
+          "pdc": 0,
           "dried": null,
-          "danger": null,
+          "danger": 0,
           "tag": null,
           "day": null,
-          "vue": -1,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -46766,7 +46865,7 @@
           "zombie_recalcule": false,
           "indic_visite": null,
           "diff_jours": 0,
-          "zombie_estim": null,
+          "zombie_estim": 0,
           "carte_alter": {
             "112": null,
             "113": null,
@@ -48954,12 +49053,12 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": null,
+          "pdc": 0,
           "dried": null,
-          "danger": null,
+          "danger": 0,
           "tag": null,
           "day": null,
-          "vue": -1,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -49002,7 +49101,7 @@
           "zombie_recalcule": false,
           "indic_visite": null,
           "diff_jours": 0,
-          "zombie_estim": null,
+          "zombie_estim": 0,
           "carte_alter": {
             "112": null,
             "113": null,
@@ -51190,12 +51289,12 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": null,
+          "pdc": 6,
           "dried": null,
-          "danger": null,
+          "danger": 0,
           "tag": null,
           "day": null,
-          "vue": -1,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -51238,7 +51337,7 @@
           "zombie_recalcule": false,
           "indic_visite": null,
           "diff_jours": 0,
-          "zombie_estim": null,
+          "zombie_estim": 0,
           "carte_alter": {
             "112": null,
             "113": null,
@@ -58967,7 +59066,7 @@
       "niveau_habilitation": "user",
       "is_co": false,
       "my_ville": false,
-      "pts_saison": 7,
+      "pts_saison": 8,
       "user": {
         "id": 0,
         "id_my_hordes": 0,
@@ -58996,9 +59095,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 131,
+        "water": 129,
         "saison": 19,
-        "date_time": "2026-12-21T14:57:35+01:00",
+        "date_time": "2026-12-21T15:15:45+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
@@ -59009,9 +59108,9 @@
         "lang": "es",
         "map_id": 8538,
         "origin": 2,
-        "nb_heros": 4,
-        "nb_vivants": 7,
-        "nombre_point_saison": 7,
+        "nb_heros": 6,
+        "nb_vivants": 8,
+        "nombre_point_saison": 8,
         "plans_chantier_date_maj": null,
         "plans_chantier_update_by": null,
         "pos_x": 14,
