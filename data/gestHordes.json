@@ -897,7 +897,7 @@
                 "nbr_item_bank_casse": 0
               },
               "49": {
-                "nbr_item": 6,
+                "nbr_item": 7,
                 "nbr_item_casse": 0,
                 "id": 49,
                 "id_mh": 49,
@@ -933,7 +933,7 @@
                 "nbr_item_bank_casse": 0
               },
               "145": {
-                "nbr_item": 1,
+                "nbr_item": 2,
                 "nbr_item_casse": 0,
                 "id": 145,
                 "id_mh": 145,
@@ -1553,7 +1553,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 22/12/2026 à 22:37 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 22/12/2026 à 23:24 par SofiTag",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -9006,7 +9006,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "17:46:17",
+          "heure_maj": "23:24:53",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -9034,7 +9034,7 @@
           "diff_jours": 0,
           "zombie_estim": 0,
           "carte_alter": {
-            "112": 0,
+            "112": 1,
             "113": 0,
             "114": 0,
             "116": 0,
@@ -9074,6 +9074,18 @@
             {
               "id": 6389571,
               "item_id": 243,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6391908,
+              "item_id": 49,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6391909,
+              "item_id": 145,
               "nombre": 1,
               "broken": false
             }
@@ -41405,7 +41417,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "22:37:36",
+          "fouille_maj_heure": "22:58:10",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -41413,7 +41425,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "22:37:36",
+          "heure_maj": "22:58:10",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -59974,13 +59986,13 @@
         "devast": false,
         "water": 116,
         "saison": 19,
-        "date_time": "2026-12-22T22:37:36+01:00",
+        "date_time": "2026-12-22T23:24:53+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
-          "id": 27997,
-          "id_my_hordes": 37978,
-          "pseudo": "MylHordez"
+          "id": 29299,
+          "id_my_hordes": 39438,
+          "pseudo": "SofiTag"
         },
         "lang": "es",
         "map_id": 8538,
