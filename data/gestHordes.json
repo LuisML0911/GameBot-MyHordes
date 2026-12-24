@@ -2036,7 +2036,7 @@
                 "nbr_item_bank_casse": 0
               },
               "226": {
-                "nbr_item": 2,
+                "nbr_item": 1,
                 "nbr_item_casse": 0,
                 "id": 226,
                 "id_mh": 226,
@@ -49546,7 +49546,7 @@
           "fouille_restante_maj_heure": "20:50:31",
           "fouille_restante_maj_by_id": 13591,
           "dig": null,
-          "heure_maj": "20:50:31",
+          "heure_maj": "23:38:58",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -49591,7 +49591,7 @@
           },
           "carte_scrut": null,
           "marqueur_only": false,
-          "citoyen_id": 13591,
+          "citoyen_id": 8281,
           "marqueur_id": null,
           "catapulte_id": null,
           "bat_id": null,
@@ -49620,12 +49620,6 @@
             {
               "id": 6404592,
               "item_id": 142,
-              "nombre": 1,
-              "broken": false
-            },
-            {
-              "id": 6404593,
-              "item_id": 226,
               "nombre": 1,
               "broken": false
             }
