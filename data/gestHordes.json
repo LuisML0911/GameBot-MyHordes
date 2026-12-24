@@ -2388,7 +2388,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 24/12/2026 à 07:40 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 24/12/2026 à 07:46 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -39701,7 +39701,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "07:40:25",
+          "fouille_maj_heure": "07:46:34",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -39709,7 +39709,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "07:40:25",
+          "heure_maj": "07:46:34",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -61124,7 +61124,7 @@
         "devast": false,
         "water": 99,
         "saison": 19,
-        "date_time": "2026-12-24T07:40:25+01:00",
+        "date_time": "2026-12-24T07:46:34+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
