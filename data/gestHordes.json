@@ -1556,7 +1556,7 @@
                 "nbr_item_bank_casse": 0
               },
               "49": {
-                "nbr_item": 12,
+                "nbr_item": 13,
                 "nbr_item_casse": 0,
                 "id": 49,
                 "id_mh": 49,
@@ -1598,6 +1598,15 @@
                 "id_mh": 67,
                 "category_objet_id": 1,
                 "nbr_item_bank": 2,
+                "nbr_item_bank_casse": 0
+              },
+              "136": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 136,
+                "id_mh": 136,
+                "category_objet_id": 1,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "137": {
@@ -2003,6 +2012,15 @@
                 "nbr_item_casse": 0,
                 "id": 160,
                 "id_mh": 160,
+                "category_objet_id": 8,
+                "nbr_item_bank": 0,
+                "nbr_item_bank_casse": 0
+              },
+              "226": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 226,
+                "id_mh": 226,
                 "category_objet_id": 8,
                 "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
@@ -2476,7 +2494,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 24/12/2026 à 18:32 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 24/12/2026 à 18:58 par SofiTag",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -2877,7 +2895,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "13:44:00",
+          "heure_maj": "18:58:35",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -2905,7 +2923,7 @@
           "diff_jours": 0,
           "zombie_estim": 0,
           "carte_alter": {
-            "112": 0,
+            "112": 1,
             "113": 0,
             "114": 0,
             "116": 0,
@@ -2933,6 +2951,18 @@
             {
               "id": 6402290,
               "item_id": 30,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6404080,
+              "item_id": 49,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6404081,
+              "item_id": 226,
               "nombre": 1,
               "broken": false
             }
@@ -39840,7 +39870,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "18:32:20",
+          "fouille_maj_heure": "18:50:16",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -39848,7 +39878,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "18:32:20",
+          "heure_maj": "18:50:16",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -39922,6 +39952,12 @@
             {
               "id": 6403319,
               "item_id": 115,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6404038,
+              "item_id": 136,
               "nombre": 1,
               "broken": false
             }
@@ -61411,13 +61447,13 @@
         "devast": false,
         "water": 99,
         "saison": 19,
-        "date_time": "2026-12-24T18:32:20+01:00",
+        "date_time": "2026-12-24T18:58:35+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
-          "id": 27997,
-          "id_my_hordes": 37978,
-          "pseudo": "MylHordez"
+          "id": 29299,
+          "id_my_hordes": 39438,
+          "pseudo": "SofiTag"
         },
         "lang": "es",
         "map_id": 8538,
