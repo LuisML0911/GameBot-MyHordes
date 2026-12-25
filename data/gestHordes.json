@@ -155,41 +155,6 @@
             "position_maj_heure": null
           },
           {
-            "id": 250785,
-            "citoyen": {
-              "id": 6063,
-              "id_my_hordes": 12909,
-              "pseudo": "Frostmonarch",
-              "tem_arma": false,
-              "nb_charge_camaraderie": 0
-            },
-            "mort": false,
-            "dehors": true,
-            "ban": false,
-            "corps_sain": true,
-            "charge_apag": 3,
-            "job_id": 3,
-            "pef": true,
-            "rdh": true,
-            "sauvetage": true,
-            "second_souffle": true,
-            "trouvaille": false,
-            "uppercut": true,
-            "vlm": true,
-            "don_jh": true,
-            "x": 1,
-            "y": 0,
-            "en_ville": false,
-            "pos_x": 15,
-            "pos_y": 17,
-            "nb_camping": 0,
-            "nb_camping_pro_noob": 6,
-            "chance_camping_max": 90,
-            "position_source": null,
-            "position_maj_jour": null,
-            "position_maj_heure": null
-          },
-          {
             "id": 250766,
             "citoyen": {
               "id": 819,
@@ -666,6 +631,41 @@
             "sauvetage": true,
             "second_souffle": true,
             "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": 0,
+            "en_ville": true,
+            "pos_x": 14,
+            "pos_y": 17,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
+            "id": 250785,
+            "citoyen": {
+              "id": 6063,
+              "id_my_hordes": 12909,
+              "pseudo": "Frostmonarch",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": false,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 3,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": false,
             "uppercut": true,
             "vlm": true,
             "don_jh": true,
@@ -1325,7 +1325,7 @@
                 "id": 49,
                 "id_mh": 49,
                 "category_objet_id": 1,
-                "nbr_item_bank": 19,
+                "nbr_item_bank": 20,
                 "nbr_item_bank_casse": 0
               },
               "50": {
@@ -1334,7 +1334,7 @@
                 "id": 50,
                 "id_mh": 50,
                 "category_objet_id": 1,
-                "nbr_item_bank": 11,
+                "nbr_item_bank": 13,
                 "nbr_item_bank_casse": 0
               },
               "58": {
@@ -1548,7 +1548,7 @@
                 "id": 170,
                 "id_mh": 170,
                 "category_objet_id": 3,
-                "nbr_item_bank": 0,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "277": {
@@ -1831,7 +1831,7 @@
                 "id": 143,
                 "id_mh": 143,
                 "category_objet_id": 8,
-                "nbr_item_bank": 0,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "156": {
@@ -1997,8 +1997,8 @@
           "410": 1,
           "430": 5,
           "480": 3,
-          "490": 19,
-          "500": 11,
+          "490": 20,
+          "500": 13,
           "510": 1,
           "580": 2,
           "600": 3,
@@ -2032,6 +2032,7 @@
           "1380": 20,
           "1390": 17,
           "1420": 1,
+          "1430": 1,
           "1450": 2,
           "1470": 1,
           "1480": 7,
@@ -2043,6 +2044,7 @@
           "1590": 2,
           "1600": 2,
           "1610": 4,
+          "1700": 1,
           "1790": 1,
           "1840": 1,
           "1930": 1,
@@ -2064,6 +2066,7 @@
           "2950": 1,
           "2960": 1,
           "3010": 1,
+          "3330": 1,
           "3360": 1,
           "3500": 5
         }
@@ -2311,7 +2314,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 25/12/2026 à 20:34 par Frostmonarch",
+      "date_dern_maj": "Dernière mise à jour le 25/12/2026 à 20:45 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -37099,7 +37102,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 2,
-          "fouille_maj_heure": "20:27:52",
+          "fouille_maj_heure": "20:45:20",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -37107,7 +37110,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "20:27:52",
+          "heure_maj": "20:45:20",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -42432,7 +42435,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 6,
+          "pdc": 0,
           "dried": true,
           "danger": 0,
           "tag": 5,
@@ -61634,13 +61637,13 @@
         "devast": false,
         "water": 76,
         "saison": 19,
-        "date_time": "2026-12-25T20:34:31+01:00",
+        "date_time": "2026-12-25T20:45:20+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
-          "id": 6063,
-          "id_my_hordes": 12909,
-          "pseudo": "Frostmonarch"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8538,
