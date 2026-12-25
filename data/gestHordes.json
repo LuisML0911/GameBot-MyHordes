@@ -1343,7 +1343,7 @@
                 "id": 58,
                 "id_mh": 58,
                 "category_objet_id": 1,
-                "nbr_item_bank": 0,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "65": {
@@ -1556,7 +1556,7 @@
                 "id": 73,
                 "id_mh": 73,
                 "category_objet_id": 4,
-                "nbr_item_bank": 2,
+                "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
               },
               "243": {
@@ -1858,7 +1858,7 @@
                 "id": 240,
                 "id_mh": 240,
                 "category_objet_id": 8,
-                "nbr_item_bank": 3,
+                "nbr_item_bank": 4,
                 "nbr_item_bank_casse": 0
               },
               "275": {
@@ -1953,7 +1953,7 @@
           "230": 1,
           "270": 3,
           "290": 2,
-          "350": 5,
+          "350": 6,
           "380": 1,
           "400": 2,
           "410": 1,
@@ -1962,10 +1962,10 @@
           "490": 18,
           "500": 13,
           "510": 1,
+          "580": 1,
           "600": 2,
           "650": 4,
           "670": 5,
-          "730": 2,
           "760": 10,
           "770": 5,
           "780": 1,
@@ -2013,8 +2013,7 @@
           "2280": 1,
           "2370": 5,
           "2390": 2,
-          "2400": 3,
-          "2480": 1,
+          "2400": 4,
           "2650": 1,
           "2690": 2,
           "2750": 2,
@@ -2274,7 +2273,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 25/12/2026 à 17:32 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 25/12/2026 à 17:59 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -37283,7 +37282,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 2,
-          "fouille_maj_heure": "17:32:12",
+          "fouille_maj_heure": "17:59:28",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -37291,7 +37290,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "17:32:12",
+          "heure_maj": "17:59:28",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -61497,7 +61496,7 @@
         "devast": false,
         "water": 79,
         "saison": 19,
-        "date_time": "2026-12-25T17:32:11+01:00",
+        "date_time": "2026-12-25T17:59:27+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
