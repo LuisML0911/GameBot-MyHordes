@@ -1564,6 +1564,15 @@
                 "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
               },
+              "190": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 190,
+                "id_mh": 190,
+                "category_objet_id": 4,
+                "nbr_item_bank": 1,
+                "nbr_item_bank_casse": 0
+              },
               "243": {
                 "nbr_item": 1,
                 "nbr_item_casse": 0,
@@ -2303,7 +2312,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 26/12/2026 à 10:38 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 26/12/2026 à 10:59 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -44887,7 +44896,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 3,
-          "fouille_maj_heure": "10:38:26",
+          "fouille_maj_heure": "10:59:10",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -44895,7 +44904,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "10:38:26",
+          "heure_maj": "10:59:10",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -44975,6 +44984,12 @@
             {
               "id": 6411755,
               "item_id": 77,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6412617,
+              "item_id": 190,
               "nombre": 1,
               "broken": false
             }
@@ -61744,7 +61759,7 @@
         "devast": false,
         "water": 70,
         "saison": 19,
-        "date_time": "2026-12-26T10:38:26+01:00",
+        "date_time": "2026-12-26T10:59:09+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
