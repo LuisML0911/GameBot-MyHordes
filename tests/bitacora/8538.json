@@ -4945,6 +4945,25 @@
         "method": "POST",
         "body": {}
       }
+    },
+    "20261226_232207_706": {
+      "request": {
+        "url": "/api/beyond/desert/rain",
+        "method": "POST",
+        "body": {
+          "mode": "role"
+        }
+      }
+    },
+    "20261226_232208_071": {
+      "request": {
+        "url": "/api/beyond/desert/move",
+        "method": "POST",
+        "body": {
+          "x": 1,
+          "y": 0
+        }
+      }
     }
   },
   "day1": {
@@ -10831,7 +10850,7 @@
       ],
       "tNotDried": 12,
       "tOpt": 28,
-      "currentPoss": 0
+      "currentPoss": 1
     },
     "referenceStep": 5
   }
