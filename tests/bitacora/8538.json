@@ -10815,7 +10815,8 @@
           "x": 2,
           "y": 0,
           "dried": false,
-          "opt": 0
+          "opt": 0,
+          "digged": true
         },
         {
           "x": 2,
