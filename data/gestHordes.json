@@ -191,10 +191,10 @@
             "uppercut": true,
             "vlm": true,
             "don_jh": true,
-            "x": 3,
+            "x": 2,
             "y": -3,
             "en_ville": false,
-            "pos_x": 17,
+            "pos_x": 16,
             "pos_y": 20,
             "nb_camping": 0,
             "nb_camping_pro_noob": 6,
@@ -1667,10 +1667,10 @@
           }
         },
         "ressources_specifiques": {
-          "water": 9,
+          "water": 8,
           "potion": 0,
           "b6": 17,
-          "b7": 2,
+          "b7": 1,
           "alcool": 2,
           "drogue": 21,
           "drogue_pa": 13
@@ -1715,7 +1715,7 @@
           }
         ],
         "items_banque": {
-          "10": 9,
+          "10": 8,
           "20": 11,
           "30": 3,
           "40": 3,
@@ -1783,7 +1783,7 @@
           "1610": 5,
           "1630": 1,
           "1700": 1,
-          "1720": 2,
+          "1720": 1,
           "1840": 1,
           "1880": 1,
           "1900": 1,
@@ -2051,7 +2051,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 27/12/2026 à 17:14 par Manticore",
+      "date_dern_maj": "Dernière mise à jour le 27/12/2026 à 17:36 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -44783,7 +44783,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 3,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "17:12:35",
+          "fouille_maj_heure": "17:36:31",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -44791,7 +44791,7 @@
           "fouille_restante_maj_heure": "01:33:27",
           "fouille_restante_maj_by_id": 6063,
           "dig": null,
-          "heure_maj": "17:12:35",
+          "heure_maj": "17:36:31",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -49380,12 +49380,12 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 0,
+          "pdc": 6,
           "dried": false,
-          "danger": 0,
+          "danger": 1,
           "tag": null,
           "day": 2,
-          "vue": 0,
+          "vue": 1,
           "camped": false,
           "empty": false,
           "excavated": false,
@@ -49466,10 +49466,10 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 6,
+          "pdc": 0,
           "dried": false,
           "danger": 0,
-          "tag": null,
+          "tag": 3,
           "day": 2,
           "vue": 1,
           "camped": false,
@@ -61640,7 +61640,7 @@
         "devast": false,
         "water": 44,
         "saison": 19,
-        "date_time": "2026-12-27T17:14:42+01:00",
+        "date_time": "2026-12-27T17:36:31+01:00",
         "chaman": null,
         "guide": {
           "id": 29299,
@@ -61648,9 +61648,9 @@
           "pseudo": "SofiTag"
         },
         "update_by": {
-          "id": 8281,
-          "id_my_hordes": 4162,
-          "pseudo": "Manticore"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8538,
