@@ -993,7 +993,7 @@
                 "nbr_item_bank_casse": 0
               },
               "50": {
-                "nbr_item": 19,
+                "nbr_item": 20,
                 "nbr_item_casse": 0,
                 "id": 50,
                 "id_mh": 50,
@@ -2039,7 +2039,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 27/12/2026 à 15:25 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 27/12/2026 à 15:50 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -44771,7 +44771,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 3,
           "fouille_maj_day": 4,
-          "fouille_maj_heure": "15:25:15",
+          "fouille_maj_heure": "15:50:28",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -44779,7 +44779,7 @@
           "fouille_restante_maj_heure": "01:33:27",
           "fouille_restante_maj_by_id": 6063,
           "dig": null,
-          "heure_maj": "15:25:15",
+          "heure_maj": "15:50:28",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -44808,7 +44808,7 @@
           "zombie_estim": 0,
           "carte_alter": {
             "112": 1,
-            "113": 0,
+            "113": 1,
             "114": 0,
             "116": 0,
             "117": 0,
@@ -44841,6 +44841,12 @@
             {
               "id": 6417954,
               "item_id": 2,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6419493,
+              "item_id": 50,
               "nombre": 1,
               "broken": false
             }
@@ -61591,7 +61597,7 @@
         "devast": false,
         "water": 46,
         "saison": 19,
-        "date_time": "2026-12-27T15:25:15+01:00",
+        "date_time": "2026-12-27T15:50:27+01:00",
         "chaman": null,
         "guide": {
           "id": 29299,
