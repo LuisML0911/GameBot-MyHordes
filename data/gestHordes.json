@@ -838,7 +838,7 @@
                 "id": 67,
                 "id_mh": 67,
                 "category_objet_id": 1,
-                "nbr_item_bank": 5,
+                "nbr_item_bank": 4,
                 "nbr_item_bank_casse": 0
               },
               "111": {
@@ -928,7 +928,7 @@
                 "id": 281,
                 "id_mh": 281,
                 "category_objet_id": 1,
-                "nbr_item_bank": 3,
+                "nbr_item_bank": 2,
                 "nbr_item_bank_casse": 0
               }
             },
@@ -1518,7 +1518,7 @@
           "580": 7,
           "600": 4,
           "650": 5,
-          "670": 5,
+          "670": 4,
           "680": 1,
           "700": 1,
           "760": 4,
@@ -1581,10 +1581,11 @@
           "2770": 3,
           "2790": 1,
           "2800": 5,
-          "2810": 3,
+          "2810": 2,
           "2820": 1,
           "2840": 3,
           "2850": 1,
+          "2920": 1,
           "2960": 1,
           "3010": 1,
           "3030": 1,
@@ -1769,8 +1770,8 @@
         "max_pa": 31,
         "estim_day": 5,
         "estimation": {
-          "min_jour": 231,
-          "max_jour": 306,
+          "min_jour": 244,
+          "max_jour": 291,
           "maxed_jour": false,
           "min_planif": 0,
           "max_planif": 0,
@@ -1835,7 +1836,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 28/12/2026 à 11:30 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 28/12/2026 à 11:58 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1850,7 +1851,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 30,
+        "water": 29,
         "saison": 19,
         "origin": 2,
         "map_id": 8538,
@@ -46940,7 +46941,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 5,
-          "fouille_maj_heure": "11:30:32",
+          "fouille_maj_heure": "11:58:27",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -46948,7 +46949,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "11:30:32",
+          "heure_maj": "11:58:27",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -61549,9 +61550,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 30,
+        "water": 29,
         "saison": 19,
-        "date_time": "2026-12-28T11:30:32+01:00",
+        "date_time": "2026-12-28T11:58:27+01:00",
         "chaman": null,
         "guide": {
           "id": 29299,
