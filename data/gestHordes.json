@@ -1827,7 +1827,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 28/12/2026 à 12:26 par mediaHora",
+      "date_dern_maj": "Dernière mise à jour le 28/12/2026 à 12:36 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -46932,7 +46932,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 5,
-          "fouille_maj_heure": "12:05:12",
+          "fouille_maj_heure": "12:36:44",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -46940,7 +46940,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "12:05:12",
+          "heure_maj": "12:36:44",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -61543,7 +61543,7 @@
         "devast": false,
         "water": 29,
         "saison": 19,
-        "date_time": "2026-12-28T12:26:12+01:00",
+        "date_time": "2026-12-28T12:36:44+01:00",
         "chaman": null,
         "guide": {
           "id": 29299,
@@ -61551,9 +61551,9 @@
           "pseudo": "SofiTag"
         },
         "update_by": {
-          "id": 29909,
-          "id_my_hordes": 40144,
-          "pseudo": "mediaHora"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8538,
