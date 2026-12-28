@@ -14994,7 +14994,8 @@
           "y": -5,
           "dried": false,
           "opt": 2,
-          "purged": true
+          "purged": true,
+          "digged": true
         },
         {
           "x": 2,
