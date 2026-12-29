@@ -1202,7 +1202,7 @@
                 "id": 127,
                 "id_mh": 127,
                 "category_objet_id": 7,
-                "nbr_item_bank": 2,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "269": {
@@ -1438,7 +1438,7 @@
         "ressources_specifiques": {
           "water": 7,
           "potion": 0,
-          "b6": 12,
+          "b6": 11,
           "b7": 2,
           "alcool": 0,
           "drogue": 21,
@@ -1529,7 +1529,7 @@
           "1160": 2,
           "1240": 1,
           "1250": 3,
-          "1270": 2,
+          "1270": 1,
           "1280": 1,
           "1300": 1,
           "1330": 1,
@@ -1762,7 +1762,7 @@
         "max_pa": 31,
         "estim_day": 6,
         "estimation": {
-          "min_jour": 370,
+          "min_jour": 377,
           "max_jour": 477,
           "maxed_jour": false,
           "min_planif": 0,
@@ -1828,7 +1828,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 29/12/2026 à 01:11 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 29/12/2026 à 01:34 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1843,7 +1843,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 63,
+        "water": 62,
         "saison": 19,
         "origin": 2,
         "map_id": 8538,
@@ -46854,7 +46854,7 @@
           "excavated_maj_by_id": 13591,
           "fouille_lvl": 2,
           "fouille_maj_day": 6,
-          "fouille_maj_heure": "01:11:35",
+          "fouille_maj_heure": "01:34:25",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -46862,7 +46862,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "01:11:35",
+          "heure_maj": "01:34:25",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -61666,9 +61666,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 63,
+        "water": 62,
         "saison": 19,
-        "date_time": "2026-12-29T01:11:35+01:00",
+        "date_time": "2026-12-29T01:34:25+01:00",
         "chaman": null,
         "guide": {
           "id": 29299,
