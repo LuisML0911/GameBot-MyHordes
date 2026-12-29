@@ -21267,7 +21267,8 @@
           "x": 0,
           "y": -1,
           "dried": true,
-          "opt": 0
+          "opt": 0,
+          "digged": true
         },
         {
           "x": 0,
@@ -21278,7 +21279,7 @@
       ],
       "tNotDried": 13,
       "tOpt": 29,
-      "currentPoss": 16
+      "currentPoss": 17
     },
     "referenceStep": 5
   }
