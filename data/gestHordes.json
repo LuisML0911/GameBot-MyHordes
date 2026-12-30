@@ -58,12 +58,12 @@
         },
         "lvl_t_d_g": 3,
         "defense_data": {
-          "total": 482,
+          "total": 480,
           "buildings": 365,
           "upgrades": 15,
-          "objet": 17,
+          "objet": 14,
           "bonus_od": 10,
-          "maison_citoyen": 25,
+          "maison_citoyen": 26,
           "gardiens": 10,
           "veilleurs": 40,
           "ames": 0,
@@ -72,7 +72,7 @@
           "day": 7,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 482,
+          "def_h_s_d": 480,
           "def_s_d": 0
         }
       },
@@ -101,10 +101,10 @@
             "uppercut": true,
             "vlm": true,
             "don_jh": true,
-            "x": -5,
+            "x": -4,
             "y": 1,
             "en_ville": false,
-            "pos_x": 9,
+            "pos_x": 10,
             "pos_y": 16,
             "nb_camping": 0,
             "nb_camping_pro_noob": 8,
@@ -801,6 +801,15 @@
                 "nbr_item_bank": 4,
                 "nbr_item_bank_casse": 0
               },
+              "296": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 296,
+                "id_mh": 296,
+                "category_objet_id": 1,
+                "nbr_item_bank": 1,
+                "nbr_item_bank_casse": 0
+              },
               "333": {
                 "nbr_item": 1,
                 "nbr_item_casse": 0,
@@ -1037,7 +1046,7 @@
                 "id": 88,
                 "id_mh": 88,
                 "category_objet_id": 5,
-                "nbr_item_bank": 5,
+                "nbr_item_bank": 4,
                 "nbr_item_bank_casse": 0
               },
               "146": {
@@ -1241,7 +1250,7 @@
                 "id": 112,
                 "id_mh": 112,
                 "category_objet_id": 8,
-                "nbr_item_bank": 2,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "116": {
@@ -1353,7 +1362,7 @@
                 "nbr_item_bank_casse": 0
               },
               "275": {
-                "nbr_item": 4,
+                "nbr_item": 5,
                 "nbr_item_casse": 0,
                 "id": 275,
                 "id_mh": 275,
@@ -1395,7 +1404,7 @@
           }
         },
         "ressources_specifiques": {
-          "water": 4,
+          "water": 3,
           "potion": 0,
           "b6": 9,
           "b7": 4,
@@ -1443,7 +1452,7 @@
           }
         ],
         "items_banque": {
-          "10": 4,
+          "10": 3,
           "20": 9,
           "30": 3,
           "50": 1,
@@ -1475,7 +1484,7 @@
           "840": 1,
           "850": 6,
           "870": 1,
-          "880": 5,
+          "880": 4,
           "920": 5,
           "980": 1,
           "1000": 1,
@@ -1483,8 +1492,8 @@
           "1050": 1,
           "1080": 3,
           "1110": 2,
-          "1120": 2,
-          "1130": 3,
+          "1120": 1,
+          "1130": 2,
           "1160": 2,
           "1190": 2,
           "1250": 3,
@@ -1502,7 +1511,7 @@
           "1500": 2,
           "1510": 2,
           "1530": 1,
-          "1540": 4,
+          "1540": 3,
           "1560": 3,
           "1590": 3,
           "1600": 2,
@@ -1784,7 +1793,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 30/12/2026 à 23:42 par Manticore",
+      "date_dern_maj": "Dernière mise à jour le 30/12/2026 à 23:59 par Manticore",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1795,7 +1804,7 @@
         "width": 26,
         "height": 26,
         "prived": false,
-        "porte": true,
+        "porte": false,
         "hard": false,
         "chaos": false,
         "devast": false,
@@ -39057,7 +39066,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 5,
+          "pdc": 0,
           "dried": false,
           "danger": 0,
           "tag": null,
@@ -39143,7 +39152,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 0,
+          "pdc": 5,
           "dried": true,
           "danger": 0,
           "tag": null,
@@ -39165,7 +39174,7 @@
           "fouille_restante_maj_heure": "21:19:58",
           "fouille_restante_maj_by_id": 27997,
           "dig": 0,
-          "heure_maj": "23:39:34",
+          "heure_maj": "23:59:28",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -39245,6 +39254,18 @@
             {
               "id": 6410195,
               "item_id": 280,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6440100,
+              "item_id": 275,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6440101,
+              "item_id": 296,
               "nombre": 1,
               "broken": false
             }
@@ -61688,13 +61709,13 @@
         "height": 26,
         "bonus": 0,
         "prived": false,
-        "porte": true,
+        "porte": false,
         "hard": false,
         "chaos": false,
         "devast": false,
         "water": 35,
         "saison": 19,
-        "date_time": "2026-12-30T23:42:19+01:00",
+        "date_time": "2026-12-30T23:59:28+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
