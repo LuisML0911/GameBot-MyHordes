@@ -890,7 +890,7 @@
                 "nbr_item_bank_casse": 0
               },
               "60": {
-                "nbr_item": 27,
+                "nbr_item": 28,
                 "nbr_item_casse": 0,
                 "id": 60,
                 "id_mh": 60,
@@ -899,7 +899,7 @@
                 "nbr_item_bank_casse": 0
               },
               "92": {
-                "nbr_item": 2,
+                "nbr_item": 3,
                 "nbr_item_casse": 0,
                 "id": 92,
                 "id_mh": 92,
@@ -1155,7 +1155,7 @@
                 "nbr_item_bank_casse": 0
               },
               "77": {
-                "nbr_item": 5,
+                "nbr_item": 6,
                 "nbr_item_casse": 0,
                 "id": 77,
                 "id_mh": 77,
@@ -1182,7 +1182,7 @@
                 "nbr_item_bank_casse": 0
               },
               "105": {
-                "nbr_item": 1,
+                "nbr_item": 2,
                 "nbr_item_casse": 0,
                 "id": 105,
                 "id_mh": 105,
@@ -1206,6 +1206,15 @@
                 "id_mh": 116,
                 "category_objet_id": 8,
                 "nbr_item_bank": 2,
+                "nbr_item_bank_casse": 0
+              },
+              "133": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 133,
+                "id_mh": 133,
+                "category_objet_id": 8,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "150": {
@@ -1717,7 +1726,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 30/12/2026 à 07:55 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 30/12/2026 à 08:00 par Frostmonarch",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -49106,7 +49115,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 3,
           "fouille_maj_day": 7,
-          "fouille_maj_heure": "07:55:17",
+          "fouille_maj_heure": "07:59:16",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -49114,7 +49123,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "07:55:17",
+          "heure_maj": "07:59:16",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -51679,7 +51688,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "00:23:57",
+          "heure_maj": "08:00:16",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -51710,7 +51719,7 @@
             "112": 3,
             "113": 1,
             "114": 0,
-            "116": 1,
+            "116": 3,
             "117": 0,
             "118": 0
           },
@@ -51741,7 +51750,7 @@
             {
               "id": 6427080,
               "item_id": 60,
-              "nombre": 1,
+              "nombre": 2,
               "broken": false
             },
             {
@@ -51753,6 +51762,30 @@
             {
               "id": 6433218,
               "item_id": 50,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6435330,
+              "item_id": 77,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6435331,
+              "item_id": 92,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6435332,
+              "item_id": 105,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6435333,
+              "item_id": 133,
               "nombre": 1,
               "broken": false
             }
@@ -61589,13 +61622,13 @@
         "devast": false,
         "water": 44,
         "saison": 19,
-        "date_time": "2026-12-30T07:55:16+01:00",
+        "date_time": "2026-12-30T08:00:16+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
-          "id": 27997,
-          "id_my_hordes": 37978,
-          "pseudo": "MylHordez"
+          "id": 6063,
+          "id_my_hordes": 12909,
+          "pseudo": "Frostmonarch"
         },
         "lang": "es",
         "map_id": 8538,
