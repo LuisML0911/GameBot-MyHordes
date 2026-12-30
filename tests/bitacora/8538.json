@@ -23797,7 +23797,8 @@
           "x": 2,
           "y": -3,
           "dried": false,
-          "opt": 0
+          "opt": 0,
+          "digged": true
         },
         {
           "x": 2,
