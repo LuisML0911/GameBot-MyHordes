@@ -1724,7 +1724,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 30/12/2026 à 11:26 par Manticore",
+      "date_dern_maj": "Dernière mise à jour le 30/12/2026 à 11:31 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -49120,7 +49120,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 3,
           "fouille_maj_day": 7,
-          "fouille_maj_heure": "11:16:28",
+          "fouille_maj_heure": "11:31:32",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -49128,7 +49128,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "11:16:28",
+          "heure_maj": "11:31:32",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -61639,13 +61639,13 @@
         "devast": false,
         "water": 42,
         "saison": 19,
-        "date_time": "2026-12-30T11:26:51+01:00",
+        "date_time": "2026-12-30T11:31:32+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
-          "id": 8281,
-          "id_my_hordes": 4162,
-          "pseudo": "Manticore"
+          "id": 27997,
+          "id_my_hordes": 37978,
+          "pseudo": "MylHordez"
         },
         "lang": "es",
         "map_id": 8538,
