@@ -12178,6 +12178,13 @@
           "action": "1"
         }
       }
+    },
+    "20261230_202442_891": {
+      "request": {
+        "url": "/api/town/house/upgrade",
+        "method": "POST",
+        "body": {}
+      }
     }
   },
   "day1": {
