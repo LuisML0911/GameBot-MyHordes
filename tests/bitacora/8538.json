@@ -12138,6 +12138,46 @@
           "y": -5
         }
       }
+    },
+    "20261230_201202_317": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8279442",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8279154"
+        }
+      }
+    },
+    "20261230_201202_923": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8279154/30592834",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8279442
+        }
+      }
+    },
+    "20261230_201203_146": {
+      "request": {
+        "url": "/api/beyond/desert/heroic",
+        "method": "POST",
+        "body": {
+          "action": "2"
+        }
+      }
+    },
+    "20261230_201203_546": {
+      "request": {
+        "url": "/api/beyond/desert/heroic",
+        "method": "POST",
+        "body": {
+          "action": "1"
+        }
+      }
     }
   },
   "day1": {
@@ -12290,8 +12330,8 @@
   },
   "hasUsedDrugs": false,
   "heroicAction": {
-    "hallazgo": true,
-    "retorno": true,
+    "hallazgo": false,
+    "retorno": false,
     "golpe": false,
     "pa": true
   },
@@ -24092,7 +24132,7 @@
     "referenceStep": 5
   },
   "day7": {
-    "currentStep": 5,
+    "currentStep": 6,
     "purge": false,
     "startItems": {
       "idFood": 269,
@@ -24167,7 +24207,8 @@
           "x": 4,
           "y": -5,
           "dried": false,
-          "opt": 2
+          "opt": 2,
+          "purged": true
         },
         {
           "x": 3,
@@ -24228,6 +24269,8 @@
       "tOpt": 25,
       "currentPoss": 9
     },
-    "referenceStep": 5
-  }
+    "referenceStep": 5,
+    "usedHeroicAction": true
+  },
+  "postToDay": true
 }
