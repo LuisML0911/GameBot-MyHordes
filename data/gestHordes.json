@@ -58,12 +58,12 @@
         },
         "lvl_t_d_g": 3,
         "defense_data": {
-          "total": 479,
+          "total": 481,
           "buildings": 365,
           "upgrades": 15,
           "objet": 18,
           "bonus_od": 10,
-          "maison_citoyen": 21,
+          "maison_citoyen": 23,
           "gardiens": 10,
           "veilleurs": 40,
           "ames": 0,
@@ -72,7 +72,7 @@
           "day": 7,
           "bonus_sd": 0,
           "bonus_sd_pct": 0,
-          "def_h_s_d": 479,
+          "def_h_s_d": 481,
           "def_s_d": 0
         }
       },
@@ -101,11 +101,11 @@
             "uppercut": true,
             "vlm": false,
             "don_jh": true,
-            "x": 4,
-            "y": -4,
+            "x": 1,
+            "y": 0,
             "en_ville": false,
-            "pos_x": 18,
-            "pos_y": 21,
+            "pos_x": 15,
+            "pos_y": 17,
             "nb_camping": 0,
             "nb_camping_pro_noob": 6,
             "chance_camping_max": 90,
@@ -667,7 +667,7 @@
                 "nbr_item_bank_casse": 0
               },
               "49": {
-                "nbr_item": 40,
+                "nbr_item": 41,
                 "nbr_item_casse": 0,
                 "id": 49,
                 "id_mh": 49,
@@ -676,7 +676,7 @@
                 "nbr_item_bank_casse": 0
               },
               "50": {
-                "nbr_item": 28,
+                "nbr_item": 27,
                 "nbr_item_casse": 0,
                 "id": 50,
                 "id_mh": 50,
@@ -694,7 +694,7 @@
                 "nbr_item_bank_casse": 0
               },
               "65": {
-                "nbr_item": 3,
+                "nbr_item": 4,
                 "nbr_item_casse": 0,
                 "id": 65,
                 "id_mh": 65,
@@ -739,7 +739,7 @@
                 "nbr_item_bank_casse": 0
               },
               "138": {
-                "nbr_item": 14,
+                "nbr_item": 15,
                 "nbr_item_casse": 0,
                 "id": 138,
                 "id_mh": 138,
@@ -748,7 +748,7 @@
                 "nbr_item_bank_casse": 0
               },
               "139": {
-                "nbr_item": 27,
+                "nbr_item": 25,
                 "nbr_item_casse": 0,
                 "id": 139,
                 "id_mh": 139,
@@ -854,6 +854,15 @@
                 "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
               },
+              "232": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 232,
+                "id_mh": 232,
+                "category_objet_id": 2,
+                "nbr_item_bank": 0,
+                "nbr_item_bank_casse": 0
+              },
               "303": {
                 "nbr_item": 2,
                 "nbr_item_casse": 0,
@@ -925,6 +934,15 @@
                 "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
+              "202": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 202,
+                "id_mh": 202,
+                "category_objet_id": 3,
+                "nbr_item_bank": 10,
+                "nbr_item_bank_casse": 0
+              },
               "230": {
                 "nbr_item": 1,
                 "nbr_item_casse": 0,
@@ -970,7 +988,7 @@
                 "nbr_item_bank_casse": 0
               },
               "189": {
-                "nbr_item": 2,
+                "nbr_item": 1,
                 "nbr_item_casse": 0,
                 "id": 189,
                 "id_mh": 189,
@@ -1002,6 +1020,15 @@
                 "id_mh": 52,
                 "category_objet_id": 5,
                 "nbr_item_bank": 1,
+                "nbr_item_bank_casse": 0
+              },
+              "88": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 88,
+                "id_mh": 88,
+                "category_objet_id": 5,
+                "nbr_item_bank": 5,
                 "nbr_item_bank_casse": 0
               },
               "146": {
@@ -1065,8 +1092,17 @@
                 "nbr_item_bank": 3,
                 "nbr_item_bank_casse": 0
               },
+              "44": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 44,
+                "id_mh": 44,
+                "category_objet_id": 7,
+                "nbr_item_bank": 0,
+                "nbr_item_bank_casse": 0
+              },
               "118": {
-                "nbr_item": 5,
+                "nbr_item": 6,
                 "nbr_item_casse": 0,
                 "id": 118,
                 "id_mh": 118,
@@ -1191,7 +1227,7 @@
                 "nbr_item_bank_casse": 0
               },
               "112": {
-                "nbr_item": 11,
+                "nbr_item": 12,
                 "nbr_item_casse": 0,
                 "id": 112,
                 "id_mh": 112,
@@ -1227,7 +1263,7 @@
                 "nbr_item_bank_casse": 0
               },
               "153": {
-                "nbr_item": 1,
+                "nbr_item": 2,
                 "nbr_item_casse": 0,
                 "id": 153,
                 "id_mh": 153,
@@ -1244,6 +1280,15 @@
                 "nbr_item_bank": 3,
                 "nbr_item_bank_casse": 0
               },
+              "159": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 159,
+                "id_mh": 159,
+                "category_objet_id": 8,
+                "nbr_item_bank": 3,
+                "nbr_item_bank_casse": 0
+              },
               "160": {
                 "nbr_item": 2,
                 "nbr_item_casse": 0,
@@ -1254,7 +1299,7 @@
                 "nbr_item_bank_casse": 0
               },
               "188": {
-                "nbr_item": 3,
+                "nbr_item": 4,
                 "nbr_item_casse": 0,
                 "id": 188,
                 "id_mh": 188,
@@ -1269,6 +1314,15 @@
                 "id_mh": 226,
                 "category_objet_id": 8,
                 "nbr_item_bank": 1,
+                "nbr_item_bank_casse": 0
+              },
+              "228": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 228,
+                "id_mh": 228,
+                "category_objet_id": 8,
+                "nbr_item_bank": 3,
                 "nbr_item_bank_casse": 0
               },
               "237": {
@@ -1316,7 +1370,7 @@
           "9": {
             "objet_sol": {
               "5004": {
-                "nbr_item": 20,
+                "nbr_item": 25,
                 "nbr_item_casse": 0,
                 "id": 5004,
                 "id_mh": 5004,
@@ -1332,7 +1386,7 @@
           }
         },
         "ressources_specifiques": {
-          "water": 4,
+          "water": 3,
           "potion": 0,
           "b6": 9,
           "b7": 4,
@@ -1380,7 +1434,7 @@
           }
         ],
         "items_banque": {
-          "10": 4,
+          "10": 3,
           "20": 12,
           "30": 3,
           "50": 1,
@@ -1587,19 +1641,19 @@
           "epuise": {
             "3": 15,
             "5": 23,
-            "7": 31,
-            "9": 38,
-            "11": 40,
-            "13": 41,
-            "15": 42,
-            "17": 42,
-            "19": 42,
-            "21": 42,
-            "23": 42,
-            "25": 42,
-            "27": 42,
-            "29": 42,
-            "99": 45
+            "7": 30,
+            "9": 37,
+            "11": 39,
+            "13": 40,
+            "15": 41,
+            "17": 41,
+            "19": 41,
+            "21": 41,
+            "23": 41,
+            "25": 41,
+            "27": 41,
+            "29": 41,
+            "99": 44
           },
           "decouverte": {
             "3": 20,
@@ -1656,7 +1710,7 @@
         "max_pa": 31,
         "estim_day": 7,
         "estimation": {
-          "min_jour": 600,
+          "min_jour": 607,
           "max_jour": 767,
           "maxed_jour": false,
           "min_planif": 0,
@@ -1722,7 +1776,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 30/12/2026 à 19:52 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 30/12/2026 à 20:24 par Frostmonarch",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -1737,7 +1791,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 39,
+        "water": 37,
         "saison": 19,
         "origin": 2,
         "map_id": 8538,
@@ -42032,13 +42086,13 @@
           "x": 15,
           "y": 17,
           "ame_ids": [],
-          "zombie": 1,
+          "zombie": 0,
           "zombie_min": null,
           "zombie_max": null,
-          "zombie_kill": null,
-          "pdc": 0,
+          "zombie_kill": 1,
+          "pdc": 5,
           "dried": true,
-          "danger": 1,
+          "danger": 0,
           "tag": 5,
           "day": 7,
           "vue": 1,
@@ -42058,7 +42112,7 @@
           "fouille_restante_maj_heure": "10:00:31",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "00:23:13",
+          "heure_maj": "20:24:11",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -42079,17 +42133,17 @@
           "zone": 3,
           "amelio_case": null,
           "jour_amelio": null,
-          "jour_kill": null,
+          "jour_kill": 7,
           "mode_estimation": false,
           "zombie_recalcule": false,
           "indic_visite": "vueAuj",
           "diff_jours": 0,
-          "zombie_estim": 1,
+          "zombie_estim": 0,
           "carte_alter": {
-            "112": 3,
+            "112": 1,
             "113": 0,
             "114": 0,
-            "116": 0,
+            "116": 1,
             "117": 0,
             "118": 0
           },
@@ -42103,7 +42157,7 @@
           },
           "carte_scrut": null,
           "marqueur_only": false,
-          "citoyen_id": 27997,
+          "citoyen_id": 6063,
           "marqueur_id": null,
           "catapulte_id": null,
           "bat_id": null,
@@ -42114,7 +42168,19 @@
             {
               "id": 6416141,
               "item_id": 139,
-              "nombre": 3,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439051,
+              "item_id": 202,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439052,
+              "item_id": 5004,
+              "nombre": 1,
               "broken": false
             }
           ],
@@ -44441,7 +44507,7 @@
           "fouille_restante_maj_heure": "16:56:38",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "00:35:20",
+          "heure_maj": "20:23:36",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -44470,7 +44536,7 @@
           "zombie_estim": 0,
           "carte_alter": {
             "112": 1,
-            "113": 0,
+            "113": 1,
             "114": 0,
             "116": 0,
             "117": 0,
@@ -44486,7 +44552,7 @@
           },
           "carte_scrut": null,
           "marqueur_only": false,
-          "citoyen_id": 27997,
+          "citoyen_id": 6063,
           "marqueur_id": null,
           "catapulte_id": null,
           "bat_id": null,
@@ -44497,6 +44563,12 @@
             {
               "id": 6424972,
               "item_id": 139,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439049,
+              "item_id": 138,
               "nombre": 1,
               "broken": false
             }
@@ -44511,12 +44583,12 @@
           "zombie": 0,
           "zombie_min": null,
           "zombie_max": null,
-          "zombie_kill": null,
+          "zombie_kill": 2,
           "pdc": 0,
           "dried": true,
-          "danger": 1,
+          "danger": 0,
           "tag": 3,
-          "day": 5,
+          "day": 7,
           "vue": 1,
           "camped": false,
           "empty": false,
@@ -44534,7 +44606,7 @@
           "fouille_restante_maj_heure": "01:33:27",
           "fouille_restante_maj_by_id": 6063,
           "dig": null,
-          "heure_maj": "22:55:04",
+          "heure_maj": "20:23:15",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -44555,15 +44627,15 @@
           "zone": 3,
           "amelio_case": null,
           "jour_amelio": null,
-          "jour_kill": null,
+          "jour_kill": 7,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": "vue48",
-          "diff_jours": 2,
-          "zombie_estim": 2,
+          "indic_visite": "vueAuj",
+          "diff_jours": 0,
+          "zombie_estim": 0,
           "carte_alter": {
-            "112": 1,
-            "113": 2,
+            "112": 2,
+            "113": 1,
             "114": 0,
             "116": 2,
             "117": 0,
@@ -44596,13 +44668,25 @@
             {
               "id": 6424094,
               "item_id": 50,
-              "nombre": 2,
+              "nombre": 1,
               "broken": false
             },
             {
               "id": 6427587,
               "item_id": 139,
+              "nombre": 2,
+              "broken": false
+            },
+            {
+              "id": 6439045,
+              "item_id": 188,
               "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439046,
+              "item_id": 5004,
+              "nombre": 2,
               "broken": false
             }
           ],
@@ -44621,7 +44705,7 @@
           "dried": false,
           "danger": 0,
           "tag": null,
-          "day": 5,
+          "day": 7,
           "vue": 1,
           "camped": false,
           "empty": false,
@@ -44639,7 +44723,7 @@
           "fouille_restante_maj_heure": "16:57:17",
           "fouille_restante_maj_by_id": 27997,
           "dig": null,
-          "heure_maj": "15:12:58",
+          "heure_maj": "20:22:32",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -44663,8 +44747,8 @@
           "jour_kill": null,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": "vue48",
-          "diff_jours": 2,
+          "indic_visite": "vueAuj",
+          "diff_jours": 0,
           "zombie_estim": 0,
           "carte_alter": {
             "112": 2,
@@ -44712,15 +44796,15 @@
           "x": 18,
           "y": 18,
           "ame_ids": [],
-          "zombie": 0,
+          "zombie": 1,
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
           "pdc": 0,
-          "dried": true,
-          "danger": 1,
+          "dried": false,
+          "danger": 0,
           "tag": null,
-          "day": 5,
+          "day": 7,
           "vue": 1,
           "camped": false,
           "empty": false,
@@ -44738,7 +44822,7 @@
           "fouille_restante_maj_heure": "15:13:19",
           "fouille_restante_maj_by_id": 6063,
           "dig": null,
-          "heure_maj": "15:13:19",
+          "heure_maj": "20:21:58",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -44762,24 +44846,24 @@
           "jour_kill": null,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": "vue48",
-          "diff_jours": 2,
-          "zombie_estim": 2,
+          "indic_visite": "vueAuj",
+          "diff_jours": 0,
+          "zombie_estim": 0,
           "carte_alter": {
-            "112": null,
-            "113": null,
-            "114": null,
-            "116": null,
-            "117": null,
-            "118": null
+            "112": 1,
+            "113": 0,
+            "114": 0,
+            "116": 0,
+            "117": 0,
+            "118": 0
           },
           "carte_alter_encombrant": {
-            "112": null,
-            "113": null,
-            "114": null,
-            "116": null,
-            "117": null,
-            "118": null
+            "112": 0,
+            "113": 0,
+            "114": 0,
+            "116": 0,
+            "117": 0,
+            "118": 0
           },
           "carte_scrut": null,
           "marqueur_only": false,
@@ -44790,7 +44874,14 @@
           "bat_hypothese_id": null,
           "plan": null,
           "status_bat": null,
-          "items": [],
+          "items": [
+            {
+              "id": 6439033,
+              "item_id": 49,
+              "nombre": 1,
+              "broken": false
+            }
+          ],
           "consignes": []
         },
         "1819": {
@@ -47103,7 +47194,7 @@
           "dried": false,
           "danger": 0,
           "tag": null,
-          "day": 4,
+          "day": 7,
           "vue": 1,
           "camped": false,
           "empty": false,
@@ -47121,7 +47212,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "21:25:35",
+          "heure_maj": "20:21:42",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -47145,15 +47236,15 @@
           "jour_kill": null,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": "vue48",
-          "diff_jours": 3,
+          "indic_visite": "vueAuj",
+          "diff_jours": 0,
           "zombie_estim": 0,
           "carte_alter": {
             "112": 0,
             "113": 0,
             "114": 0,
             "116": 0,
-            "117": 0,
+            "117": 1,
             "118": 0
           },
           "carte_alter_encombrant": {
@@ -47166,7 +47257,7 @@
           },
           "carte_scrut": null,
           "marqueur_only": false,
-          "citoyen_id": 27997,
+          "citoyen_id": 6063,
           "marqueur_id": null,
           "catapulte_id": null,
           "bat_id": null,
@@ -47175,8 +47266,14 @@
           "status_bat": null,
           "items": [
             {
-              "id": 6415637,
-              "item_id": 189,
+              "id": 6439027,
+              "item_id": 112,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439028,
+              "item_id": 118,
               "nombre": 1,
               "broken": false
             }
@@ -49118,7 +49215,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 7,
-          "fouille_maj_heure": "19:52:19",
+          "fouille_maj_heure": "20:10:24",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -49126,7 +49223,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "19:52:19",
+          "heure_maj": "20:10:24",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -49230,6 +49327,12 @@
             {
               "id": 6437566,
               "item_id": 49,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6438985,
+              "item_id": 228,
               "nombre": 1,
               "broken": false
             }
@@ -49465,7 +49568,7 @@
           "dried": false,
           "danger": 0,
           "tag": null,
-          "day": 4,
+          "day": 7,
           "vue": 1,
           "camped": false,
           "empty": false,
@@ -49483,7 +49586,7 @@
           "fouille_restante_maj_heure": "20:50:31",
           "fouille_restante_maj_by_id": 13591,
           "dig": null,
-          "heure_maj": "22:39:43",
+          "heure_maj": "20:21:17",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -49507,11 +49610,11 @@
           "jour_kill": null,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": "vue48",
-          "diff_jours": 3,
+          "indic_visite": "vueAuj",
+          "diff_jours": 0,
           "zombie_estim": 0,
           "carte_alter": {
-            "112": 1,
+            "112": 0,
             "113": 0,
             "114": 0,
             "116": 1,
@@ -49555,8 +49658,8 @@
               "broken": false
             },
             {
-              "id": 6405196,
-              "item_id": 139,
+              "id": 6439026,
+              "item_id": 153,
               "nombre": 1,
               "broken": false
             }
@@ -51824,15 +51927,15 @@
           "x": 18,
           "y": 21,
           "ame_ids": [],
-          "zombie": 2,
+          "zombie": 1,
           "zombie_min": null,
           "zombie_max": null,
-          "zombie_kill": null,
-          "pdc": 5,
+          "zombie_kill": 2,
+          "pdc": 0,
           "dried": false,
-          "danger": 2,
+          "danger": 1,
           "tag": null,
-          "day": 6,
+          "day": 7,
           "vue": 1,
           "camped": false,
           "empty": false,
@@ -51850,7 +51953,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "21:32:00",
+          "heure_maj": "20:20:48",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -51871,38 +51974,75 @@
           "zone": 13,
           "amelio_case": null,
           "jour_amelio": null,
-          "jour_kill": null,
+          "jour_kill": 7,
           "mode_estimation": false,
           "zombie_recalcule": false,
-          "indic_visite": "vue24",
-          "diff_jours": 1,
-          "zombie_estim": 3,
+          "indic_visite": "vueAuj",
+          "diff_jours": 0,
+          "zombie_estim": 1,
           "carte_alter": {
-            "112": null,
-            "113": null,
-            "114": null,
-            "116": null,
-            "117": null,
-            "118": null
+            "112": 0,
+            "113": 0,
+            "114": 0,
+            "116": 0,
+            "117": 1,
+            "118": 0
           },
           "carte_alter_encombrant": {
-            "112": null,
-            "113": null,
-            "114": null,
-            "116": null,
-            "117": null,
-            "118": null
+            "112": 0,
+            "113": 0,
+            "114": 0,
+            "116": 0,
+            "117": 0,
+            "118": 1
           },
           "carte_scrut": null,
           "marqueur_only": false,
-          "citoyen_id": 27997,
+          "citoyen_id": 6063,
           "marqueur_id": null,
           "catapulte_id": null,
           "bat_id": null,
           "bat_hypothese_id": null,
           "plan": null,
           "status_bat": null,
-          "items": [],
+          "items": [
+            {
+              "id": 6439018,
+              "item_id": 44,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439019,
+              "item_id": 65,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439020,
+              "item_id": 88,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439021,
+              "item_id": 159,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439022,
+              "item_id": 232,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6439024,
+              "item_id": 5004,
+              "nombre": 2,
+              "broken": false
+            }
+          ],
           "consignes": []
         },
         "2119": {
@@ -61647,15 +61787,15 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 39,
+        "water": 37,
         "saison": 19,
-        "date_time": "2026-12-30T19:52:19+01:00",
+        "date_time": "2026-12-30T20:24:10+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
-          "id": 27997,
-          "id_my_hordes": 37978,
-          "pseudo": "MylHordez"
+          "id": 6063,
+          "id_my_hordes": 12909,
+          "pseudo": "Frostmonarch"
         },
         "lang": "es",
         "map_id": 8538,
