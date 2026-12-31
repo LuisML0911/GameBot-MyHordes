@@ -1192,6 +1192,38 @@
           "y": 1
         }
       }
+    },
+    "20261231_200343_476": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8322604",
+        "method": "PATCH",
+        "body": {
+          "d": "down-all",
+          "mod": null,
+          "to": "8314981"
+        }
+      }
+    },
+    "20261231_200343_846": {
+      "request": {
+        "url": "/rest/v1/game/inventory/8314981/30613045",
+        "method": "PATCH",
+        "body": {
+          "d": "up",
+          "mod": null,
+          "to": 8322604
+        }
+      }
+    },
+    "20261231_200344_603": {
+      "request": {
+        "url": "/api/beyond/desert/action",
+        "method": "POST",
+        "body": {
+          "item": "30613045",
+          "action": "172"
+        }
+      }
     }
   },
   "day1": {
@@ -1199,8 +1231,7 @@
     "purge": false,
     "startItems": {
       "idFood": 122,
-      "idWater": 1,
-      "idInvWater": "30613045"
+      "idWater": 1
     },
     "route": {
       "way": [
