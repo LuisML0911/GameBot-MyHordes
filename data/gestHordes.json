@@ -1836,6 +1836,15 @@
           },
           "7": {
             "objet_sol": {
+              "3": {
+                "nbr_item": 1,
+                "nbr_item_casse": 0,
+                "id": 3,
+                "id_mh": 3,
+                "category_objet_id": 7,
+                "nbr_item_bank": 2,
+                "nbr_item_bank_casse": 0
+              },
               "4": {
                 "nbr_item": 2,
                 "nbr_item_casse": 0,
@@ -1942,7 +1951,7 @@
         "ressources_specifiques": {
           "water": 0,
           "potion": 0,
-          "b6": 5,
+          "b6": 6,
           "b7": 0,
           "alcool": 0,
           "drogue": 11,
@@ -2014,6 +2023,7 @@
           "1200": 1,
           "1220": 1,
           "1230": 2,
+          "1260": 1,
           "1270": 1,
           "1330": 1,
           "1360": 1,
@@ -2027,7 +2037,7 @@
           "1510": 1,
           "1590": 2,
           "1640": 1,
-          "1820": 1,
+          "1820": 2,
           "1840": 2,
           "2050": 1,
           "2370": 4,
@@ -2035,7 +2045,7 @@
           "2400": 1,
           "2800": 2,
           "2960": 2,
-          "3130": 5
+          "3130": 6
         }
       },
       "expeditions": {
@@ -2281,7 +2291,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 31/12/2026 à 17:12 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 31/12/2026 à 17:26 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -36655,7 +36665,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 1,
           "fouille_maj_day": 1,
-          "fouille_maj_heure": "17:12:21",
+          "fouille_maj_heure": "17:26:33",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -36663,7 +36673,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "17:12:21",
+          "heure_maj": "17:26:33",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -36695,7 +36705,7 @@
             "113": 0,
             "114": 0,
             "116": 0,
-            "117": 0,
+            "117": 1,
             "118": 0
           },
           "carte_alter_encombrant": {
@@ -36725,6 +36735,12 @@
             {
               "id": 6443582,
               "item_id": 142,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6444212,
+              "item_id": 3,
               "nombre": 1,
               "broken": false
             }
@@ -60999,7 +61015,7 @@
         "devast": false,
         "water": 59,
         "saison": 19,
-        "date_time": "2026-12-31T17:12:20+01:00",
+        "date_time": "2026-12-31T17:26:32+01:00",
         "chaman": null,
         "guide": null,
         "update_by": {
