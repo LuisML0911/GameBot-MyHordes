@@ -1777,7 +1777,7 @@
                 "id": 70,
                 "id_mh": 70,
                 "category_objet_id": 6,
-                "nbr_item_bank": 0,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "76": {
@@ -1997,7 +1997,7 @@
           "b6": 6,
           "b7": 0,
           "alcool": 0,
-          "drogue": 13,
+          "drogue": 14,
           "drogue_pa": 1
         },
         "max_alter": {
@@ -2058,6 +2058,7 @@
           "500": 7,
           "580": 3,
           "600": 4,
+          "700": 1,
           "760": 7,
           "770": 1,
           "840": 3,
@@ -2339,7 +2340,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 01/01/2027 à 18:18 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 01/01/2027 à 18:31 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -44513,7 +44514,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 3,
           "fouille_maj_day": 2,
-          "fouille_maj_heure": "18:18:51",
+          "fouille_maj_heure": "18:31:29",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -44521,7 +44522,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "18:18:51",
+          "heure_maj": "18:31:29",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -61259,7 +61260,7 @@
         "devast": false,
         "water": 53,
         "saison": 19,
-        "date_time": "2027-01-01T18:18:50+01:00",
+        "date_time": "2027-01-01T18:31:28+01:00",
         "chaman": {
           "id": 18475,
           "id_my_hordes": 27035,
