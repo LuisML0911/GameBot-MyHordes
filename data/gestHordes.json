@@ -308,41 +308,6 @@
             "position_maj_heure": null
           },
           {
-            "id": 251797,
-            "citoyen": {
-              "id": 14393,
-              "id_my_hordes": 22436,
-              "pseudo": "mamonata",
-              "tem_arma": false,
-              "nb_charge_camaraderie": 0
-            },
-            "mort": false,
-            "dehors": true,
-            "ban": false,
-            "corps_sain": true,
-            "charge_apag": 3,
-            "job_id": 4,
-            "pef": true,
-            "rdh": true,
-            "sauvetage": true,
-            "second_souffle": true,
-            "trouvaille": true,
-            "uppercut": true,
-            "vlm": true,
-            "don_jh": true,
-            "x": 2,
-            "y": -2,
-            "en_ville": false,
-            "pos_x": 14,
-            "pos_y": 18,
-            "nb_camping": 0,
-            "nb_camping_pro_noob": 6,
-            "chance_camping_max": 90,
-            "position_source": null,
-            "position_maj_jour": null,
-            "position_maj_heure": null
-          },
-          {
             "id": 251798,
             "citoyen": {
               "id": 27997,
@@ -975,6 +940,41 @@
             "position_maj_heure": null
           },
           {
+            "id": 251797,
+            "citoyen": {
+              "id": 14393,
+              "id_my_hordes": 22436,
+              "pseudo": "mamonata",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": false,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 4,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 0,
+            "y": 0,
+            "en_ville": true,
+            "pos_x": 12,
+            "pos_y": 16,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
             "id": 251817,
             "citoyen": {
               "id": 8281,
@@ -1186,7 +1186,7 @@
           }
         ],
         "nb_col_in": 3,
-        "nb_col_out": 2,
+        "nb_col_out": 1,
         "arr_createur_vivant": [],
         "ma_position": null
       },
@@ -1368,7 +1368,7 @@
                 "id": 50,
                 "id_mh": 50,
                 "category_objet_id": 1,
-                "nbr_item_bank": 8,
+                "nbr_item_bank": 9,
                 "nbr_item_bank_casse": 0
               },
               "58": {
@@ -1404,7 +1404,7 @@
                 "id": 136,
                 "id_mh": 136,
                 "category_objet_id": 1,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 2,
                 "nbr_item_bank_casse": 0
               },
               "137": {
@@ -1600,7 +1600,7 @@
                 "id": 12,
                 "id_mh": 12,
                 "category_objet_id": 3,
-                "nbr_item_bank": 0,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "13": {
@@ -1758,7 +1758,7 @@
                 "id": 59,
                 "id_mh": 59,
                 "category_objet_id": 7,
-                "nbr_item_bank": 0,
+                "nbr_item_bank": 1,
                 "nbr_item_bank_casse": 0
               },
               "89": {
@@ -1938,9 +1938,9 @@
           }
         },
         "ressources_specifiques": {
-          "water": 10,
+          "water": 9,
           "potion": 0,
-          "b6": 3,
+          "b6": 4,
           "b7": 2,
           "alcool": 1,
           "drogue": 17,
@@ -1986,10 +1986,11 @@
           }
         ],
         "items_banque": {
-          "10": 10,
+          "10": 9,
           "20": 11,
           "30": 3,
           "70": 1,
+          "120": 1,
           "140": 1,
           "151": 1,
           "200": 1,
@@ -2001,11 +2002,13 @@
           "410": 2,
           "420": 1,
           "490": 7,
-          "500": 8,
+          "500": 9,
           "540": 2,
           "580": 4,
+          "590": 1,
           "600": 3,
           "650": 2,
+          "670": 1,
           "760": 8,
           "770": 3,
           "840": 3,
@@ -2028,7 +2031,7 @@
           "1280": 1,
           "1290": 1,
           "1340": 1,
-          "1360": 1,
+          "1360": 2,
           "1370": 1,
           "1380": 12,
           "1390": 13,
@@ -2051,6 +2054,7 @@
           "2310": 1,
           "2370": 6,
           "2410": 1,
+          "2650": 1,
           "2700": 1,
           "2790": 1,
           "2800": 4,
@@ -2241,7 +2245,7 @@
         "estim_day": 3,
         "estimation": {
           "min_jour": 52,
-          "max_jour": 69,
+          "max_jour": 68,
           "maxed_jour": false,
           "min_planif": 0,
           "max_planif": 0,
@@ -2306,7 +2310,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 02/01/2027 à 06:41 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 02/01/2027 à 06:53 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -2321,7 +2325,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 33,
+        "water": 32,
         "saison": 19,
         "origin": 2,
         "map_id": 8567,
@@ -39986,7 +39990,7 @@
           "excavated_maj_by_id": null,
           "fouille_lvl": 2,
           "fouille_maj_day": 3,
-          "fouille_maj_heure": "06:41:14",
+          "fouille_maj_heure": "06:53:12",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": null,
           "fouille_restante_max": null,
@@ -39994,7 +39998,7 @@
           "fouille_restante_maj_heure": null,
           "fouille_restante_maj_by_id": null,
           "dig": null,
-          "heure_maj": "06:41:14",
+          "heure_maj": "06:53:12",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -44463,7 +44467,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 3,
+          "pdc": 0,
           "dried": false,
           "danger": 1,
           "tag": 2,
@@ -61524,9 +61528,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 33,
+        "water": 32,
         "saison": 19,
-        "date_time": "2027-01-02T06:41:13+01:00",
+        "date_time": "2027-01-02T06:53:11+01:00",
         "chaman": {
           "id": 18475,
           "id_my_hordes": 27035,
