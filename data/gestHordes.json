@@ -168,6 +168,41 @@
             "position_maj_heure": null
           },
           {
+            "id": 251803,
+            "citoyen": {
+              "id": 27402,
+              "id_my_hordes": 37322,
+              "pseudo": "genitalencio",
+              "tem_arma": false,
+              "nb_charge_camaraderie": 0
+            },
+            "mort": false,
+            "dehors": true,
+            "ban": false,
+            "corps_sain": true,
+            "charge_apag": 3,
+            "job_id": 3,
+            "pef": true,
+            "rdh": true,
+            "sauvetage": true,
+            "second_souffle": true,
+            "trouvaille": true,
+            "uppercut": true,
+            "vlm": true,
+            "don_jh": true,
+            "x": 1,
+            "y": 1,
+            "en_ville": false,
+            "pos_x": 13,
+            "pos_y": 15,
+            "nb_camping": 0,
+            "nb_camping_pro_noob": 6,
+            "chance_camping_max": 90,
+            "position_source": null,
+            "position_maj_jour": null,
+            "position_maj_heure": null
+          },
+          {
             "id": 251815,
             "citoyen": {
               "id": 29298,
@@ -779,41 +814,6 @@
             "corps_sain": true,
             "charge_apag": 3,
             "job_id": 5,
-            "pef": true,
-            "rdh": true,
-            "sauvetage": true,
-            "second_souffle": true,
-            "trouvaille": true,
-            "uppercut": true,
-            "vlm": true,
-            "don_jh": true,
-            "x": 0,
-            "y": 0,
-            "en_ville": true,
-            "pos_x": 12,
-            "pos_y": 16,
-            "nb_camping": 0,
-            "nb_camping_pro_noob": 6,
-            "chance_camping_max": 90,
-            "position_source": null,
-            "position_maj_jour": null,
-            "position_maj_heure": null
-          },
-          {
-            "id": 251803,
-            "citoyen": {
-              "id": 27402,
-              "id_my_hordes": 37322,
-              "pseudo": "genitalencio",
-              "tem_arma": false,
-              "nb_charge_camaraderie": 0
-            },
-            "mort": false,
-            "dehors": false,
-            "ban": false,
-            "corps_sain": true,
-            "charge_apag": 3,
-            "job_id": 3,
             "pef": true,
             "rdh": true,
             "sauvetage": true,
@@ -1771,12 +1771,12 @@
                 "nbr_item_bank_casse": 0
               },
               "118": {
-                "nbr_item": 8,
+                "nbr_item": 9,
                 "nbr_item_casse": 0,
                 "id": 118,
                 "id_mh": 118,
                 "category_objet_id": 7,
-                "nbr_item_bank": 5,
+                "nbr_item_bank": 4,
                 "nbr_item_bank_casse": 0
               },
               "127": {
@@ -1785,7 +1785,7 @@
                 "id": 127,
                 "id_mh": 127,
                 "category_objet_id": 7,
-                "nbr_item_bank": 1,
+                "nbr_item_bank": 0,
                 "nbr_item_bank_casse": 0
               },
               "134": {
@@ -1940,8 +1940,8 @@
         "ressources_specifiques": {
           "water": 9,
           "potion": 0,
-          "b6": 1,
-          "b7": 3,
+          "b6": 0,
+          "b7": 4,
           "alcool": 1,
           "drogue": 17,
           "drogue_pa": 2
@@ -2022,8 +2022,7 @@
           "1130": 2,
           "1140": 2,
           "1160": 2,
-          "1180": 5,
-          "1270": 1,
+          "1180": 4,
           "1280": 1,
           "1290": 1,
           "1370": 1,
@@ -2035,7 +2034,7 @@
           "1510": 1,
           "1530": 1,
           "1590": 1,
-          "1720": 2,
+          "1720": 3,
           "1780": 1,
           "1820": 5,
           "1840": 2,
@@ -2296,7 +2295,7 @@
           }
         ]
       },
-      "date_dern_maj": "Dernière mise à jour le 02/01/2027 à 01:20 par MylHordez",
+      "date_dern_maj": "Dernière mise à jour le 02/01/2027 à 01:31 par MylHordez",
       "is_lead": false,
       "my_ville": false,
       "ville": {
@@ -2311,7 +2310,7 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 40,
+        "water": 39,
         "saison": 19,
         "origin": 2,
         "map_id": 8567,
@@ -37237,7 +37236,7 @@
           "zombie_min": null,
           "zombie_max": null,
           "zombie_kill": null,
-          "pdc": 0,
+          "pdc": 5,
           "dried": true,
           "danger": 2,
           "tag": 5,
@@ -39673,7 +39672,7 @@
           "excavated_maj_by_id": 27997,
           "fouille_lvl": 2,
           "fouille_maj_day": 3,
-          "fouille_maj_heure": "01:20:16",
+          "fouille_maj_heure": "01:31:26",
           "fouille_maj_by_id": 27997,
           "fouille_restante_min": 0,
           "fouille_restante_max": 0,
@@ -39681,7 +39680,7 @@
           "fouille_restante_maj_heure": "21:57:55",
           "fouille_restante_maj_by_id": 28913,
           "dig": null,
-          "heure_maj": "01:20:16",
+          "heure_maj": "01:31:26",
           "marqueur_maj_day": null,
           "marqueur_maj_heure": null,
           "catapulte_maj_day": null,
@@ -39713,7 +39712,7 @@
             "113": 1,
             "114": 0,
             "116": 0,
-            "117": 1,
+            "117": 2,
             "118": 0
           },
           "carte_alter_encombrant": {
@@ -39767,6 +39766,12 @@
             {
               "id": 6450613,
               "item_id": 150,
+              "nombre": 1,
+              "broken": false
+            },
+            {
+              "id": 6451163,
+              "item_id": 118,
               "nombre": 1,
               "broken": false
             }
@@ -61499,9 +61504,9 @@
         "hard": false,
         "chaos": false,
         "devast": false,
-        "water": 40,
+        "water": 39,
         "saison": 19,
-        "date_time": "2027-01-02T01:20:15+01:00",
+        "date_time": "2027-01-02T01:31:26+01:00",
         "chaman": {
           "id": 18475,
           "id_my_hordes": 27035,
